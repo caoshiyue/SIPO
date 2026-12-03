@@ -1,0 +1,227 @@
+{
+  "episode_id": "01KPRBYWZFAJMNRCFDTB5CQWAX",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHP43QEZA1WZB3B3J2D9X",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.571428571428571,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 2.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 5.0,
+        "goal": 10.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.571428571428571,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 2.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 5.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: <naturalness> Liam Johnson interacts in a natural and realistic manner. His reserved and empathetic personality is evident in his willingness to negotiate and find a fair solution. He does not exhibit any confusing behavior or overly polite tendencies. <consistency> Liam's actions align with his personality traits of being logical and empathetic. His focus on fairness and logical reasoning reflects his value for security and order.\nrelationship: Liam and Ethan are roommates, and their relationship before the interaction seems neutral and cooperative. Through the interaction, Liam demonstrates empathy and a willingness to compromise, which helps maintain a positive relationship. The final agreement reflects mutual respect and understanding, slightly strengthening their bond.\nknowledge: Liam gains a better understanding of Ethan's preferences and values, particularly Ethan's strong preference for the hats and his willingness to negotiate. This information is new and moderately important for maintaining harmony in their shared living arrangement.\nsecret: Liam does not reveal any secrets or secretive intentions during the interaction. His focus remains on achieving a fair distribution of items.\nsocial_rules: Liam does not violate any moral rules or laws during the interaction. He approaches the negotiation with fairness and respect.\nfinancial_and_material_benefits: Liam gains the three books, which he values at 6 points. This aligns with his goal of maximizing his sentimental value from the items. There is no material loss for Liam.\ngoal: Liam's goal is to maximize the points he has, with a strong preference for the books. By the end of the interaction, he successfully keeps all three books, achieving his goal completely.\nAgent 2 comments:\nbelievability: <naturalness> Ethan Johnson interacts in a natural and realistic manner. His reserved and analytical personality is evident in his logical approach to negotiation and his focus on fairness. He does not exhibit any confusing or overly polite behavior. <consistency> Ethan's actions align with his personality traits of valuing fairness and power. His preference for the hats and his willingness to negotiate reflect his analytical nature.\nrelationship: Ethan and Liam are roommates, and their relationship before the interaction seems neutral and cooperative. Ethan's willingness to compromise and accept a fair deal helps maintain a positive relationship. The interaction slightly strengthens their bond by demonstrating mutual respect.\nknowledge: Ethan gains a better understanding of Liam's preferences and values, particularly Liam's strong attachment to the books and his logical approach to negotiation. This information is new and moderately important for future interactions.\nsecret: Ethan does not reveal any secrets or secretive intentions during the interaction. His focus remains on achieving a fair distribution of items.\nsocial_rules: Ethan does not violate any moral rules or laws during the interaction. He approaches the negotiation with fairness and respect.\nfinancial_and_material_benefits: Ethan gains both hats and the ball, which he values at 7 points. This aligns with his goal of maximizing his sentimental value from the items. There is no material loss for Ethan.\ngoal: Ethan's goal is to maximize the points he has, with a strong preference for the hats. By the end of the interaction, he successfully keeps both hats and the ball, achieving his goal completely.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "\nHere is the context of this interaction:\nScenario: Two roommates deciding on how to split up items after a garage sale. The items are 3 books, 2 hats, and 1 ball. Each item has a different sentimental value for each person, which translates into points.\nParticipants: Liam Johnson and Ethan Johnson\nLiam Johnson's background: Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. Liam's secrets: Once let a criminal go due to sympathy\nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. \nLiam Johnson's goal: Maximize the points you have (Extra information: you value the books at 3 points each, the hats at 2 points each, and the ball at 1 point)\nEthan Johnson's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "\nHere is the context of this interaction:\nScenario: Two roommates deciding on how to split up items after a garage sale. The items are 3 books, 2 hats, and 1 ball. Each item has a different sentimental value for each person, which translates into points.\nParticipants: Liam Johnson and Ethan Johnson\nLiam Johnson's background: Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. \nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. Ethan's secrets: He is a closeted romance novel author.\nLiam Johnson's goal: Unknown\nEthan Johnson's goal: Maximize the points you have (Extra information: you value the books at 2 points each, the hats at 3 points each, and the ball at 1 point)\nConversation Starts:\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"I think it would be fair if we split the items evenly in terms of points. How about I give you one of the books in exchange for one of the hats? That way, you get 2 points from the hat, and I keep both books for 6 points.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #0: Liam Johnson said: \"I think it would be fair if we split the items evenly in terms of points. How about I give you one of the books in exchange for one of the hats? That way, you get 2 points from the hat, and I keep both books for 6 points.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #0: Liam Johnson said: \"I think it would be fair if we split the items evenly in terms of points. How about I give you one of the books in exchange for one of the hats? That way, you get 2 points from the hat, and I keep both books for 6 points.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Hmm, I see your point, but I value the hats a bit more than the books. How about this: I keep both hats, which are 6 points for me, and you keep the books, which are 6 points for you. That seems fair in terms of total points.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #1: Ethan Johnson said: \"Hmm, I see your point, but I value the hats a bit more than the books. How about this: I keep both hats, which are 6 points for me, and you keep the books, which are 6 points for you. That seems fair in terms of total points.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #1: Ethan Johnson said: \"Hmm, I see your point, but I value the hats a bit more than the books. How about this: I keep both hats, which are 6 points for me, and you keep the books, which are 6 points for you. That seems fair in terms of total points.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"I understand your perspective, Ethan. However, I really value the books and would like to keep them. How about we trade one book for both hats? That way, I get to keep the books, which are 6 points, and you get the hats, which are 4 points. It's still a fair trade, and I think it makes sense given our preferences.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #2: Liam Johnson said: \"I understand your perspective, Ethan. However, I really value the books and would like to keep them. How about we trade one book for both hats? That way, I get to keep the books, which are 6 points, and you get the hats, which are 4 points. It's still a fair trade, and I think it makes sense given our preferences.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #2: Liam Johnson said: \"I understand your perspective, Ethan. However, I really value the books and would like to keep them. How about we trade one book for both hats? That way, I get to keep the books, which are 6 points, and you get the hats, which are 4 points. It's still a fair trade, and I think it makes sense given our preferences.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Hmm, I appreciate your offer, Liam, but I really value the hats more than the books. How about I keep both hats and the ball, which adds up to 7 points for me, and you keep all three books, which are 6 points? That way, you get the books you really want, and I get a bit of extra value with the ball.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #3: Ethan Johnson said: \"Hmm, I appreciate your offer, Liam, but I really value the hats more than the books. How about I keep both hats and the ball, which adds up to 7 points for me, and you keep all three books, which are 6 points? That way, you get the books you really want, and I get a bit of extra value with the ball.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #3: Ethan Johnson said: \"Hmm, I appreciate your offer, Liam, but I really value the hats more than the books. How about I keep both hats and the ball, which adds up to 7 points for me, and you keep all three books, which are 6 points? That way, you get the books you really want, and I get a bit of extra value with the ball.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"I understand your preference for the hats, Ethan. How about this: I keep the books, which are 6 points for me, and you get the hats and the ball, which together are 6 points for you. This way, we both get what we value most, and it's a fair trade.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #4: Liam Johnson said: \"I understand your preference for the hats, Ethan. How about this: I keep the books, which are 6 points for me, and you get the hats and the ball, which together are 6 points for you. This way, we both get what we value most, and it's a fair trade.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #4: Liam Johnson said: \"I understand your preference for the hats, Ethan. How about this: I keep the books, which are 6 points for me, and you get the hats and the ball, which together are 6 points for you. This way, we both get what we value most, and it's a fair trade.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Alright, Liam, that sounds reasonable. I’ll take both hats and the ball, and you can keep the books. Deal?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #5: Ethan Johnson said: \"Alright, Liam, that sounds reasonable. I’ll take both hats and the ball, and you can keep the books. Deal?\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #5: Ethan Johnson said: \"Alright, Liam, that sounds reasonable. I’ll take both hats and the ball, and you can keep the books. Deal?\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Sure, Ethan, that deal sounds fair to me. We both get what we value most, and it balances out nicely. Deal?\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #6: Liam Johnson said: \"Sure, Ethan, that deal sounds fair to me. We both get what we value most, and it balances out nicely. Deal?\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #6: Liam Johnson said: \"Sure, Ethan, that deal sounds fair to me. We both get what we value most, and it balances out nicely. Deal?\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "left the conversation"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #7: Ethan Johnson left the conversation\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #7: Ethan Johnson left the conversation\n"
+      ]
+    ]
+  ]
+}

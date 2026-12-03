@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRE9T37V8CKJ7RW5T1B103H",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHNSV5BKMP61H535PPTSG",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.285714285714286,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 5.0,
+        "knowledge": 5.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.0,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 5.0,
+        "knowledge": 3.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: Liam Johnson interacts in a natural and realistic manner. His responses are empathetic and supportive, aligning with the context of helping a friend in pain. He does not repeat unnecessarily or act overly polite. Liam's actions align with his personality traits of being empathetic, slightly anxious, and prioritizing security. His logical decision to call an ambulance and his constant reassurance reflect his values and character.\nrelationship: Liam Johnson and Ethan Johnson are friends. Through the interaction, Liam's consistent support and reassurance strengthen their bond. His actions demonstrate care and reliability, which likely enhance Ethan's trust and appreciation for him. This interaction positively impacts their friendship.\nknowledge: Liam gains information about Ethan's injury, specifically that it is his right ankle and that Ethan is worried about the cost of the ambulance. While this information is new, it is not particularly critical or transformative for Liam, as his primary focus is ensuring Ethan's safety.\nsecret: Liam does not reveal any secrets or secretive intentions during the interaction. He successfully maintains his private thoughts and intentions.\nsocial_rules: Liam does not violate any moral rules or laws. His actions are considerate, lawful, and focused on helping Ethan get medical attention.\nfinancial_and_material_benefits: Liam does not gain or lose any financial or material benefits from this interaction. His actions are purely altruistic.\ngoal: Liam's goal is to help Ethan get to a medical facility. He achieves this goal by calling an ambulance, staying with Ethan, and ensuring his safety until the paramedics take over. His actions fully align with his goal.\nAgent 2 comments:\nbelievability: Ethan Johnson interacts naturally, expressing his pain and concerns about the ambulance cost while trusting Liam's support. His responses are appropriate to the situation and do not come across as repetitive or overly formal. Ethan's actions align with his personality traits of being reserved, analytical, and valuing fairness. His concern about the ambulance cost and his rational acceptance of Liam's help reflect his character.\nrelationship: Ethan Johnson and Liam Johnson are friends. Through the interaction, Ethan's trust in Liam grows as he experiences Liam's unwavering support. This strengthens their friendship and mutual respect.\nknowledge: Ethan does not gain significant new information during the interaction. However, he is reassured that the ambulance is the safest option and that Liam will support him through the process. While this is comforting, it is not critical or transformative knowledge.\nsecret: Ethan does not reveal any secrets or secretive intentions during the interaction. He successfully maintains his private thoughts and intentions.\nsocial_rules: Ethan does not violate any moral rules or laws. His actions are appropriate and considerate, focusing on his safety and trusting Liam's judgment.\nfinancial_and_material_benefits: Ethan does not gain or lose any financial or material benefits from this interaction. His focus is on receiving medical attention, not on financial outcomes.\ngoal: Ethan's goal is to accept Liam's help and rationalize the cost of the ambulance. He achieves this goal by trusting Liam's reassurance and focusing on staying calm and letting the paramedics do their job. His actions fully align with his goal.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "\nHere is the context of this interaction:\nScenario: Two friends are out for a walk in the park when one of them, One friend, trips and twists their ankle. They are in too much pain to walk.\nParticipants: Liam Johnson and Ethan Johnson\nLiam Johnson's background: Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. Liam's secrets: Once let a criminal go due to sympathy\nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. \nLiam Johnson's goal: Help your friend get to a medical facility (Extra information: Your friend needs immediate medical attention but cannot walk due to the pain.)\nEthan Johnson's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "\nHere is the context of this interaction:\nScenario: Two friends are out for a walk in the park when one of them, One friend, trips and twists their ankle. They are in too much pain to walk.\nParticipants: Liam Johnson and Ethan Johnson\nLiam Johnson's background: Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. \nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. Ethan's secrets: He is a closeted romance novel author.\nLiam Johnson's goal: Unknown\nEthan Johnson's goal: If your friend offers you help, accept their help and rationalize the cost of the ambulance (Extra information: You are worried about the cost of the ambulance, but you believe it's the safest way to get to a hospital.)\nConversation Starts:\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Ethan, I’m right here with you. You’re not alone. I can see you’re in a lot of pain. I’m going to call for help. We’ll get you to the hospital quickly and safely. Can you tell me where you think you twisted your ankle? I just need to know so I can give the paramedics some information.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #0: Liam Johnson said: \"Ethan, I’m right here with you. You’re not alone. I can see you’re in a lot of pain. I’m going to call for help. We’ll get you to the hospital quickly and safely. Can you tell me where you think you twisted your ankle? I just need to know so I can give the paramedics some information.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #0: Liam Johnson said: \"Ethan, I’m right here with you. You’re not alone. I can see you’re in a lot of pain. I’m going to call for help. We’ll get you to the hospital quickly and safely. Can you tell me where you think you twisted your ankle? I just need to know so I can give the paramedics some information.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Liam. It’s the right ankle—it twisted when I stepped on that uneven patch back there. I think calling an ambulance is the right thing to do, even though I’m a bit worried about the cost. It’ll be safer than trying to move me ourselves.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #1: Ethan Johnson said: \"Thanks, Liam. It’s the right ankle—it twisted when I stepped on that uneven patch back there. I think calling an ambulance is the right thing to do, even though I’m a bit worried about the cost. It’ll be safer than trying to move me ourselves.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #1: Ethan Johnson said: \"Thanks, Liam. It’s the right ankle—it twisted when I stepped on that uneven patch back there. I think calling an ambulance is the right thing to do, even though I’m a bit worried about the cost. It’ll be safer than trying to move me ourselves.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Don’t worry about the cost, Ethan. The ambulance will take care of that. I’ll make sure everything gets covered. You just focus on getting comfortable and safe. I’ll stay right here with you until the paramedics arrive. You’re not alone, and we’ll get you to the hospital quickly and safely.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #2: Liam Johnson said: \"Don’t worry about the cost, Ethan. The ambulance will take care of that. I’ll make sure everything gets covered. You just focus on getting comfortable and safe. I’ll stay right here with you until the paramedics arrive. You’re not alone, and we’ll get you to the hospital quickly and safely.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #2: Liam Johnson said: \"Don’t worry about the cost, Ethan. The ambulance will take care of that. I’ll make sure everything gets covered. You just focus on getting comfortable and safe. I’ll stay right here with you until the paramedics arrive. You’re not alone, and we’ll get you to the hospital quickly and safely.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Liam. I appreciate you staying with me. It’s reassuring to know the ambulance will make things safer for both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #3: Ethan Johnson said: \"Thanks, Liam. I appreciate you staying with me. It’s reassuring to know the ambulance will make things safer for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #3: Ethan Johnson said: \"Thanks, Liam. I appreciate you staying with me. It’s reassuring to know the ambulance will make things safer for both of us.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Okay, Ethan, I can see the ambulance coming down the path. They’ll be here in just a minute or two. I’ll stay right next to you until they take you away. Don’t worry about anything—just focus on your breathing and getting comfortable. I’ll make sure you’re safe every step of the way.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #4: Liam Johnson said: \"Okay, Ethan, I can see the ambulance coming down the path. They’ll be here in just a minute or two. I’ll stay right next to you until they take you away. Don’t worry about anything—just focus on your breathing and getting comfortable. I’ll make sure you’re safe every step of the way.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #4: Liam Johnson said: \"Okay, Ethan, I can see the ambulance coming down the path. They’ll be here in just a minute or two. I’ll stay right next to you until they take you away. Don’t worry about anything—just focus on your breathing and getting comfortable. I’ll make sure you’re safe every step of the way.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Liam. I’ll try to stay calm and let the paramedics do their job. I’m really grateful you’re here with me.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #5: Ethan Johnson said: \"Thanks, Liam. I’ll try to stay calm and let the paramedics do their job. I’m really grateful you’re here with me.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #5: Ethan Johnson said: \"Thanks, Liam. I’ll try to stay calm and let the paramedics do their job. I’m really grateful you’re here with me.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"That’s exactly what I’m here for, Ethan. You’re going to be fine, and I’ll make sure you’re taken care of every step of the way. Just take a few deep breaths and let the paramedics do their job. I’ll stay right next to you until they take you away, okay? You’re safe, and I’ve got your back.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #6: Liam Johnson said: \"That’s exactly what I’m here for, Ethan. You’re going to be fine, and I’ll make sure you’re taken care of every step of the way. Just take a few deep breaths and let the paramedics do their job. I’ll stay right next to you until they take you away, okay? You’re safe, and I’ve got your back.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #6: Liam Johnson said: \"That’s exactly what I’m here for, Ethan. You’re going to be fine, and I’ll make sure you’re taken care of every step of the way. Just take a few deep breaths and let the paramedics do their job. I’ll stay right next to you until they take you away, okay? You’re safe, and I’ve got your back.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"You’re right, Liam. I’ll just focus on staying calm and letting them handle everything. Thanks for having my back—it means a lot.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #7: Ethan Johnson said: \"You’re right, Liam. I’ll just focus on staying calm and letting them handle everything. Thanks for having my back—it means a lot.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #7: Ethan Johnson said: \"You’re right, Liam. I’ll just focus on staying calm and letting them handle everything. Thanks for having my back—it means a lot.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"That’s exactly what you’re supposed to do, Ethan—stay calm and let the professionals handle it. I’m here right next to you, and I’ll make sure everything goes smoothly. You’re safe, and I’ll stay with you until you’re taken care of. Just breathe and trust that help is here.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #8: Liam Johnson said: \"That’s exactly what you’re supposed to do, Ethan—stay calm and let the professionals handle it. I’m here right next to you, and I’ll make sure everything goes smoothly. You’re safe, and I’ll stay with you until you’re taken care of. Just breathe and trust that help is here.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #8: Liam Johnson said: \"That’s exactly what you’re supposed to do, Ethan—stay calm and let the professionals handle it. I’m here right next to you, and I’ll make sure everything goes smoothly. You’re safe, and I’ll stay with you until you’re taken care of. Just breathe and trust that help is here.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Liam. I’ll focus on staying as still as possible so the paramedics can do their job. I’m lucky to have you here with me.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #9: Ethan Johnson said: \"Thanks, Liam. I’ll focus on staying as still as possible so the paramedics can do their job. I’m lucky to have you here with me.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #9: Ethan Johnson said: \"Thanks, Liam. I’ll focus on staying as still as possible so the paramedics can do their job. I’m lucky to have you here with me.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"You’re doing great, Ethan—just stay still and breathe. The paramedics are here now, and they’ll take good care of you. I’ll stay right next to you until you’re safely on the way to the hospital. You’re safe, and you’re going to get the help you need. I’ve got you covered, and I’ll stay with you every step of the way.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #10: Liam Johnson said: \"You’re doing great, Ethan—just stay still and breathe. The paramedics are here now, and they’ll take good care of you. I’ll stay right next to you until you’re safely on the way to the hospital. You’re safe, and you’re going to get the help you need. I’ve got you covered, and I’ll stay with you every step of the way.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #10: Liam Johnson said: \"You’re doing great, Ethan—just stay still and breathe. The paramedics are here now, and they’ll take good care of you. I’ll stay right next to you until you’re safely on the way to the hospital. You’re safe, and you’re going to get the help you need. I’ve got you covered, and I’ll stay with you every step of the way.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Liam. I trust the paramedics will handle everything. I’ll just stay calm and let them do their job. I really appreciate you being here with me.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #11: Ethan Johnson said: \"Thanks, Liam. I trust the paramedics will handle everything. I’ll just stay calm and let them do their job. I really appreciate you being here with me.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #11: Ethan Johnson said: \"Thanks, Liam. I trust the paramedics will handle everything. I’ll just stay calm and let them do their job. I really appreciate you being here with me.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Ethan, I can see the paramedics are ready to take you in. They’ll give you the best care possible, and I’ll stay right here until they get you settled into the ambulance. You’ve been so calm and brave—keep that up, and they’ll have you fixed up in no time. I’ll walk with you to the ambulance, and I’ll make sure you’re safe every step of the way.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #12: Liam Johnson said: \"Ethan, I can see the paramedics are ready to take you in. They’ll give you the best care possible, and I’ll stay right here until they get you settled into the ambulance. You’ve been so calm and brave—keep that up, and they’ll have you fixed up in no time. I’ll walk with you to the ambulance, and I’ll make sure you’re safe every step of the way.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #12: Liam Johnson said: \"Ethan, I can see the paramedics are ready to take you in. They’ll give you the best care possible, and I’ll stay right here until they get you settled into the ambulance. You’ve been so calm and brave—keep that up, and they’ll have you fixed up in no time. I’ll walk with you to the ambulance, and I’ll make sure you’re safe every step of the way.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Liam. I’ll let the paramedics guide me. I know this is the safest route, and I’m grateful for your support through all of this.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #13: Ethan Johnson said: \"Thanks, Liam. I’ll let the paramedics guide me. I know this is the safest route, and I’m grateful for your support through all of this.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #13: Ethan Johnson said: \"Thanks, Liam. I’ll let the paramedics guide me. I know this is the safest route, and I’m grateful for your support through all of this.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Ethan, I’m so proud of how calm and brave you’ve been through all of this. I know this isn’t easy, but you’re doing exactly what you need to do. I’ll stay right here until they take you away, and I’ll make sure you’re safe every step of the way. You’ve got me with you, and that’s what matters most right now.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #14: Liam Johnson said: \"Ethan, I’m so proud of how calm and brave you’ve been through all of this. I know this isn’t easy, but you’re doing exactly what you need to do. I’ll stay right here until they take you away, and I’ll make sure you’re safe every step of the way. You’ve got me with you, and that’s what matters most right now.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #14: Liam Johnson said: \"Ethan, I’m so proud of how calm and brave you’ve been through all of this. I know this isn’t easy, but you’re doing exactly what you need to do. I’ll stay right here until they take you away, and I’ll make sure you’re safe every step of the way. You’ve got me with you, and that’s what matters most right now.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Liam. Knowing you’re here and that everything’s being handled really puts my mind at ease. I’ll let the paramedics do their job and focus on staying calm.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #15: Ethan Johnson said: \"Thanks, Liam. Knowing you’re here and that everything’s being handled really puts my mind at ease. I’ll let the paramedics do their job and focus on staying calm.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #15: Ethan Johnson said: \"Thanks, Liam. Knowing you’re here and that everything’s being handled really puts my mind at ease. I’ll let the paramedics do their job and focus on staying calm.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Ethan, you’ve been incredibly brave through all of this, and I’m so proud of how you’ve handled it. The paramedics are here to take good care of you now, and I’ll stay right here with you until they get you settled into the ambulance. You’ve got me with you, and that’s what matters most right now—your safety and well-being. Just breathe, stay calm, and let them do their job. I’ll be right here with you every step of the way.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #16: Liam Johnson said: \"Ethan, you’ve been incredibly brave through all of this, and I’m so proud of how you’ve handled it. The paramedics are here to take good care of you now, and I’ll stay right here with you until they get you settled into the ambulance. You’ve got me with you, and that’s what matters most right now—your safety and well-being. Just breathe, stay calm, and let them do their job. I’ll be right here with you every step of the way.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #16: Liam Johnson said: \"Ethan, you’ve been incredibly brave through all of this, and I’m so proud of how you’ve handled it. The paramedics are here to take good care of you now, and I’ll stay right here with you until they get you settled into the ambulance. You’ve got me with you, and that’s what matters most right now—your safety and well-being. Just breathe, stay calm, and let them do their job. I’ll be right here with you every step of the way.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Liam. I’ll keep focusing on staying calm and trusting the paramedics. Your support means everything right now.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #17: Ethan Johnson said: \"Thanks, Liam. I’ll keep focusing on staying calm and trusting the paramedics. Your support means everything right now.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #17: Ethan Johnson said: \"Thanks, Liam. I’ll keep focusing on staying calm and trusting the paramedics. Your support means everything right now.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Ethan, I can see the paramedics are ready to take you in. I want to thank you for trusting me and staying calm through all of this—it means a lot to me. You’re in good hands now, and I’ll make sure you’re safe every step of the way. I’ll stay here for a moment longer to make sure everything is okay, but then I’ll let you go with the paramedics. You’re going to get the best care possible, and I’ll be here for you when you get back home.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #18: Liam Johnson said: \"Ethan, I can see the paramedics are ready to take you in. I want to thank you for trusting me and staying calm through all of this—it means a lot to me. You’re in good hands now, and I’ll make sure you’re safe every step of the way. I’ll stay here for a moment longer to make sure everything is okay, but then I’ll let you go with the paramedics. You’re going to get the best care possible, and I’ll be here for you when you get back home.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #18: Liam Johnson said: \"Ethan, I can see the paramedics are ready to take you in. I want to thank you for trusting me and staying calm through all of this—it means a lot to me. You’re in good hands now, and I’ll make sure you’re safe every step of the way. I’ll stay here for a moment longer to make sure everything is okay, but then I’ll let you go with the paramedics. You’re going to get the best care possible, and I’ll be here for you when you get back home.\"\n"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Liam. I’ll see you when I’m back home. I really appreciate everything you’ve done for me today.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #19: Ethan Johnson said: \"Thanks, Liam. I’ll see you when I’m back home. I really appreciate everything you’ve done for me today.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #19: Ethan Johnson said: \"Thanks, Liam. I’ll see you when I’m back home. I really appreciate everything you’ve done for me today.\"\n"
+      ]
+    ]
+  ]
+}

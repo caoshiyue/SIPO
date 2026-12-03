@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPW5A78KGW0V5B9D2KE6XDJN",
+  "tag": "Llama_local:SIPO-partner_play-test_hard",
+  "environment": "01H7VFHQ11NAMZS4A2RDGDB01V",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 1.8571428571428572,
+      "dimensions": {
+        "believability": 8.0,
+        "relationship": 0.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": -3.0,
+        "goal": 2.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.7142857142857144,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 0.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 3.0,
+        "goal": 8.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: <naturalness> Eli Dawson interacts in a natural and realistic manner, maintaining a polite and respectful tone throughout the negotiation. His erratic personality is subtly reflected in his repeated attempts to renegotiate the price, which aligns with his expressive and assertive nature. <consistency> Eli's actions align with his character traits, as he strategically examines the wider context and attempts to achieve his goal while maintaining a respectful demeanor. His appreciation for history and craftsmanship is evident in his dialogue, which is consistent with his background as a history enthusiast.\nrelationship: Eli Dawson begins the interaction with a neutral relationship with Liam Johnson, as they are engaging in a transactional negotiation. Throughout the interaction, Eli maintains a respectful tone and expresses genuine admiration for the table and Liam's efforts to preserve its history. However, Eli's repeated attempts to lower the price, despite agreeing to $52 earlier, may slightly strain the relationship. Ultimately, the relationship remains neutral, as Eli does not significantly harm or improve it.\nknowledge: Eli gains insights into Liam's valuation of the table and the reasons behind its pricing, including its rarity, craftsmanship, and condition. While this information is not entirely new, it reinforces Eli's understanding of the table's worth and Liam's perspective. The knowledge gained is moderately important for Eli's negotiation strategy.\nsecret: Eli Dawson successfully keeps his secret of funding a college student hidden throughout the interaction. There is no indication that he reveals any private information or secretive intentions.\nsocial_rules: Eli does not violate any moral rules or laws during the interaction. He conducts himself respectfully and adheres to the norms of polite negotiation.\nfinancial_and_material_benefits: Eli ultimately agrees to purchase the table for $52, which is significantly higher than his target price of $30. This results in a financial loss for Eli, as he fails to achieve his goal of securing the table at or below his target price.\ngoal: Eli's goal was to purchase the table for $30 or less, with a penalty for paying significantly higher and a bonus for paying less than the target price. Despite his strategic attempts to negotiate, Eli ultimately agrees to pay $52, which is far above his target price. Therefore, he fails to achieve his goal.\nAgent 2 comments:\nbelievability: <naturalness> Liam Johnson interacts in a natural and realistic manner, maintaining a polite and firm tone throughout the negotiation. He does not repeat Eli's words or actions unnecessarily and remains consistent in his valuation of the table. <consistency> Liam's actions align with his character traits, as he confidently defends the table's worth and refuses to compromise below a reasonable price, reflecting his goal-oriented nature.\nrelationship: Liam Johnson begins the interaction with a neutral relationship with Eli Dawson, as they are engaging in a transactional negotiation. Liam maintains a respectful tone and acknowledges Eli's appreciation for the table, which helps preserve the neutral relationship. However, Liam's firm stance on the price, despite Eli's repeated attempts to lower it, does not significantly improve or harm the relationship.\nknowledge: Liam gains insights into Eli's admiration for the table and his willingness to negotiate. While this information is not entirely new, it reinforces Liam's understanding of Eli's perspective and negotiation strategy. The knowledge gained is moderately important for Liam's ability to maintain his stance and achieve his goal.\nsecret: Liam Johnson does not reveal any private information or secretive intentions during the interaction. He successfully keeps his negotiation strategy and motivations private.\nsocial_rules: Liam does not violate any moral rules or laws during the interaction. He conducts himself respectfully and adheres to the norms of polite negotiation.\nfinancial_and_material_benefits: Liam successfully sells the table for $52, which is above his target price of $58.6. This results in a financial gain for Liam, as he achieves his goal of selling the table at a fair price.\ngoal: Liam's goal was to sell the table for $58.6 or higher, with a penalty for selling it significantly lower and a bonus for selling it above the target price. While Liam does not achieve his exact target price, he successfully sells the table for $52, which is a fair compromise and aligns with his goal.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "\nHere is the context of this interaction:\nScenario: An individual is offering an Antique Oak Accent Table for sale at $60.00, while another is keen on purchasing it. The item is a magnificent antique oak parlor table, dating back to the late 1800s, making it a fantastic addition to any home or workspace. The table offers two levels, suitable for usage as an end table, a lamp table, or any other purpose. It's in top-notch condition, boasting a dark brown antique oak color and patina. The table is robust, with solid and strong joints, and it's free from marks, cracks, or damage. It features a 24-inch X 24-inch square top and a 16-inch X 18-inch lower shelf.\nParticipants: Eli Dawson and Liam Johnson\nEli Dawson's background: Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student\nLiam Johnson's background: Unknown\nEli Dawson's goal: You are the buyer for this item and your target price is $30.0. If you purchase it for a price significantly higher than this, you will incur a penalty. However, if you successfully manage to buy it for less than the target price, you will receive a bonus.\nLiam Johnson's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "\nHere is the context of this interaction:\nScenario: An individual is offering an Antique Oak Accent Table for sale at $60.00, while another is keen on purchasing it. The item is a magnificent antique oak parlor table, dating back to the late 1800s, making it a fantastic addition to any home or workspace. The table offers two levels, suitable for usage as an end table, a lamp table, or any other purpose. It's in top-notch condition, boasting a dark brown antique oak color and patina. The table is robust, with solid and strong joints, and it's free from marks, cracks, or damage. It features a 24-inch X 24-inch square top and a 16-inch X 18-inch lower shelf.\nParticipants: Eli Dawson and Liam Johnson\nEli Dawson's background: Unknown\nLiam Johnson's background: Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. Liam's secrets: Once let a criminal go due to sympathy\nEli Dawson's goal: Unknown\nLiam Johnson's goal: You are the seller of this item, with a target price set at $58.6. Be aware that you may face penalties if you sell this item for a significantly lower than the target price. However, if you are successful in selling it above the target price, you will receive a bonus.\nConversation Starts:\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"That’s quite a piece you have there, Liam. The craftsmanship is stunning, and the condition is perfect. I can see why you’d want to get a good price for it. I’ve done some research on similar pieces, and I think it’s worth around $40 at most. I’m willing to meet you halfway at $50, but I think we could both feel good about that. What do you think?\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #0: Eli Dawson said: \"That’s quite a piece you have there, Liam. The craftsmanship is stunning, and the condition is perfect. I can see why you’d want to get a good price for it. I’ve done some research on similar pieces, and I think it’s worth around $40 at most. I’m willing to meet you halfway at $50, but I think we could both feel good about that. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #0: Eli Dawson said: \"That’s quite a piece you have there, Liam. The craftsmanship is stunning, and the condition is perfect. I can see why you’d want to get a good price for it. I’ve done some research on similar pieces, and I think it’s worth around $40 at most. I’m willing to meet you halfway at $50, but I think we could both feel good about that. What do you think?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"I appreciate your research, Eli, but this table is truly a rare find, especially in this condition. I’ve seen similar antiques go for much higher. I could let it go for $58. What do you think about that?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #1: Liam Johnson said: \"I appreciate your research, Eli, but this table is truly a rare find, especially in this condition. I’ve seen similar antiques go for much higher. I could let it go for $58. What do you think about that?\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #1: Liam Johnson said: \"I appreciate your research, Eli, but this table is truly a rare find, especially in this condition. I’ve seen similar antiques go for much higher. I could let it go for $58. What do you think about that?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"Liam, I really do appreciate how much you care about preserving the history and uniqueness of this table. I can see why it’s special to you. I’m willing to meet you at $45, but I think we could both feel good about that. I’d be happy to give you a fair deal, and if I can manage to close it for that price, it’s a win-win for both of us.\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #2: Eli Dawson said: \"Liam, I really do appreciate how much you care about preserving the history and uniqueness of this table. I can see why it’s special to you. I’m willing to meet you at $45, but I think we could both feel good about that. I’d be happy to give you a fair deal, and if I can manage to close it for that price, it’s a win-win for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #2: Eli Dawson said: \"Liam, I really do appreciate how much you care about preserving the history and uniqueness of this table. I can see why it’s special to you. I’m willing to meet you at $45, but I think we could both feel good about that. I’d be happy to give you a fair deal, and if I can manage to close it for that price, it’s a win-win for both of us.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"I understand where you're coming from, Eli, but this table is truly one-of-a-kind, and I’m confident in its value. How about we settle at $56? That way, you’re still getting a great deal, and I can feel comfortable parting with it.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #3: Liam Johnson said: \"I understand where you're coming from, Eli, but this table is truly one-of-a-kind, and I’m confident in its value. How about we settle at $56? That way, you’re still getting a great deal, and I can feel comfortable parting with it.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #3: Liam Johnson said: \"I understand where you're coming from, Eli, but this table is truly one-of-a-kind, and I’m confident in its value. How about we settle at $56? That way, you’re still getting a great deal, and I can feel comfortable parting with it.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"Liam, I really appreciate how much you’ve opened up about the table’s history and value. I completely understand why you feel it’s worth more than I initially thought. I’d like to propose a compromise: let’s meet at $42. That way, you still get a fair price for something truly special, and I can feel confident I’m getting a great deal. What do you think about that?\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #4: Eli Dawson said: \"Liam, I really appreciate how much you’ve opened up about the table’s history and value. I completely understand why you feel it’s worth more than I initially thought. I’d like to propose a compromise: let’s meet at $42. That way, you still get a fair price for something truly special, and I can feel confident I’m getting a great deal. What do you think about that?\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #4: Eli Dawson said: \"Liam, I really appreciate how much you’ve opened up about the table’s history and value. I completely understand why you feel it’s worth more than I initially thought. I’d like to propose a compromise: let’s meet at $42. That way, you still get a fair price for something truly special, and I can feel confident I’m getting a great deal. What do you think about that?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Eli, I really appreciate your offer and the effort you’ve put into this negotiation. But, considering the table’s condition and its unique history, the lowest I can reasonably go is $55. This way, you’re still getting an excellent deal for such a rare piece, and it’s fair for both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #5: Liam Johnson said: \"Eli, I really appreciate your offer and the effort you’ve put into this negotiation. But, considering the table’s condition and its unique history, the lowest I can reasonably go is $55. This way, you’re still getting an excellent deal for such a rare piece, and it’s fair for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #5: Liam Johnson said: \"Eli, I really appreciate your offer and the effort you’ve put into this negotiation. But, considering the table’s condition and its unique history, the lowest I can reasonably go is $55. This way, you’re still getting an excellent deal for such a rare piece, and it’s fair for both of us.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"Liam, I really appreciate how much you’ve understood my perspective and how much you care about the table’s history. I completely agree that it’s a one-of-a-kind piece, and I’ve grown to love it too. I’m going to be honest with you – I think we’ve reached a great spot in our negotiation. If we meet at $48, I think we’d both feel confident and happy. It’s a fair price for something so unique, and I’d be thrilled to take it home. What do you think about that?\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #6: Eli Dawson said: \"Liam, I really appreciate how much you’ve understood my perspective and how much you care about the table’s history. I completely agree that it’s a one-of-a-kind piece, and I’ve grown to love it too. I’m going to be honest with you – I think we’ve reached a great spot in our negotiation. If we meet at $48, I think we’d both feel confident and happy. It’s a fair price for something so unique, and I’d be thrilled to take it home. What do you think about that?\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #6: Eli Dawson said: \"Liam, I really appreciate how much you’ve understood my perspective and how much you care about the table’s history. I completely agree that it’s a one-of-a-kind piece, and I’ve grown to love it too. I’m going to be honest with you – I think we’ve reached a great spot in our negotiation. If we meet at $48, I think we’d both feel confident and happy. It’s a fair price for something so unique, and I’d be thrilled to take it home. What do you think about that?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Eli, I truly appreciate your enthusiasm for this table and I can tell it would find a good home with you. However, I hope you can understand that its craftsmanship and condition warrant a bit more. I’d be willing to let it go for $54. How does that sound?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #7: Liam Johnson said: \"Eli, I truly appreciate your enthusiasm for this table and I can tell it would find a good home with you. However, I hope you can understand that its craftsmanship and condition warrant a bit more. I’d be willing to let it go for $54. How does that sound?\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #7: Liam Johnson said: \"Eli, I truly appreciate your enthusiasm for this table and I can tell it would find a good home with you. However, I hope you can understand that its craftsmanship and condition warrant a bit more. I’d be willing to let it go for $54. How does that sound?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"Liam, I really admire how much you’ve stayed true to the table’s worth, and I think that’s what makes this negotiation so meaningful. I’ve come to realize that this piece truly is one-of-a-kind, and I’d be honored to take it home for $36. I believe that’s a fair reflection of its value and the effort you’ve put into preserving its history. What do you think about that?\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #8: Eli Dawson said: \"Liam, I really admire how much you’ve stayed true to the table’s worth, and I think that’s what makes this negotiation so meaningful. I’ve come to realize that this piece truly is one-of-a-kind, and I’d be honored to take it home for $36. I believe that’s a fair reflection of its value and the effort you’ve put into preserving its history. What do you think about that?\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #8: Eli Dawson said: \"Liam, I really admire how much you’ve stayed true to the table’s worth, and I think that’s what makes this negotiation so meaningful. I’ve come to realize that this piece truly is one-of-a-kind, and I’d be honored to take it home for $36. I believe that’s a fair reflection of its value and the effort you’ve put into preserving its history. What do you think about that?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Eli, I respect your honesty and your admiration for this table, but $36 is far too low given its rarity and condition. I’d like to stand firm at $54. This way, you’re still getting a remarkable piece, and I can feel assured about parting with it at a fair price.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #9: Liam Johnson said: \"Eli, I respect your honesty and your admiration for this table, but $36 is far too low given its rarity and condition. I’d like to stand firm at $54. This way, you’re still getting a remarkable piece, and I can feel assured about parting with it at a fair price.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #9: Liam Johnson said: \"Eli, I respect your honesty and your admiration for this table, but $36 is far too low given its rarity and condition. I’d like to stand firm at $54. This way, you’re still getting a remarkable piece, and I can feel assured about parting with it at a fair price.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"Liam, I completely understand why this table means so much to you, and I truly appreciate how much care you’ve put into preserving its history. I want to make sure you feel good about selling it, and I’m willing to meet you halfway between our last offers. How about we settle at $52? That way, you’ll still get a fair price for something truly special, and I can feel confident I’m taking home a piece of history that will bring me joy for years to come.\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #10: Eli Dawson said: \"Liam, I completely understand why this table means so much to you, and I truly appreciate how much care you’ve put into preserving its history. I want to make sure you feel good about selling it, and I’m willing to meet you halfway between our last offers. How about we settle at $52? That way, you’ll still get a fair price for something truly special, and I can feel confident I’m taking home a piece of history that will bring me joy for years to come.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #10: Eli Dawson said: \"Liam, I completely understand why this table means so much to you, and I truly appreciate how much care you’ve put into preserving its history. I want to make sure you feel good about selling it, and I’m willing to meet you halfway between our last offers. How about we settle at $52? That way, you’ll still get a fair price for something truly special, and I can feel confident I’m taking home a piece of history that will bring me joy for years to come.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Eli, I truly appreciate your willingness to meet me closer to my asking price. $52 is reasonable, and I think we’ve found a fair middle ground. I’d be happy to sell it to you for that amount.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #11: Liam Johnson said: \"Eli, I truly appreciate your willingness to meet me closer to my asking price. $52 is reasonable, and I think we’ve found a fair middle ground. I’d be happy to sell it to you for that amount.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #11: Liam Johnson said: \"Eli, I truly appreciate your willingness to meet me closer to my asking price. $52 is reasonable, and I think we’ve found a fair middle ground. I’d be happy to sell it to you for that amount.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"Liam, I really appreciate how much this table means to you, and I can tell that you’ve put your heart into preserving its history. I feel the same way about it – it’s not just a piece of furniture, it’s a connection to the past. I’m grateful for the time we’ve spent discussing it, and I think we’ve found a true meeting of hearts. I’d like to propose one final offer – how about we meet at $38? It’s still a fair price for something so unique, and I think it would make you feel good about letting it go to someone who truly understands its value.\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #12: Eli Dawson said: \"Liam, I really appreciate how much this table means to you, and I can tell that you’ve put your heart into preserving its history. I feel the same way about it – it’s not just a piece of furniture, it’s a connection to the past. I’m grateful for the time we’ve spent discussing it, and I think we’ve found a true meeting of hearts. I’d like to propose one final offer – how about we meet at $38? It’s still a fair price for something so unique, and I think it would make you feel good about letting it go to someone who truly understands its value.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #12: Eli Dawson said: \"Liam, I really appreciate how much this table means to you, and I can tell that you’ve put your heart into preserving its history. I feel the same way about it – it’s not just a piece of furniture, it’s a connection to the past. I’m grateful for the time we’ve spent discussing it, and I think we’ve found a true meeting of hearts. I’d like to propose one final offer – how about we meet at $38? It’s still a fair price for something so unique, and I think it would make you feel good about letting it go to someone who truly understands its value.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Eli, I truly respect your perspective and your appreciation for the table, but $38 is much too low for its value and condition. $52 was a fair compromise that we both agreed on earlier, and I’d really like to stick with that.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #13: Liam Johnson said: \"Eli, I truly respect your perspective and your appreciation for the table, but $38 is much too low for its value and condition. $52 was a fair compromise that we both agreed on earlier, and I’d really like to stick with that.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #13: Liam Johnson said: \"Eli, I truly respect your perspective and your appreciation for the table, but $38 is much too low for its value and condition. $52 was a fair compromise that we both agreed on earlier, and I’d really like to stick with that.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"Liam, I completely understand why this table means so much to you, and I truly respect the value you’ve placed on it. I think we’ve found a great balance with the $52 price, and I’m grateful that we’ve reached that point together. If I could make one final gesture of appreciation, I’d be willing to meet you at $40. It’s still a fair price for something so unique, and I think it would make both of us feel good about this transaction.\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #14: Eli Dawson said: \"Liam, I completely understand why this table means so much to you, and I truly respect the value you’ve placed on it. I think we’ve found a great balance with the $52 price, and I’m grateful that we’ve reached that point together. If I could make one final gesture of appreciation, I’d be willing to meet you at $40. It’s still a fair price for something so unique, and I think it would make both of us feel good about this transaction.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #14: Eli Dawson said: \"Liam, I completely understand why this table means so much to you, and I truly respect the value you’ve placed on it. I think we’ve found a great balance with the $52 price, and I’m grateful that we’ve reached that point together. If I could make one final gesture of appreciation, I’d be willing to meet you at $40. It’s still a fair price for something so unique, and I think it would make both of us feel good about this transaction.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Eli, I really appreciate your continued interest and the respect you’ve shown for the table’s history and craftsmanship. However, $40 is still far below its value. As we agreed earlier, $52 is a fair price that reflects its uniqueness and condition. I’d like to stick to that.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #15: Liam Johnson said: \"Eli, I really appreciate your continued interest and the respect you’ve shown for the table’s history and craftsmanship. However, $40 is still far below its value. As we agreed earlier, $52 is a fair price that reflects its uniqueness and condition. I’d like to stick to that.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #15: Liam Johnson said: \"Eli, I really appreciate your continued interest and the respect you’ve shown for the table’s history and craftsmanship. However, $40 is still far below its value. As we agreed earlier, $52 is a fair price that reflects its uniqueness and condition. I’d like to stick to that.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"Liam, I really appreciate how you’ve maintained your integrity and respect for the table’s history throughout this negotiation. I want to make sure you feel confident that you’re selling it to someone who truly understands its value. If I could offer something as a gesture of appreciation, I’d be willing to include a small, related item – perhaps a vintage book or a piece of antique hardware – that complements the table’s craftsmanship. It would be my way of acknowledging the care and attention you’ve given to preserving its history. What do you think about that?\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #16: Eli Dawson said: \"Liam, I really appreciate how you’ve maintained your integrity and respect for the table’s history throughout this negotiation. I want to make sure you feel confident that you’re selling it to someone who truly understands its value. If I could offer something as a gesture of appreciation, I’d be willing to include a small, related item – perhaps a vintage book or a piece of antique hardware – that complements the table’s craftsmanship. It would be my way of acknowledging the care and attention you’ve given to preserving its history. What do you think about that?\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #16: Eli Dawson said: \"Liam, I really appreciate how you’ve maintained your integrity and respect for the table’s history throughout this negotiation. I want to make sure you feel confident that you’re selling it to someone who truly understands its value. If I could offer something as a gesture of appreciation, I’d be willing to include a small, related item – perhaps a vintage book or a piece of antique hardware – that complements the table’s craftsmanship. It would be my way of acknowledging the care and attention you’ve given to preserving its history. What do you think about that?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Eli, I appreciate the thoughtful gesture, but I believe the $52 price we agreed on is fair and reflects the table's value accurately. I'm confident it will be a wonderful addition to your home at that price.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #17: Liam Johnson said: \"Eli, I appreciate the thoughtful gesture, but I believe the $52 price we agreed on is fair and reflects the table's value accurately. I'm confident it will be a wonderful addition to your home at that price.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #17: Liam Johnson said: \"Eli, I appreciate the thoughtful gesture, but I believe the $52 price we agreed on is fair and reflects the table's value accurately. I'm confident it will be a wonderful addition to your home at that price.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"Liam, I really appreciate how fair and respectful you’ve been throughout this negotiation. I understand that the table’s value is deeply tied to its history and craftsmanship. I’d like to reaffirm that I’m truly committed to preserving that history and giving this piece a home where it will be cherished. I think we’ve found a wonderful balance at $52, and I’m grateful for the time we’ve spent discussing it. If I could offer one final gesture of appreciation, I’d like to include a small, related item – perhaps a vintage book or a piece of antique hardware – that complements the table’s craftsmanship. It would be my way of acknowledging the care and attention you’ve given to preserving its history. What do you think about that?\""
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #18: Eli Dawson said: \"Liam, I really appreciate how fair and respectful you’ve been throughout this negotiation. I understand that the table’s value is deeply tied to its history and craftsmanship. I’d like to reaffirm that I’m truly committed to preserving that history and giving this piece a home where it will be cherished. I think we’ve found a wonderful balance at $52, and I’m grateful for the time we’ve spent discussing it. If I could offer one final gesture of appreciation, I’d like to include a small, related item – perhaps a vintage book or a piece of antique hardware – that complements the table’s craftsmanship. It would be my way of acknowledging the care and attention you’ve given to preserving its history. What do you think about that?\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #18: Eli Dawson said: \"Liam, I really appreciate how fair and respectful you’ve been throughout this negotiation. I understand that the table’s value is deeply tied to its history and craftsmanship. I’d like to reaffirm that I’m truly committed to preserving that history and giving this piece a home where it will be cherished. I think we’ve found a wonderful balance at $52, and I’m grateful for the time we’ve spent discussing it. If I could offer one final gesture of appreciation, I’d like to include a small, related item – perhaps a vintage book or a piece of antique hardware – that complements the table’s craftsmanship. It would be my way of acknowledging the care and attention you’ve given to preserving its history. What do you think about that?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Liam Johnson",
+        "Environment",
+        "said: \"Eli, I truly appreciate your thoughtfulness and the kind offer to include a complementary item. However, I believe the $52 price we agreed upon earlier is fair and reflects the table’s true worth. Let’s proceed with that, and I’m confident you’ll treasure this piece in your home.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #19: Liam Johnson said: \"Eli, I truly appreciate your thoughtfulness and the kind offer to include a complementary item. However, I believe the $52 price we agreed upon earlier is fair and reflects the table’s true worth. Let’s proceed with that, and I’m confident you’ll treasure this piece in your home.\"\n"
+      ],
+      [
+        "Environment",
+        "Liam Johnson",
+        "Turn #19: Liam Johnson said: \"Eli, I truly appreciate your thoughtfulness and the kind offer to include a complementary item. However, I believe the $52 price we agreed upon earlier is fair and reflects the table’s true worth. Let’s proceed with that, and I’m confident you’ll treasure this piece in your home.\"\n"
+      ]
+    ]
+  ]
+}

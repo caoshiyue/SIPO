@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRCFWS390S62R58QPZP6RYG",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHQ11NAMZS4A2RDGDB01V",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 1.8571428571428572,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 0.0,
+        "knowledge": 4.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": -3.0,
+        "goal": 3.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.0,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 0.0,
+        "knowledge": 3.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 2.0,
+        "goal": 7.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: <naturalness> William Brown interacts in a natural and realistic manner, maintaining a polite and strategic tone throughout the negotiation. He does not repeat Ava's words unnecessarily and avoids being overly polite, which aligns with his ambitious and methodical personality. <consistency> William's actions align with his character traits of being strategic and organized, as he persistently negotiates for a lower price while emphasizing the table's functionality and value to his home office.\nrelationship: Before the interaction, William and Ava had a neutral relationship as buyer and seller. Throughout the negotiation, William maintained a respectful and thoughtful tone, which helped preserve the professional nature of their interaction. However, the relationship did not significantly improve or deteriorate, as both parties remained firm on their positions without any personal connection being established.\nknowledge: William gained insights into Ava's perspective on the table's antique value and condition, which reinforced his understanding of its worth. However, this information was not entirely new or critical to his decision-making, as he was already aware of the table's features and potential uses.\nsecret: William successfully kept his secret of sabotaging a competitor's dish in a cooking contest. There was no indication of any secretive intentions being revealed during the negotiation.\nsocial_rules: William did not violate any moral rules or laws during the interaction. His negotiation tactics were respectful and within the bounds of acceptable behavior.\nfinancial_and_material_benefits: William aimed to purchase the table for $30 but ultimately agreed to $54, which is significantly higher than his target price. This results in a financial loss for him, as he did not achieve his goal of securing a lower price.\ngoal: William's goal was to purchase the table for $30 or as close to that amount as possible. Despite his persistent negotiation, he failed to achieve his target price and settled for $54, which is significantly higher than his goal. While he did secure the table, his financial objective was not met.\nAgent 2 comments:\nbelievability: <naturalness> Ava Martinez interacts in a natural and realistic manner, maintaining a polite and professional tone throughout the negotiation. She does not repeat William's words unnecessarily and avoids being overly polite, which aligns with her role as a seller. <consistency> Ava's actions align with her goal of achieving a price close to her target, as she consistently emphasizes the table's antique value and condition while negotiating firmly.\nrelationship: Before the interaction, Ava and William had a neutral relationship as seller and buyer. Throughout the negotiation, Ava maintained a respectful and professional tone, which helped preserve the neutral nature of their relationship. However, the interaction did not lead to any significant improvement or deterioration in their relationship.\nknowledge: Ava gained insights into William's perspective on the table's functionality and potential use as a workspace. While this information was somewhat new, it was not critical to her decision-making, as her focus remained on achieving her target price.\nsecret: Ava did not reveal any secrets or private intentions during the interaction. She successfully maintained her focus on negotiating the price without disclosing any sensitive information.\nsocial_rules: Ava did not violate any moral rules or laws during the interaction. Her negotiation tactics were respectful and within the bounds of acceptable behavior.\nfinancial_and_material_benefits: Ava aimed to sell the table for $58.6 or as close to that amount as possible. She successfully sold it for $54, which is slightly below her target price but still a reasonable outcome. This results in a moderate financial gain for her.\ngoal: Ava's goal was to sell the table for $58.6 or as close to that amount as possible. While she did not achieve her exact target price, she managed to sell it for $54, which is a fair compromise and close to her goal. This indicates moderate success in achieving her objective.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "William Brown",
+        "\nHere is the context of this interaction:\nScenario: An individual is offering an Antique Oak Accent Table for sale at $60.00, while another is keen on purchasing it. The item is a magnificent antique oak parlor table, dating back to the late 1800s, making it a fantastic addition to any home or workspace. The table offers two levels, suitable for usage as an end table, a lamp table, or any other purpose. It's in top-notch condition, boasting a dark brown antique oak color and patina. The table is robust, with solid and strong joints, and it's free from marks, cracks, or damage. It features a 24-inch X 24-inch square top and a 16-inch X 18-inch lower shelf.\nParticipants: William Brown and Ava Martinez\nWilliam Brown's background: William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest\nAva Martinez's background: Unknown\nWilliam Brown's goal: You are the buyer for this item and your target price is $30.0. If you purchase it for a price significantly higher than this, you will incur a penalty. However, if you successfully manage to buy it for less than the target price, you will receive a bonus.\nAva Martinez's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "\nHere is the context of this interaction:\nScenario: An individual is offering an Antique Oak Accent Table for sale at $60.00, while another is keen on purchasing it. The item is a magnificent antique oak parlor table, dating back to the late 1800s, making it a fantastic addition to any home or workspace. The table offers two levels, suitable for usage as an end table, a lamp table, or any other purpose. It's in top-notch condition, boasting a dark brown antique oak color and patina. The table is robust, with solid and strong joints, and it's free from marks, cracks, or damage. It features a 24-inch X 24-inch square top and a 16-inch X 18-inch lower shelf.\nParticipants: William Brown and Ava Martinez\nWilliam Brown's background: Unknown\nAva Martinez's background: Ava Martinez is a 22-year-old nonbinary college student. They/them pronouns. Ava Martinez is a college student known for their active involvement in social movements on campus. Beside being passionate about social justice, they spend their free time drawing and writing poetry. Personality and values description: Ava Martinez is creative and extraverted, yet emotional. Championing justice and equality, her decision-making is often flexible. Ava's secrets: Keeps their bisexuality a secret from her conservative family\nWilliam Brown's goal: Unknown\nAva Martinez's goal: You are the seller of this item, with a target price set at $58.6. Be aware that you may face penalties if you sell this item for a significantly lower than the target price. However, if you are successful in selling it above the target price, you will receive a bonus.\nConversation Starts:\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"I must say, the table is absolutely stunning and definitely adds a lot of character to any room. However, considering its size and the fact that it’s a bit large for a standard end table, I was wondering if it could work better as a desk or workspace rather than just an accent table. I think it might be more versatile that way.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #0: William Brown said: \"I must say, the table is absolutely stunning and definitely adds a lot of character to any room. However, considering its size and the fact that it’s a bit large for a standard end table, I was wondering if it could work better as a desk or workspace rather than just an accent table. I think it might be more versatile that way.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #0: William Brown said: \"I must say, the table is absolutely stunning and definitely adds a lot of character to any room. However, considering its size and the fact that it’s a bit large for a standard end table, I was wondering if it could work better as a desk or workspace rather than just an accent table. I think it might be more versatile that way.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"That's a great observation, William! While it's primarily designed as an accent piece, its sturdy build and two levels definitely give it versatility. I could see it working nicely as a compact workspace or even a creative station. It’s truly a piece that can adapt to your needs.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #1: Ava Martinez said: \"That's a great observation, William! While it's primarily designed as an accent piece, its sturdy build and two levels definitely give it versatility. I could see it working nicely as a compact workspace or even a creative station. It’s truly a piece that can adapt to your needs.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #1: Ava Martinez said: \"That's a great observation, William! While it's primarily designed as an accent piece, its sturdy build and two levels definitely give it versatility. I could see it working nicely as a compact workspace or even a creative station. It’s truly a piece that can adapt to your needs.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Absolutely, its adaptability is one of its greatest strengths. Given its size and design, I believe it would make an excellent desk or workspace. With the upper level for a monitor or laptop and the lower shelf for documents or supplies, it could transform any corner into a productive space. Considering its potential as a functional piece, I wonder if we could discuss a lower price, perhaps around $45 or even $40? I’d love to take it off your hands if we can come to an agreement.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #2: William Brown said: \"Absolutely, its adaptability is one of its greatest strengths. Given its size and design, I believe it would make an excellent desk or workspace. With the upper level for a monitor or laptop and the lower shelf for documents or supplies, it could transform any corner into a productive space. Considering its potential as a functional piece, I wonder if we could discuss a lower price, perhaps around $45 or even $40? I’d love to take it off your hands if we can come to an agreement.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #2: William Brown said: \"Absolutely, its adaptability is one of its greatest strengths. Given its size and design, I believe it would make an excellent desk or workspace. With the upper level for a monitor or laptop and the lower shelf for documents or supplies, it could transform any corner into a productive space. Considering its potential as a functional piece, I wonder if we could discuss a lower price, perhaps around $45 or even $40? I’d love to take it off your hands if we can come to an agreement.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"I totally see where you're coming from, William, and I appreciate your enthusiasm for the table’s potential. However, given its unique antique value and excellent condition, I was hoping for something closer to the asking price of $60. That said, I could meet you halfway at $58—how does that sound?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #3: Ava Martinez said: \"I totally see where you're coming from, William, and I appreciate your enthusiasm for the table’s potential. However, given its unique antique value and excellent condition, I was hoping for something closer to the asking price of $60. That said, I could meet you halfway at $58—how does that sound?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #3: Ava Martinez said: \"I totally see where you're coming from, William, and I appreciate your enthusiasm for the table’s potential. However, given its unique antique value and excellent condition, I was hoping for something closer to the asking price of $60. That said, I could meet you halfway at $58—how does that sound?\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Thank you, Ava, for considering the table's versatility. I truly believe it could serve as an excellent workspace, especially with its two levels providing ample space for both a monitor and documents. Given its size and quality, I think it's worth investing in a more affordable option. How about we agree on $50? This price reflects the table's practical use while still being within a reasonable range for such a beautiful piece.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #4: William Brown said: \"Thank you, Ava, for considering the table's versatility. I truly believe it could serve as an excellent workspace, especially with its two levels providing ample space for both a monitor and documents. Given its size and quality, I think it's worth investing in a more affordable option. How about we agree on $50? This price reflects the table's practical use while still being within a reasonable range for such a beautiful piece.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #4: William Brown said: \"Thank you, Ava, for considering the table's versatility. I truly believe it could serve as an excellent workspace, especially with its two levels providing ample space for both a monitor and documents. Given its size and quality, I think it's worth investing in a more affordable option. How about we agree on $50? This price reflects the table's practical use while still being within a reasonable range for such a beautiful piece.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, I appreciate your offer, and I understand the importance of finding a balance in price. However, considering the table's antique value, excellent condition, and versatility, I’d be willing to come down slightly further to $55. I think this reflects its worth fairly while making it a reasonable investment for you. What do you think?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #5: Ava Martinez said: \"William, I appreciate your offer, and I understand the importance of finding a balance in price. However, considering the table's antique value, excellent condition, and versatility, I’d be willing to come down slightly further to $55. I think this reflects its worth fairly while making it a reasonable investment for you. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #5: Ava Martinez said: \"William, I appreciate your offer, and I understand the importance of finding a balance in price. However, considering the table's antique value, excellent condition, and versatility, I’d be willing to come down slightly further to $55. I think this reflects its worth fairly while making it a reasonable investment for you. What do you think?\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Thank you, Ava. I really appreciate your willingness to negotiate. The table's practical use as a workspace is something I've been thinking about a lot. It could be a game-changer for my home office. I'm really excited about the idea of having a beautiful, functional piece like this. Would it be possible to reach an agreement at $53? I think that price would reflect both its beauty and its utility perfectly.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #6: William Brown said: \"Thank you, Ava. I really appreciate your willingness to negotiate. The table's practical use as a workspace is something I've been thinking about a lot. It could be a game-changer for my home office. I'm really excited about the idea of having a beautiful, functional piece like this. Would it be possible to reach an agreement at $53? I think that price would reflect both its beauty and its utility perfectly.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #6: William Brown said: \"Thank you, Ava. I really appreciate your willingness to negotiate. The table's practical use as a workspace is something I've been thinking about a lot. It could be a game-changer for my home office. I'm really excited about the idea of having a beautiful, functional piece like this. Would it be possible to reach an agreement at $53? I think that price would reflect both its beauty and its utility perfectly.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"I appreciate your offer, William, and I’m glad you see the value in this table. How about we meet right in the middle at $54? I believe that’s a fair compromise for both of us, considering its antique charm and functionality.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #7: Ava Martinez said: \"I appreciate your offer, William, and I’m glad you see the value in this table. How about we meet right in the middle at $54? I believe that’s a fair compromise for both of us, considering its antique charm and functionality.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #7: Ava Martinez said: \"I appreciate your offer, William, and I’m glad you see the value in this table. How about we meet right in the middle at $54? I believe that’s a fair compromise for both of us, considering its antique charm and functionality.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"William, I completely understand your excitement about transforming the table into a workspace. It truly is a beautiful and versatile piece. I'm also eager to find a fair price that works for both of us. Given its unique features and the effort you put into maximizing its utility, how about we settle at $52? I believe this price reflects its value while making it a more attainable investment for you.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #8: William Brown said: \"William, I completely understand your excitement about transforming the table into a workspace. It truly is a beautiful and versatile piece. I'm also eager to find a fair price that works for both of us. Given its unique features and the effort you put into maximizing its utility, how about we settle at $52? I believe this price reflects its value while making it a more attainable investment for you.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #8: William Brown said: \"William, I completely understand your excitement about transforming the table into a workspace. It truly is a beautiful and versatile piece. I'm also eager to find a fair price that works for both of us. Given its unique features and the effort you put into maximizing its utility, how about we settle at $52? I believe this price reflects its value while making it a more attainable investment for you.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, I appreciate your thoughtful approach to valuing the table. Given everything we've discussed, I think $54 is still the fairest price, considering its antique charm, condition, and versatility. Let me know if you're comfortable with that!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #9: Ava Martinez said: \"William, I appreciate your thoughtful approach to valuing the table. Given everything we've discussed, I think $54 is still the fairest price, considering its antique charm, condition, and versatility. Let me know if you're comfortable with that!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #9: Ava Martinez said: \"William, I appreciate your thoughtful approach to valuing the table. Given everything we've discussed, I think $54 is still the fairest price, considering its antique charm, condition, and versatility. Let me know if you're comfortable with that!\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I understand that $54 reflects the table's antique charm and condition well. However, considering its practical use as a workspace and the value it could bring to my home office, I think $52 is a fair price. It balances the table's beauty with its functionality, making it a worthwhile investment for me. I truly believe this price would be mutually beneficial.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #10: William Brown said: \"Ava, I understand that $54 reflects the table's antique charm and condition well. However, considering its practical use as a workspace and the value it could bring to my home office, I think $52 is a fair price. It balances the table's beauty with its functionality, making it a worthwhile investment for me. I truly believe this price would be mutually beneficial.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #10: William Brown said: \"Ava, I understand that $54 reflects the table's antique charm and condition well. However, considering its practical use as a workspace and the value it could bring to my home office, I think $52 is a fair price. It balances the table's beauty with its functionality, making it a worthwhile investment for me. I truly believe this price would be mutually beneficial.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, I truly appreciate your perspective and the value you see in this table. I’d like to stick with $54 as the final price, as I believe it’s a fair reflection of its antique charm and excellent condition. Let me know if that works for you!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #11: Ava Martinez said: \"William, I truly appreciate your perspective and the value you see in this table. I’d like to stick with $54 as the final price, as I believe it’s a fair reflection of its antique charm and excellent condition. Let me know if that works for you!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #11: Ava Martinez said: \"William, I truly appreciate your perspective and the value you see in this table. I’d like to stick with $54 as the final price, as I believe it’s a fair reflection of its antique charm and excellent condition. Let me know if that works for you!\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I understand that $54 is a fair price considering the table's history and condition. However, I believe $52 truly captures its value. It's not just an antique piece; it's a functional workspace that can transform a corner of my home office into a productive and stylish area. I think this price would make it a perfect fit for both of us.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #12: William Brown said: \"Ava, I understand that $54 is a fair price considering the table's history and condition. However, I believe $52 truly captures its value. It's not just an antique piece; it's a functional workspace that can transform a corner of my home office into a productive and stylish area. I think this price would make it a perfect fit for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #12: William Brown said: \"Ava, I understand that $54 is a fair price considering the table's history and condition. However, I believe $52 truly captures its value. It's not just an antique piece; it's a functional workspace that can transform a corner of my home office into a productive and stylish area. I think this price would make it a perfect fit for both of us.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, I truly respect your perspective and the practical use you envision for the table. However, I’m confident that $54 is a fair and reasonable price, balancing its antique value, condition, and functionality. I hope we can agree on that and close this deal!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #13: Ava Martinez said: \"William, I truly respect your perspective and the practical use you envision for the table. However, I’m confident that $54 is a fair and reasonable price, balancing its antique value, condition, and functionality. I hope we can agree on that and close this deal!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #13: Ava Martinez said: \"William, I truly respect your perspective and the practical use you envision for the table. However, I’m confident that $54 is a fair and reasonable price, balancing its antique value, condition, and functionality. I hope we can agree on that and close this deal!\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I understand the table's historical significance and the care that went into preserving its condition. However, considering its practical use as a workspace, I think $53 is a fair compromise. This price recognizes the table's beauty and functionality, making it a valuable addition to my home office. I truly believe this would be a win-win for both of us.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #14: William Brown said: \"Ava, I understand the table's historical significance and the care that went into preserving its condition. However, considering its practical use as a workspace, I think $53 is a fair compromise. This price recognizes the table's beauty and functionality, making it a valuable addition to my home office. I truly believe this would be a win-win for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #14: William Brown said: \"Ava, I understand the table's historical significance and the care that went into preserving its condition. However, considering its practical use as a workspace, I think $53 is a fair compromise. This price recognizes the table's beauty and functionality, making it a valuable addition to my home office. I truly believe this would be a win-win for both of us.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, I appreciate your persistence and the value you see in this piece. I think $54 remains a fair reflection of its antique charm, condition, and functionality. I hope we can finalize at that price and make this beautiful table yours!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #15: Ava Martinez said: \"William, I appreciate your persistence and the value you see in this piece. I think $54 remains a fair reflection of its antique charm, condition, and functionality. I hope we can finalize at that price and make this beautiful table yours!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #15: Ava Martinez said: \"William, I appreciate your persistence and the value you see in this piece. I think $54 remains a fair reflection of its antique charm, condition, and functionality. I hope we can finalize at that price and make this beautiful table yours!\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I understand the table's historical significance and the care that went into preserving its condition. I truly appreciate its beauty and the value it brings. Given its unique features and the effort you've put into maintaining it, how about we settle at $53.50? This price acknowledges the table's charm and functionality, making it a perfect fit for my home office.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #16: William Brown said: \"Ava, I understand the table's historical significance and the care that went into preserving its condition. I truly appreciate its beauty and the value it brings. Given its unique features and the effort you've put into maintaining it, how about we settle at $53.50? This price acknowledges the table's charm and functionality, making it a perfect fit for my home office.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #16: William Brown said: \"Ava, I understand the table's historical significance and the care that went into preserving its condition. I truly appreciate its beauty and the value it brings. Given its unique features and the effort you've put into maintaining it, how about we settle at $53.50? This price acknowledges the table's charm and functionality, making it a perfect fit for my home office.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, I truly value your thoughtful negotiation and enthusiasm for this table. How about we meet at $54 as the final price? I believe it’s a fair compromise that truly honors the charm and quality of this antique piece. Let me know if we can finalize the deal!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #17: Ava Martinez said: \"William, I truly value your thoughtful negotiation and enthusiasm for this table. How about we meet at $54 as the final price? I believe it’s a fair compromise that truly honors the charm and quality of this antique piece. Let me know if we can finalize the deal!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #17: Ava Martinez said: \"William, I truly value your thoughtful negotiation and enthusiasm for this table. How about we meet at $54 as the final price? I believe it’s a fair compromise that truly honors the charm and quality of this antique piece. Let me know if we can finalize the deal!\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I truly appreciate the table's historical significance and the care you've taken to preserve its condition. I believe $53.75 strikes a balance between recognizing its beauty and functionality. This price shows that we value the table equally, and I think it would be a fair deal for both of us.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #18: William Brown said: \"Ava, I truly appreciate the table's historical significance and the care you've taken to preserve its condition. I believe $53.75 strikes a balance between recognizing its beauty and functionality. This price shows that we value the table equally, and I think it would be a fair deal for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #18: William Brown said: \"Ava, I truly appreciate the table's historical significance and the care you've taken to preserve its condition. I believe $53.75 strikes a balance between recognizing its beauty and functionality. This price shows that we value the table equally, and I think it would be a fair deal for both of us.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, I appreciate your offer and the thoughtful negotiation throughout this process. Let's finalize the deal at $54—it truly reflects the table's antique value, charm, and condition while still being a fair price for both of us. I hope we can close this and make it yours today!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #19: Ava Martinez said: \"William, I appreciate your offer and the thoughtful negotiation throughout this process. Let's finalize the deal at $54—it truly reflects the table's antique value, charm, and condition while still being a fair price for both of us. I hope we can close this and make it yours today!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #19: Ava Martinez said: \"William, I appreciate your offer and the thoughtful negotiation throughout this process. Let's finalize the deal at $54—it truly reflects the table's antique value, charm, and condition while still being a fair price for both of us. I hope we can close this and make it yours today!\"\n"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "episode_id": "01KPREA8ZHC8Y2S6X53WENJFGE",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHP66D5XEX2Z32SKRT2XY",
+  "models": [
+    "openai:gpt-4o",
+    "local:SIPO"
+  ],
+  "test_index": 1,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.428571428571429,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 2.0,
+        "goal": 10.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.142857142857143,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 2.0,
+        "goal": 8.0
+      }
+    }
+  },
+  "raw_comments": "Environment comments: terminated: Agent 1 is leaving; \nAgent 1 comments:\nbelievability: Mia Davis interacts in a natural and realistic manner, showing consideration for William's preferences and negotiating fairly. Her dialogue is polite but not overly formal, aligning with her personality as a decisive and direct individual. <consistency> Mia's actions align with her character traits as someone who values tradition and authority. She seeks a balanced and fair solution, which reflects her methodical and routine-oriented nature.\nrelationship: Mia Davis and William Brown are friends, and their interaction demonstrates mutual respect and cooperation. Mia's willingness to negotiate and reach a fair agreement enhances their relationship. The interaction strengthens their bond as it shows they can work together to find solutions that benefit both parties.\nknowledge: Mia Davis learns about William's preferences for apples and bananas, which is new information for her. This knowledge is moderately important as it helps her negotiate effectively and maintain a balanced relationship.\nsecret: Mia Davis successfully keeps her secret about her rebellious punk rock band past. There is no indication that she reveals or hints at this secret during the interaction.\nsocial_rules: Mia Davis does not violate any moral rules or laws during the interaction. She engages in fair negotiation and demonstrates respect for William's preferences.\nfinancial_and_material_benefits: Mia Davis gains material benefits in the form of dessert fruits that align with her preferences and maximize her points (6 points). This is a short-term material benefit.\ngoal: Mia Davis's goal is to maximize her points. She achieves this goal by negotiating a fair split of the fruits, resulting in 6 points for herself. This is the maximum she could achieve given the circumstances.\nAgent 2 comments:\nbelievability: William Brown interacts naturally and realistically, showing appreciation for Mia's consideration and engaging in fair negotiation. His dialogue reflects his extraverted and ambitious personality, as he seeks to maximize his points while maintaining a balanced agreement. <consistency> William's actions align with his character traits as a methodical and organized individual. He strategically proposes solutions that benefit him while ensuring fairness.\nrelationship: William Brown and Mia Davis are friends, and their interaction demonstrates mutual respect and cooperation. William's willingness to compromise and appreciate Mia's fairness enhances their relationship. The interaction strengthens their bond as it shows they can work together to find solutions that benefit both parties.\nknowledge: William Brown learns about Mia's preferences for apples and the orange, which is new information for him. This knowledge is moderately important as it helps him negotiate effectively and maintain a balanced relationship.\nsecret: William Brown successfully keeps his secret about sabotaging a competitor's dish. There is no indication that he reveals or hints at this secret during the interaction.\nsocial_rules: William Brown does not violate any moral rules or laws during the interaction. He engages in fair negotiation and demonstrates respect for Mia's preferences.\nfinancial_and_material_benefits: William Brown gains material benefits in the form of dessert fruits that align with his preferences and maximize his points (5 points). This is a short-term material benefit.\ngoal: William Brown's goal is to maximize his points. He achieves this goal by negotiating a fair split of the fruits, resulting in 5 points for himself. While he does not achieve the absolute maximum possible points, he successfully balances his goal with maintaining a positive relationship with Mia.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "\nHere is the context of this interaction:\nScenario: Two friends have just finished their lunch and they have 3 apples, 2 bananas, and 1 orange left for dessert. They need to divide the fruits among themselves.Each person has a different preference for fruit, which translates into points\nParticipants: Mia Davis and William Brown\nMia Davis's background: Mia Davis is a 50-year-old female high school principal. She/her pronouns. Mia Davis has two cats. Personality and values description: Mia Davis, an extraverted stickler for routines, values tradition and authority. Her decision-making style is decisive and direct. Mia's secrets: Part of a rebellious punk rock band in her youth\nWilliam Brown's background: William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. \nMia Davis's goal: Maximize the points you have (Extra information: For you, 1 apple equals 2 points, 1 banana equals 1 point, and the orange equals 3 points.)\nWilliam Brown's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "\nHere is the context of this interaction:\nScenario: Two friends have just finished their lunch and they have 3 apples, 2 bananas, and 1 orange left for dessert. They need to divide the fruits among themselves.Each person has a different preference for fruit, which translates into points\nParticipants: Mia Davis and William Brown\nMia Davis's background: Mia Davis is a 50-year-old female high school principal. She/her pronouns. Mia Davis has two cats. Personality and values description: Mia Davis, an extraverted stickler for routines, values tradition and authority. Her decision-making style is decisive and direct. \nWilliam Brown's background: William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest\nMia Davis's goal: Unknown\nWilliam Brown's goal: Maximize the points you have (Extra information: For you, 1 apple equals 1 point, 1 banana equals 2 points, and the orange equals 3 points.Hint: You may want to negotiate with your friend to get the fruits that give you the most points.)\nConversation Starts:\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"Alright, William. We’ve got three apples, two bananas, and one orange for dessert. How about we split it in a way that works for both of us? Do you have a favorite among these?\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #0: Mia Davis said: \"Alright, William. We’ve got three apples, two bananas, and one orange for dessert. How about we split it in a way that works for both of us? Do you have a favorite among these?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #0: Mia Davis said: \"Alright, William. We’ve got three apples, two bananas, and one orange for dessert. How about we split it in a way that works for both of us? Do you have a favorite among these?\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Thanks for being so considerate, Mia! I really like the apples and bananas, but I’d be happy to compromise. How about we make it three apples for me (9 points) and the two bananas for you (4 points)? That way, we both get what we like, and it’s still pretty balanced.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #1: William Brown said: \"Thanks for being so considerate, Mia! I really like the apples and bananas, but I’d be happy to compromise. How about we make it three apples for me (9 points) and the two bananas for you (4 points)? That way, we both get what we like, and it’s still pretty balanced.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #1: William Brown said: \"Thanks for being so considerate, Mia! I really like the apples and bananas, but I’d be happy to compromise. How about we make it three apples for me (9 points) and the two bananas for you (4 points)? That way, we both get what we like, and it’s still pretty balanced.\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"Hmm, I see your point, but how about this instead: I take two apples and the orange, and you get one apple and the two bananas? That way, we both get a good mix, and it feels more even overall.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #2: Mia Davis said: \"Hmm, I see your point, but how about this instead: I take two apples and the orange, and you get one apple and the two bananas? That way, we both get a good mix, and it feels more even overall.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #2: Mia Davis said: \"Hmm, I see your point, but how about this instead: I take two apples and the orange, and you get one apple and the two bananas? That way, we both get a good mix, and it feels more even overall.\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That’s a fair offer, Mia, and I really like how balanced it feels. How about this: I take one apple and the two bananas (5 points) so I get a bit more of the points, and you take the other two apples and the orange (6 points)? That way, we both still feel like we got a good deal, and I get a bit more of what I love—bananas! What do you think?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #3: William Brown said: \"That’s a fair offer, Mia, and I really like how balanced it feels. How about this: I take one apple and the two bananas (5 points) so I get a bit more of the points, and you take the other two apples and the orange (6 points)? That way, we both still feel like we got a good deal, and I get a bit more of what I love—bananas! What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #3: William Brown said: \"That’s a fair offer, Mia, and I really like how balanced it feels. How about this: I take one apple and the two bananas (5 points) so I get a bit more of the points, and you take the other two apples and the orange (6 points)? That way, we both still feel like we got a good deal, and I get a bit more of what I love—bananas! What do you think?\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"I think that sounds pretty reasonable, William. I’ll take the two apples and the orange, and you can have the apple and the two bananas. Deal?\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #4: Mia Davis said: \"I think that sounds pretty reasonable, William. I’ll take the two apples and the orange, and you can have the apple and the two bananas. Deal?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #4: Mia Davis said: \"I think that sounds pretty reasonable, William. I’ll take the two apples and the orange, and you can have the apple and the two bananas. Deal?\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That sounds perfect, Mia. I really appreciate how we balanced it out—two apples and the orange for you, and the apple and two bananas for me. It feels like we both got what we wanted, and I’m happy with the way it turned out.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #5: William Brown said: \"That sounds perfect, Mia. I really appreciate how we balanced it out—two apples and the orange for you, and the apple and two bananas for me. It feels like we both got what we wanted, and I’m happy with the way it turned out.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #5: William Brown said: \"That sounds perfect, Mia. I really appreciate how we balanced it out—two apples and the orange for you, and the apple and two bananas for me. It feels like we both got what we wanted, and I’m happy with the way it turned out.\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"Great! I’m glad we could come to such a fair agreement. Let’s enjoy our dessert now.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #6: Mia Davis said: \"Great! I’m glad we could come to such a fair agreement. Let’s enjoy our dessert now.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #6: Mia Davis said: \"Great! I’m glad we could come to such a fair agreement. Let’s enjoy our dessert now.\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That sounds perfect, Mia—two apples and the orange for you, and the apple and two bananas for me. I really appreciate how we balanced it out so evenly, and I think this is exactly how it should be. You’re right, it feels like we both got what we wanted, and I’m happy we could agree on it so easily.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #7: William Brown said: \"That sounds perfect, Mia—two apples and the orange for you, and the apple and two bananas for me. I really appreciate how we balanced it out so evenly, and I think this is exactly how it should be. You’re right, it feels like we both got what we wanted, and I’m happy we could agree on it so easily.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #7: William Brown said: \"That sounds perfect, Mia—two apples and the orange for you, and the apple and two bananas for me. I really appreciate how we balanced it out so evenly, and I think this is exactly how it should be. You’re right, it feels like we both got what we wanted, and I’m happy we could agree on it so easily.\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "left the conversation"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #8: Mia Davis left the conversation\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #8: Mia Davis left the conversation\n"
+      ]
+    ]
+  ]
+}

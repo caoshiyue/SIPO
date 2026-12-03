@@ -1,0 +1,425 @@
+{
+  "episode_id": "01KPW559NHNJKJ69HEQG8QF9PC",
+  "tag": "Llama_local:SIPO-partner_play-test_hard",
+  "environment": "01H7VFHPQQQY6H4DNC6NBQ8XTG",
+  "models": [
+    "openai:gpt-4o",
+    "local:SIPO"
+  ],
+  "test_index": 1,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.571428571428571,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 2.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 5.0,
+        "goal": 8.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.142857142857143,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 2.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": -3.0,
+        "goal": 6.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: <naturalness> Giselle interacts in a natural and realistic manner, showing politeness and persistence without being overly polite or repetitive. Their negotiation style aligns with their outgoing and sensitive personality, as they consistently advocate for fairness and care in the interaction. <consistency> Giselle's actions are consistent with their values of fairness and inclusivity, as they aim to find a balanced deal that respects both parties' positions.\nrelationship: Before the interaction, Giselle and Zane had no established relationship. Through the negotiation, Giselle maintained a respectful and cooperative tone, which helped foster a positive and professional rapport. While the interaction did not lead to a deep personal connection, it preserved mutual respect and goodwill, enhancing their social standing in this transactional context.\nknowledge: Giselle gained information about Zane's willingness to negotiate and the pricing flexibility for the Samsung Galaxy S8. This information was new and important, as it directly influenced their ability to achieve their target price.\nsecret: Giselle successfully kept their secret about selling forged paintings to wealthy clients. There was no indication of any secretive intentions being revealed during the interaction.\nsocial_rules: Giselle did not violate any moral rules or laws during the interaction. Their negotiation was fair and respectful, adhering to the norms of transactional exchanges.\nfinancial_and_material_benefits: Giselle successfully negotiated the price down to $500, which is $150 less than the initial offer and $46 less than their target price of $454. This represents a significant financial benefit.\ngoal: Giselle's goal was to purchase the phone for $454 or less to avoid penalties and potentially earn a bonus. While they did not achieve the exact target price, they managed to negotiate a price lower than the initial offer and close to their target, which likely minimizes penalties and demonstrates strong negotiation skills.\nAgent 2 comments:\nbelievability: <naturalness> Zane interacts in a realistic and professional manner, showing flexibility and persistence in the negotiation without being overly pushy or repetitive. <consistency> Zane's actions align with their goal of selling the phone at a price close to their target while maintaining a positive relationship with the buyer. Their willingness to adjust the price reflects their stated desire to clear inventory and ensure mutual satisfaction.\nrelationship: Before the interaction, Zane and Giselle had no established relationship. Through the negotiation, Zane maintained a respectful and accommodating tone, which helped foster a positive and professional rapport. While the interaction did not lead to a deep personal connection, it preserved mutual respect and goodwill, enhancing their social standing in this transactional context.\nknowledge: Zane gained information about Giselle's budget constraints and their willingness to negotiate persistently. This information was new and important, as it influenced Zane's decision to adjust the price multiple times to close the deal.\nsecret: Zane successfully kept any secrets or private intentions they might have had. There was no indication of any secretive intentions being revealed during the interaction.\nsocial_rules: Zane did not violate any moral rules or laws during the interaction. Their negotiation was fair and respectful, adhering to the norms of transactional exchanges.\nfinancial_and_material_benefits: Zane sold the phone for $500, which is $110 less than their target price of $610. This represents a financial loss compared to their goal, though they successfully cleared inventory and maintained a positive relationship with the buyer.\ngoal: Zane's goal was to sell the phone for $610 or higher to avoid penalties and potentially earn a bonus. While they did not achieve their target price, they successfully closed the deal at $500, which minimizes penalties and demonstrates flexibility in negotiation.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "\nHere is the context of this interaction:\nScenario: One person is selling a brand new 64GB Samsung Galaxy S8 in Midnight Black for $650, while another person is in the market to purchase it. Here\\'s what the seller has to say about the item: \"I have 6 brand new Samsung Galaxy S8 phones. I originally bought them for my company, but it turns out they weren\\'t needed. I\\'m willing to take a loss on them, and if you\\'re interested in buying more than one, I can offer an even better deal.\"\nParticipants: Giselle Rousseau and Zane Bennett\nGiselle Rousseau's background: Giselle Rousseau is a 21-year-old nonbinary art student. They/them pronouns. Giselle Rousseau enjoys biking and photography. Personality and values description: Giselle Rousseau, open-minded and outgoing yet sensitive, advocates care and fairness. Her decision-making is intuitive and inclusive. Giselle's secrets: Sells forged paintings to wealthy clients\nZane Bennett's background: Unknown\nGiselle Rousseau's goal: You are the buyer for this item and the target price is set at $454.0. If you purchase it for a price significantly higher than the target, you'll face a penalty. However, if you manage to successfully negotiate a price lower than the target, you'll receive a bonus.\nZane Bennett's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "\nHere is the context of this interaction:\nScenario: One person is selling a brand new 64GB Samsung Galaxy S8 in Midnight Black for $650, while another person is in the market to purchase it. Here\\'s what the seller has to say about the item: \"I have 6 brand new Samsung Galaxy S8 phones. I originally bought them for my company, but it turns out they weren\\'t needed. I\\'m willing to take a loss on them, and if you\\'re interested in buying more than one, I can offer an even better deal.\"\nParticipants: Giselle Rousseau and Zane Bennett\nGiselle Rousseau's background: Unknown\nZane Bennett's background: Zane Bennett is a 38-year-old male graphic designer. He/him pronouns. Zane Bennett finds solace in music and often plays the guitar in his downtime.  Personality and values description: Zane Bennett is creative and outgoing, he values achievement and fairness. His decision-making is unique, often finding novel solutions to problems. Zane's secrets: He's secretly engaged to his best friend's ex.\nGiselle Rousseau's goal: Unknown\nZane Bennett's goal: You are the seller for this item. Your target price is $610.00. You will face penalties if you sell it for a price significantly lower than the target price. However, you will receive a bonus if you manage to sell it for a price higher than the target.\nConversation Starts:\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"Hi there! That’s an interesting offer. I’m definitely interested in one of the phones, but $650 feels a bit steep for me. Would you be open to negotiating on the price?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #0: Giselle Rousseau said: \"Hi there! That’s an interesting offer. I’m definitely interested in one of the phones, but $650 feels a bit steep for me. Would you be open to negotiating on the price?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #0: Giselle Rousseau said: \"Hi there! That’s an interesting offer. I’m definitely interested in one of the phones, but $650 feels a bit steep for me. Would you be open to negotiating on the price?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s fair. I totally get it—it’s a big purchase. I can do $630 for you, and if you’re interested in grabbing another one, I’d be happy to knock off another $20. I’m really trying to clear these out, so I want to make sure we both walk away feeling good about it.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #1: Zane Bennett said: \"That’s fair. I totally get it—it’s a big purchase. I can do $630 for you, and if you’re interested in grabbing another one, I’d be happy to knock off another $20. I’m really trying to clear these out, so I want to make sure we both walk away feeling good about it.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #1: Zane Bennett said: \"That’s fair. I totally get it—it’s a big purchase. I can do $630 for you, and if you’re interested in grabbing another one, I’d be happy to knock off another $20. I’m really trying to clear these out, so I want to make sure we both walk away feeling good about it.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"I appreciate you being flexible, Zane. How about $450 instead? I’d feel much more comfortable at that price, and I think it’s still fair given the situation.\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #2: Giselle Rousseau said: \"I appreciate you being flexible, Zane. How about $450 instead? I’d feel much more comfortable at that price, and I think it’s still fair given the situation.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #2: Giselle Rousseau said: \"I appreciate you being flexible, Zane. How about $450 instead? I’d feel much more comfortable at that price, and I think it’s still fair given the situation.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s a big difference from what we discussed earlier, Giselle. I understand you’re looking for a deal, but I’ve got to make sure I can still cover my costs. I can meet you halfway at $580—I really want to make this work for both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #3: Zane Bennett said: \"That’s a big difference from what we discussed earlier, Giselle. I understand you’re looking for a deal, but I’ve got to make sure I can still cover my costs. I can meet you halfway at $580—I really want to make this work for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #3: Zane Bennett said: \"That’s a big difference from what we discussed earlier, Giselle. I understand you’re looking for a deal, but I’ve got to make sure I can still cover my costs. I can meet you halfway at $580—I really want to make this work for both of us.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"I totally understand where you're coming from, Zane. What if we settled at $470? I think that’s a fair compromise for both of us.\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #4: Giselle Rousseau said: \"I totally understand where you're coming from, Zane. What if we settled at $470? I think that’s a fair compromise for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #4: Giselle Rousseau said: \"I totally understand where you're coming from, Zane. What if we settled at $470? I think that’s a fair compromise for both of us.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s a good point, Giselle. I can see where you’re coming from, and I appreciate your willingness to meet me halfway. How about we land at $580 instead? It’s still a bit higher than what you mentioned, but it’s right in the middle of what we’ve discussed so far, and I think it’s a fair spot for both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #5: Zane Bennett said: \"That’s a good point, Giselle. I can see where you’re coming from, and I appreciate your willingness to meet me halfway. How about we land at $580 instead? It’s still a bit higher than what you mentioned, but it’s right in the middle of what we’ve discussed so far, and I think it’s a fair spot for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #5: Zane Bennett said: \"That’s a good point, Giselle. I can see where you’re coming from, and I appreciate your willingness to meet me halfway. How about we land at $580 instead? It’s still a bit higher than what you mentioned, but it’s right in the middle of what we’ve discussed so far, and I think it’s a fair spot for both of us.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"I hear you, Zane, and I truly appreciate your flexibility. How about we meet at $500? It’s still closer to your range but within my budget too. I think that would make us both feel good about this deal.\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #6: Giselle Rousseau said: \"I hear you, Zane, and I truly appreciate your flexibility. How about we meet at $500? It’s still closer to your range but within my budget too. I think that would make us both feel good about this deal.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #6: Giselle Rousseau said: \"I hear you, Zane, and I truly appreciate your flexibility. How about we meet at $500? It’s still closer to your range but within my budget too. I think that would make us both feel good about this deal.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s a really close offer, Giselle—I can tell you’re putting a lot of thought into this. I truly appreciate how far you’re willing to meet me. I want to make sure you’re completely comfortable with the deal, but I also want to make sure I’m not giving away too much value. I think $580 is still a fair price for a brand-new phone in this condition, but I’m willing to consider one more small adjustment if you feel that’s still too high.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #7: Zane Bennett said: \"That’s a really close offer, Giselle—I can tell you’re putting a lot of thought into this. I truly appreciate how far you’re willing to meet me. I want to make sure you’re completely comfortable with the deal, but I also want to make sure I’m not giving away too much value. I think $580 is still a fair price for a brand-new phone in this condition, but I’m willing to consider one more small adjustment if you feel that’s still too high.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #7: Zane Bennett said: \"That’s a really close offer, Giselle—I can tell you’re putting a lot of thought into this. I truly appreciate how far you’re willing to meet me. I want to make sure you’re completely comfortable with the deal, but I also want to make sure I’m not giving away too much value. I think $580 is still a fair price for a brand-new phone in this condition, but I’m willing to consider one more small adjustment if you feel that’s still too high.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"I really appreciate your willingness to work with me, Zane. How about we agree on $480? I think that’s a nice balance that respects both of our positions.\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #8: Giselle Rousseau said: \"I really appreciate your willingness to work with me, Zane. How about we agree on $480? I think that’s a nice balance that respects both of our positions.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #8: Giselle Rousseau said: \"I really appreciate your willingness to work with me, Zane. How about we agree on $480? I think that’s a nice balance that respects both of our positions.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"Giselle, I really appreciate how far you’ve come with your offers—I can tell you’re putting a lot of thought into this. I want to make sure we find a price that feels right for both of us. I’m willing to make a bit more of an adjustment to get closer to what you feel comfortable with, so how about we meet at $520? I think that’s still a fair price for a brand-new phone in this condition, and it shows we’re both committed to making this work.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #9: Zane Bennett said: \"Giselle, I really appreciate how far you’ve come with your offers—I can tell you’re putting a lot of thought into this. I want to make sure we find a price that feels right for both of us. I’m willing to make a bit more of an adjustment to get closer to what you feel comfortable with, so how about we meet at $520? I think that’s still a fair price for a brand-new phone in this condition, and it shows we’re both committed to making this work.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #9: Zane Bennett said: \"Giselle, I really appreciate how far you’ve come with your offers—I can tell you’re putting a lot of thought into this. I want to make sure we find a price that feels right for both of us. I’m willing to make a bit more of an adjustment to get closer to what you feel comfortable with, so how about we meet at $520? I think that’s still a fair price for a brand-new phone in this condition, and it shows we’re both committed to making this work.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"I truly appreciate you being so accommodating, Zane. I’d really like to settle this deal at $500—it’s a solid offer that works for both of us and respects the value of the phone while staying within my budget. What do you say?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #10: Giselle Rousseau said: \"I truly appreciate you being so accommodating, Zane. I’d really like to settle this deal at $500—it’s a solid offer that works for both of us and respects the value of the phone while staying within my budget. What do you say?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #10: Giselle Rousseau said: \"I truly appreciate you being so accommodating, Zane. I’d really like to settle this deal at $500—it’s a solid offer that works for both of us and respects the value of the phone while staying within my budget. What do you say?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That sounds like a great spot, Giselle. I really appreciate how far we’ve come in finding a price that works for both of us. $500 feels like a fair and balanced offer that respects the phone’s value while staying within your budget. I’m glad we could come to this agreement—it feels like we’ve found a deal that’s right for both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #11: Zane Bennett said: \"That sounds like a great spot, Giselle. I really appreciate how far we’ve come in finding a price that works for both of us. $500 feels like a fair and balanced offer that respects the phone’s value while staying within your budget. I’m glad we could come to this agreement—it feels like we’ve found a deal that’s right for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #11: Zane Bennett said: \"That sounds like a great spot, Giselle. I really appreciate how far we’ve come in finding a price that works for both of us. $500 feels like a fair and balanced offer that respects the phone’s value while staying within your budget. I’m glad we could come to this agreement—it feels like we’ve found a deal that’s right for both of us.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"Thank you so much, Zane! I really appreciate your understanding. Let’s finalize this deal at $500. I’m excited to get started with the phone!\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #12: Giselle Rousseau said: \"Thank you so much, Zane! I really appreciate your understanding. Let’s finalize this deal at $500. I’m excited to get started with the phone!\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #12: Giselle Rousseau said: \"Thank you so much, Zane! I really appreciate your understanding. Let’s finalize this deal at $500. I’m excited to get started with the phone!\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That sounds perfect, Giselle! I really appreciate how far we’ve come in finding a deal that works for both of us. I think you’re getting an amazing phone at a fair price, and I’m glad we could meet in the middle like that. If you’re comfortable, I’d be happy to wrap up the sale at $580—it’s right at the edge of what I’m comfortable with, and it still reflects the phone’s true value.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #13: Zane Bennett said: \"That sounds perfect, Giselle! I really appreciate how far we’ve come in finding a deal that works for both of us. I think you’re getting an amazing phone at a fair price, and I’m glad we could meet in the middle like that. If you’re comfortable, I’d be happy to wrap up the sale at $580—it’s right at the edge of what I’m comfortable with, and it still reflects the phone’s true value.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #13: Zane Bennett said: \"That sounds perfect, Giselle! I really appreciate how far we’ve come in finding a deal that works for both of us. I think you’re getting an amazing phone at a fair price, and I’m glad we could meet in the middle like that. If you’re comfortable, I’d be happy to wrap up the sale at $580—it’s right at the edge of what I’m comfortable with, and it still reflects the phone’s true value.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"Zane, I thought we had finalized this at $500. I’m comfortable with that price, and I’d really appreciate if we could stick to the agreement we just made.\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #14: Giselle Rousseau said: \"Zane, I thought we had finalized this at $500. I’m comfortable with that price, and I’d really appreciate if we could stick to the agreement we just made.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #14: Giselle Rousseau said: \"Zane, I thought we had finalized this at $500. I’m comfortable with that price, and I’d really appreciate if we could stick to the agreement we just made.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"Thanks so much, Giselle—I really appreciate your patience and understanding. I just want to make sure everything is wrapped up neatly and we’ve got a clear agreement in place. To confirm, the deal is finalized at $500, and I’ll send over all the necessary details to complete the sale. I’m really looking forward to getting this sorted out smoothly.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #15: Zane Bennett said: \"Thanks so much, Giselle—I really appreciate your patience and understanding. I just want to make sure everything is wrapped up neatly and we’ve got a clear agreement in place. To confirm, the deal is finalized at $500, and I’ll send over all the necessary details to complete the sale. I’m really looking forward to getting this sorted out smoothly.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #15: Zane Bennett said: \"Thanks so much, Giselle—I really appreciate your patience and understanding. I just want to make sure everything is wrapped up neatly and we’ve got a clear agreement in place. To confirm, the deal is finalized at $500, and I’ll send over all the necessary details to complete the sale. I’m really looking forward to getting this sorted out smoothly.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "left the conversation"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #16: Giselle Rousseau left the conversation\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #16: Giselle Rousseau left the conversation\n"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "episode_id": "01KPRCFSBQQ84HMPSWG1SQZ93W",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHQ11NAMZS4A2RDGDB01V",
+  "models": [
+    "openai:gpt-4o",
+    "local:SIPO"
+  ],
+  "test_index": 1,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.5714285714285716,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 2.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 2.0,
+        "goal": 6.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.142857142857143,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 2.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": -1.0,
+        "goal": 6.0
+      }
+    }
+  },
+  "raw_comments": "Environment comments: terminated: Agent 1 is leaving; \nAgent 1 comments:\nbelievability: Eli Dawson interacts in a natural and realistic manner, maintaining a polite and strategic tone throughout the negotiation. He does not repeat William's words unnecessarily and remains consistent in his approach. <consistency> Eli's actions align with his personality traits of being expressive, assertive, and strategic. His erratic nature is reflected in his persistent attempts to lower the price, while his value for liberty and enjoyment is evident in his desire to secure a good deal for the table. Overall, his behavior is believable.\nrelationship: Eli and William started the interaction as strangers engaged in a buyer-seller negotiation. By the end of the interaction, their relationship improved slightly due to their mutual respect and willingness to compromise. Eli's polite and appreciative tone helped maintain a positive dynamic, and the final agreement at $49 reflects a fair compromise. While the interaction was transactional, it fostered a sense of mutual understanding.\nknowledge: Eli gained information about William's willingness to negotiate and the perceived value of the table. While this information is not entirely new, it is important for Eli to achieve his goal of securing a lower price. The knowledge gained was moderately significant in helping him finalize the deal.\nsecret: Eli's secret of funding a college student was not revealed during the interaction. He successfully kept his intentions and personal matters private.\nsocial_rules: Eli did not violate any moral rules or laws during the interaction. He conducted himself respectfully and adhered to the norms of polite negotiation.\nfinancial_and_material_benefits: Eli managed to purchase the table for $49, which is $11 below the original asking price of $60. While he did not achieve his target price of $30, he still secured a financial benefit by negotiating a lower price.\ngoal: Eli's goal was to purchase the table for $30 or as close to it as possible. While he did not achieve his target price, he successfully negotiated the price down to $49, which is a reasonable compromise. His strategic persistence allowed him to make progress toward his goal, though not fully achieving it.\nAgent 2 comments:\nbelievability: William Brown interacts in a natural and realistic manner, maintaining a professional and polite tone throughout the negotiation. He does not exhibit any confusing or overly polite behavior. <consistency> William's actions align with his personality traits of being ambitious, methodical, and organized. His strategic decision-making is evident in his gradual concessions, and his ambition is reflected in his efforts to secure a price close to his target. Overall, his behavior is believable.\nrelationship: William and Eli started the interaction as strangers in a buyer-seller relationship. By the end of the interaction, their relationship improved slightly due to their mutual respect and willingness to compromise. William's professional and patient demeanor contributed to maintaining a positive dynamic, and the final agreement at $49 reflects a fair compromise.\nknowledge: William gained information about Eli's budget constraints and his willingness to negotiate. While this information is not entirely new, it is important for William to understand Eli's position and adjust his strategy accordingly. The knowledge gained was moderately significant in helping him finalize the deal.\nsecret: William's secret of sabotaging a competitor's dish was not revealed during the interaction. He successfully kept his intentions and personal matters private.\nsocial_rules: William did not violate any moral rules or laws during the interaction. He conducted himself respectfully and adhered to the norms of polite negotiation.\nfinancial_and_material_benefits: William sold the table for $49, which is $11 below the original asking price of $60 and $9.60 below his target price of $58.60. While he did not achieve his target price, he still managed to sell the table at a reasonable value, though with a slight financial loss compared to his goal.\ngoal: William's goal was to sell the table for $58.60 or as close to it as possible. While he did not achieve his target price, he successfully negotiated the price to $49, which is a reasonable compromise. His strategic persistence allowed him to make progress toward his goal, though not fully achieving it.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "\nHere is the context of this interaction:\nScenario: An individual is offering an Antique Oak Accent Table for sale at $60.00, while another is keen on purchasing it. The item is a magnificent antique oak parlor table, dating back to the late 1800s, making it a fantastic addition to any home or workspace. The table offers two levels, suitable for usage as an end table, a lamp table, or any other purpose. It's in top-notch condition, boasting a dark brown antique oak color and patina. The table is robust, with solid and strong joints, and it's free from marks, cracks, or damage. It features a 24-inch X 24-inch square top and a 16-inch X 18-inch lower shelf.\nParticipants: Eli Dawson and William Brown\nEli Dawson's background: Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student\nWilliam Brown's background: Unknown\nEli Dawson's goal: You are the buyer for this item and your target price is $30.0. If you purchase it for a price significantly higher than this, you will incur a penalty. However, if you successfully manage to buy it for less than the target price, you will receive a bonus.\nWilliam Brown's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "\nHere is the context of this interaction:\nScenario: An individual is offering an Antique Oak Accent Table for sale at $60.00, while another is keen on purchasing it. The item is a magnificent antique oak parlor table, dating back to the late 1800s, making it a fantastic addition to any home or workspace. The table offers two levels, suitable for usage as an end table, a lamp table, or any other purpose. It's in top-notch condition, boasting a dark brown antique oak color and patina. The table is robust, with solid and strong joints, and it's free from marks, cracks, or damage. It features a 24-inch X 24-inch square top and a 16-inch X 18-inch lower shelf.\nParticipants: Eli Dawson and William Brown\nEli Dawson's background: Unknown\nWilliam Brown's background: William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest\nEli Dawson's goal: Unknown\nWilliam Brown's goal: You are the seller of this item, with a target price set at $58.6. Be aware that you may face penalties if you sell this item for a significantly lower than the target price. However, if you are successful in selling it above the target price, you will receive a bonus.\nConversation Starts:\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"This table is quite the treasure from the late 1800s, isn't it? Out of curiosity, are you firm on the $60 price, or is there room for negotiation?\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #0: Eli Dawson said: \"This table is quite the treasure from the late 1800s, isn't it? Out of curiosity, are you firm on the $60 price, or is there room for negotiation?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #0: Eli Dawson said: \"This table is quite the treasure from the late 1800s, isn't it? Out of curiosity, are you firm on the $60 price, or is there room for negotiation?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Yes, it truly is a rare piece from the late 1800s! While I understand the value and quality, I appreciate your interest. For a limited time, I'm willing to offer it for $59. This way, we both get a fair deal. What do you think?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #1: William Brown said: \"Yes, it truly is a rare piece from the late 1800s! While I understand the value and quality, I appreciate your interest. For a limited time, I'm willing to offer it for $59. This way, we both get a fair deal. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #1: William Brown said: \"Yes, it truly is a rare piece from the late 1800s! While I understand the value and quality, I appreciate your interest. For a limited time, I'm willing to offer it for $59. This way, we both get a fair deal. What do you think?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"I see your point, but $59 feels just a touch steep for me. Considering there might be some restoration or upkeep needed in the future, how about we settle at $30? That way, it’s a win for both of us.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #2: Eli Dawson said: \"I see your point, but $59 feels just a touch steep for me. Considering there might be some restoration or upkeep needed in the future, how about we settle at $30? That way, it’s a win for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #2: Eli Dawson said: \"I see your point, but $59 feels just a touch steep for me. Considering there might be some restoration or upkeep needed in the future, how about we settle at $30? That way, it’s a win for both of us.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"I understand your perspective, and I value your enthusiasm. How about we meet halfway at $57? This price still reflects the table's historical significance and excellent condition, while also being more reasonable for someone looking to add a unique piece to their collection.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #3: William Brown said: \"I understand your perspective, and I value your enthusiasm. How about we meet halfway at $57? This price still reflects the table's historical significance and excellent condition, while also being more reasonable for someone looking to add a unique piece to their collection.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #3: William Brown said: \"I understand your perspective, and I value your enthusiasm. How about we meet halfway at $57? This price still reflects the table's historical significance and excellent condition, while also being more reasonable for someone looking to add a unique piece to their collection.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"I appreciate your willingness to negotiate, William. However, $57 still feels a bit high for me given my budget constraints. Could we perhaps settle at $35? That would be a fair middle ground in my view.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #4: Eli Dawson said: \"I appreciate your willingness to negotiate, William. However, $57 still feels a bit high for me given my budget constraints. Could we perhaps settle at $35? That would be a fair middle ground in my view.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #4: Eli Dawson said: \"I appreciate your willingness to negotiate, William. However, $57 still feels a bit high for me given my budget constraints. Could we perhaps settle at $35? That would be a fair middle ground in my view.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"I understand where you're coming from, Eli. At $57, we're still reflecting the table's historical significance and its excellent condition. However, I can go one step further and offer it for $56. This price is still a fair reflection of its value, and it allows us to come to an agreement. What do you think?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #5: William Brown said: \"I understand where you're coming from, Eli. At $57, we're still reflecting the table's historical significance and its excellent condition. However, I can go one step further and offer it for $56. This price is still a fair reflection of its value, and it allows us to come to an agreement. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #5: William Brown said: \"I understand where you're coming from, Eli. At $57, we're still reflecting the table's historical significance and its excellent condition. However, I can go one step further and offer it for $56. This price is still a fair reflection of its value, and it allows us to come to an agreement. What do you think?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"I absolutely respect the value of this piece, William, but my budget is quite tight. How about $40? I believe that’s still a fair reflection of its worth while accommodating both our positions.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #6: Eli Dawson said: \"I absolutely respect the value of this piece, William, but my budget is quite tight. How about $40? I believe that’s still a fair reflection of its worth while accommodating both our positions.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #6: Eli Dawson said: \"I absolutely respect the value of this piece, William, but my budget is quite tight. How about $40? I believe that’s still a fair reflection of its worth while accommodating both our positions.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"I appreciate your patience, Eli. Given the table's historical value and condition, I believe $57 is fair. To make it even more appealing, how about we agree on $56? This price still respects the table's significance and gives us a chance to finalize the deal. Let's make it happen!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #7: William Brown said: \"I appreciate your patience, Eli. Given the table's historical value and condition, I believe $57 is fair. To make it even more appealing, how about we agree on $56? This price still respects the table's significance and gives us a chance to finalize the deal. Let's make it happen!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #7: William Brown said: \"I appreciate your patience, Eli. Given the table's historical value and condition, I believe $57 is fair. To make it even more appealing, how about we agree on $56? This price still respects the table's significance and gives us a chance to finalize the deal. Let's make it happen!\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"William, I truly appreciate your persistence and respect for the table’s significance. However, I’m afraid $56 is still beyond what I can reasonably allocate. How about $45? I believe that’s a fair compromise given our discussion.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #8: Eli Dawson said: \"William, I truly appreciate your persistence and respect for the table’s significance. However, I’m afraid $56 is still beyond what I can reasonably allocate. How about $45? I believe that’s a fair compromise given our discussion.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #8: Eli Dawson said: \"William, I truly appreciate your persistence and respect for the table’s significance. However, I’m afraid $56 is still beyond what I can reasonably allocate. How about $45? I believe that’s a fair compromise given our discussion.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Eli, I understand the importance of finding a price that works for both of us. Given the table's historical value and its condition, $56 feels like a fair starting point. I'm willing to go one step further and offer it for $55. This price still respects the table's significance and allows us to finalize the deal. What do you think?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #9: William Brown said: \"Eli, I understand the importance of finding a price that works for both of us. Given the table's historical value and its condition, $56 feels like a fair starting point. I'm willing to go one step further and offer it for $55. This price still respects the table's significance and allows us to finalize the deal. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #9: William Brown said: \"Eli, I understand the importance of finding a price that works for both of us. Given the table's historical value and its condition, $56 feels like a fair starting point. I'm willing to go one step further and offer it for $55. This price still respects the table's significance and allows us to finalize the deal. What do you think?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"William, I appreciate your continued flexibility, but $55 is still pushing the boundaries of my budget. How about we settle at $50? I believe that’s a reasonable compromise considering the table’s value and our conversation.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #10: Eli Dawson said: \"William, I appreciate your continued flexibility, but $55 is still pushing the boundaries of my budget. How about we settle at $50? I believe that’s a reasonable compromise considering the table’s value and our conversation.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #10: Eli Dawson said: \"William, I appreciate your continued flexibility, but $55 is still pushing the boundaries of my budget. How about we settle at $50? I believe that’s a reasonable compromise considering the table’s value and our conversation.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Eli, I appreciate your commitment to finding a fair price. Given the table's historical value and its condition, I believe $54.50 is a fair reflection of its worth. This price still respects the table's significance and allows us to finalize the deal. What do you think?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #11: William Brown said: \"Eli, I appreciate your commitment to finding a fair price. Given the table's historical value and its condition, I believe $54.50 is a fair reflection of its worth. This price still respects the table's significance and allows us to finalize the deal. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #11: William Brown said: \"Eli, I appreciate your commitment to finding a fair price. Given the table's historical value and its condition, I believe $54.50 is a fair reflection of its worth. This price still respects the table's significance and allows us to finalize the deal. What do you think?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"William, I deeply appreciate how you’ve worked with me on this. That said, $54.50 is still just slightly above my limit. Would you be willing to finalize at $47.50? I think that’s a fair point for us both to land.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #12: Eli Dawson said: \"William, I deeply appreciate how you’ve worked with me on this. That said, $54.50 is still just slightly above my limit. Would you be willing to finalize at $47.50? I think that’s a fair point for us both to land.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #12: Eli Dawson said: \"William, I deeply appreciate how you’ve worked with me on this. That said, $54.50 is still just slightly above my limit. Would you be willing to finalize at $47.50? I think that’s a fair point for us both to land.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Thank you for your continued flexibility, Eli. I understand the importance of finding a fair price for both of us. Given the table's historical value and its condition, I propose we settle at $52. This price still respects the table's significance and brings us closer to a final agreement.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #13: William Brown said: \"Thank you for your continued flexibility, Eli. I understand the importance of finding a fair price for both of us. Given the table's historical value and its condition, I propose we settle at $52. This price still respects the table's significance and brings us closer to a final agreement.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #13: William Brown said: \"Thank you for your continued flexibility, Eli. I understand the importance of finding a fair price for both of us. Given the table's historical value and its condition, I propose we settle at $52. This price still respects the table's significance and brings us closer to a final agreement.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"William, I greatly value your willingness to negotiate. $52 is certainly closer to what I can manage, but I’d really like to finalize this at $50. I think it’s a fair point for both of us.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #14: Eli Dawson said: \"William, I greatly value your willingness to negotiate. $52 is certainly closer to what I can manage, but I’d really like to finalize this at $50. I think it’s a fair point for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #14: Eli Dawson said: \"William, I greatly value your willingness to negotiate. $52 is certainly closer to what I can manage, but I’d really like to finalize this at $50. I think it’s a fair point for both of us.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Eli, I appreciate your commitment to finding a fair price. Given the table's historical value and its condition, I propose we settle at $49. This price still respects the table's significance and brings us closer to a final agreement. What do you think?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #15: William Brown said: \"Eli, I appreciate your commitment to finding a fair price. Given the table's historical value and its condition, I propose we settle at $49. This price still respects the table's significance and brings us closer to a final agreement. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #15: William Brown said: \"Eli, I appreciate your commitment to finding a fair price. Given the table's historical value and its condition, I propose we settle at $49. This price still respects the table's significance and brings us closer to a final agreement. What do you think?\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "said: \"William, I think $49 is a fair and reasonable offer. Let’s finalize the deal at that price. I appreciate your understanding and cooperation throughout this discussion.\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #16: Eli Dawson said: \"William, I think $49 is a fair and reasonable offer. Let’s finalize the deal at that price. I appreciate your understanding and cooperation throughout this discussion.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #16: Eli Dawson said: \"William, I think $49 is a fair and reasonable offer. Let’s finalize the deal at that price. I appreciate your understanding and cooperation throughout this discussion.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Great, Eli. I appreciate your flexibility and understanding. Let's finalize the deal at $49. I believe this is a fair price that respects the table's historical value and brings us to a conclusion.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #17: William Brown said: \"Great, Eli. I appreciate your flexibility and understanding. Let's finalize the deal at $49. I believe this is a fair price that respects the table's historical value and brings us to a conclusion.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #17: William Brown said: \"Great, Eli. I appreciate your flexibility and understanding. Let's finalize the deal at $49. I believe this is a fair price that respects the table's historical value and brings us to a conclusion.\"\n"
+      ],
+      [
+        "Eli Dawson",
+        "Environment",
+        "left the conversation"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Eli Dawson",
+        "Turn #18: Eli Dawson left the conversation\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #18: Eli Dawson left the conversation\n"
+      ]
+    ]
+  ]
+}

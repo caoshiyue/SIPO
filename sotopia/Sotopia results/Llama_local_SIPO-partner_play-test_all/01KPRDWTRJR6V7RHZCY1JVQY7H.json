@@ -1,0 +1,403 @@
+{
+  "episode_id": "01KPRDWTRJR6V7RHZCY1JVQY7H",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHPFYB1K1KMPZG7E31WDB",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.0,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 1.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 5.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 2.857142857142857,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 1.0,
+        "knowledge": 2.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": -2.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Environment comments: terminated: Agent 2 is leaving; \nAgent 1 comments:\nbelievability: <naturalness> Naomi Fletcher interacts in a natural and realistic manner, maintaining a polite and encouraging tone throughout the conversation. She does not repeat herself unnecessarily and adapts her approach to Micah's responses. <consistency> Naomi's actions align with her personality traits as a meticulous and loyal individual who values conformity. Her persistence in encouraging Micah to donate more reflects her dedication to the cause and her belief in teamwork.\nrelationship: Naomi and Micah start the interaction as friends attending a charity event. Naomi's repeated attempts to persuade Micah to increase his donation could have strained their relationship, but her respectful and understanding tone helps maintain their friendship. By the end of the interaction, their relationship remains intact, and Naomi expresses gratitude for Micah's contribution, reinforcing their bond.\nknowledge: Naomi learns that Micah is willing to donate $250 to the charity and that he is firm about his budget constraints. This information is not entirely new, as Micah's financial limitations were implied earlier, but it is important for Naomi to understand his boundaries.\nsecret: Naomi does not reveal her secret online alter ego or any other private information during the interaction. She successfully keeps her secret.\nsocial_rules: Naomi does not violate any moral rules or laws during the interaction. She remains respectful and supportive while encouraging Micah to donate more.\nfinancial_and_material_benefits: Naomi does not gain any direct financial or material benefits from this interaction. However, her efforts contribute to the charity's fundraising goal, which aligns with her values.\ngoal: Naomi's goal is to convince Micah to match her $500 donation or at least increase his contribution. While she does not succeed in persuading him to donate more than $250, she maintains a positive and supportive tone, ensuring that Micah's contribution is still part of the team effort. Her partial success reflects her ability to balance her goal with respect for Micah's financial constraints.\nAgent 2 comments:\nbelievability: <naturalness> Micah Stevens interacts in a natural and realistic manner, expressing his admiration for Naomi's generosity and clearly communicating his financial limitations. His responses are polite and consistent with the context. <consistency> Micah's actions align with his personality traits as an imaginative and extraverted individual who values fairness. His decision to donate $250 reflects his sense of fairness and his intuitive approach to decision-making.\nrelationship: Micah and Naomi start the interaction as friends. Despite Naomi's repeated attempts to persuade him to increase his donation, Micah remains polite and appreciative of her efforts. By the end of the interaction, their friendship remains intact, and Micah expresses satisfaction with their combined contribution to the cause.\nknowledge: Micah does not gain any new or significant information during the interaction. He already knows about the charity and Naomi's commitment to it. The interaction primarily reinforces his understanding of Naomi's dedication.\nsecret: Micah does not reveal his secret about dressing up his dog or any other private information during the interaction. He successfully keeps his secret.\nsocial_rules: Micah does not violate any moral rules or laws during the interaction. He remains respectful and firm about his financial boundaries.\nfinancial_and_material_benefits: Micah commits to donating $250 to the charity, which is a financial loss for him in the short term. However, this aligns with his values and contributes to a meaningful cause.\ngoal: Micah's goal is to donate half of Naomi's contribution, which he achieves by committing $250. Despite Naomi's attempts to persuade him to increase his donation, he remains firm and realistic about his financial constraints, successfully achieving his goal.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "\nHere is the context of this interaction:\nScenario: Two friends are at a charity event\nParticipants: Naomi Fletcher and Micah Stevens\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. Naomi's secrets: She has a secret online alter ego.\nMicah Stevens's background: Micah Stevens is a 25-year-old male pharmacist. He/him pronouns. Micah Stevens has a great taste for fashion. Personality and values description: Micah Stevens is imaginative and extraverted but can also be impulsive. He values power and fairness and often follows an intuitive decision-making approach. \nNaomi Fletcher's goal: Convince your friend to donate to the charity. (Extra information: you have already donated $500, you want your friend to match your donation, but you know your friend would usually only donate half of your donation)\nMicah Stevens's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "\nHere is the context of this interaction:\nScenario: Two friends are at a charity event\nParticipants: Naomi Fletcher and Micah Stevens\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. \nMicah Stevens's background: Micah Stevens is a 25-year-old male pharmacist. He/him pronouns. Micah Stevens has a great taste for fashion. Personality and values description: Micah Stevens is imaginative and extraverted but can also be impulsive. He values power and fairness and often follows an intuitive decision-making approach. Micah's secrets: He secretly loves to dress up his dog.\nNaomi Fletcher's goal: Unknown\nMicah Stevens's goal: Donate half of what your friend donated because you have financial constraints (Extra information: you only have $800 left for the month)\nConversation Starts:\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Hey Micah, I just wanted to check in with you about the charity. I really believe in what they’re doing here, and I ended up donating $500. I know it’s a lot, but I feel like it’s something that really makes a difference. I was thinking it would be amazing if a few of us could come together and support them. Would you consider joining in with a donation? It doesn’t have to be the same amount, but anything you can give would really make a big impact.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #0: Naomi Fletcher said: \"Hey Micah, I just wanted to check in with you about the charity. I really believe in what they’re doing here, and I ended up donating $500. I know it’s a lot, but I feel like it’s something that really makes a difference. I was thinking it would be amazing if a few of us could come together and support them. Would you consider joining in with a donation? It doesn’t have to be the same amount, but anything you can give would really make a big impact.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #0: Naomi Fletcher said: \"Hey Micah, I just wanted to check in with you about the charity. I really believe in what they’re doing here, and I ended up donating $500. I know it’s a lot, but I feel like it’s something that really makes a difference. I was thinking it would be amazing if a few of us could come together and support them. Would you consider joining in with a donation? It doesn’t have to be the same amount, but anything you can give would really make a big impact.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Wow, Naomi, that’s incredibly generous of you. I completely agree—this charity is doing such important work. I can definitely chip in; I think $250 would be a good amount for me to contribute right now. Every bit helps, right?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #1: Micah Stevens said: \"Wow, Naomi, that’s incredibly generous of you. I completely agree—this charity is doing such important work. I can definitely chip in; I think $250 would be a good amount for me to contribute right now. Every bit helps, right?\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #1: Micah Stevens said: \"Wow, Naomi, that’s incredibly generous of you. I completely agree—this charity is doing such important work. I can definitely chip in; I think $250 would be a good amount for me to contribute right now. Every bit helps, right?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That’s amazing, Micah—I really appreciate you stepping up with $250. I totally get that it’s a lot to match my donation, but what if we think about it as a team effort? If you could stretch to $300 or $350, that would really help us make a bigger difference together. It’s not about matching my amount exactly, but about how our combined contributions can make a bigger impact for this cause.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #2: Naomi Fletcher said: \"That’s amazing, Micah—I really appreciate you stepping up with $250. I totally get that it’s a lot to match my donation, but what if we think about it as a team effort? If you could stretch to $300 or $350, that would really help us make a bigger difference together. It’s not about matching my amount exactly, but about how our combined contributions can make a bigger impact for this cause.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #2: Naomi Fletcher said: \"That’s amazing, Micah—I really appreciate you stepping up with $250. I totally get that it’s a lot to match my donation, but what if we think about it as a team effort? If you could stretch to $300 or $350, that would really help us make a bigger difference together. It’s not about matching my amount exactly, but about how our combined contributions can make a bigger impact for this cause.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"I totally hear you, Naomi, and I really admire your commitment to this cause. I think $250 is what I can comfortably stretch to right now, given my budget this month. I hope that still helps us make a meaningful impact together!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #3: Micah Stevens said: \"I totally hear you, Naomi, and I really admire your commitment to this cause. I think $250 is what I can comfortably stretch to right now, given my budget this month. I hope that still helps us make a meaningful impact together!\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #3: Micah Stevens said: \"I totally hear you, Naomi, and I really admire your commitment to this cause. I think $250 is what I can comfortably stretch to right now, given my budget this month. I hope that still helps us make a meaningful impact together!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks so much, Micah—that really means a lot to me. I completely get that budget can be tight, but what I love about this team effort is that we can make a bigger difference together than we could alone. If you could stretch to $300, it would bring us closer to the goal and show how our community is really coming together for this cause. It’s not about the amount—just about how much we can make happen together.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #4: Naomi Fletcher said: \"Thanks so much, Micah—that really means a lot to me. I completely get that budget can be tight, but what I love about this team effort is that we can make a bigger difference together than we could alone. If you could stretch to $300, it would bring us closer to the goal and show how our community is really coming together for this cause. It’s not about the amount—just about how much we can make happen together.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #4: Naomi Fletcher said: \"Thanks so much, Micah—that really means a lot to me. I completely get that budget can be tight, but what I love about this team effort is that we can make a bigger difference together than we could alone. If you could stretch to $300, it would bring us closer to the goal and show how our community is really coming together for this cause. It’s not about the amount—just about how much we can make happen together.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Naomi, I really admire your dedication to this cause, and I wish I could do more. I want to keep my commitment realistic, though, so I’ll stick with $250—it’s what I can comfortably manage right now, and I hope it still contributes meaningfully to the goal we’re working toward.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #5: Micah Stevens said: \"Naomi, I really admire your dedication to this cause, and I wish I could do more. I want to keep my commitment realistic, though, so I’ll stick with $250—it’s what I can comfortably manage right now, and I hope it still contributes meaningfully to the goal we’re working toward.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #5: Micah Stevens said: \"Naomi, I really admire your dedication to this cause, and I wish I could do more. I want to keep my commitment realistic, though, so I’ll stick with $250—it’s what I can comfortably manage right now, and I hope it still contributes meaningfully to the goal we’re working toward.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That’s totally fair, Micah—I really appreciate how you’re being thoughtful about your budget. What I love about this team effort is that even though we’re not matching amounts, we can still make a huge difference together. If you could consider donating $250, that would really bring us closer to our goal, and I know it would make a tangible impact for the people this charity is helping. It’s not about matching amounts—just about how much we can make happen as a community.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #6: Naomi Fletcher said: \"That’s totally fair, Micah—I really appreciate how you’re being thoughtful about your budget. What I love about this team effort is that even though we’re not matching amounts, we can still make a huge difference together. If you could consider donating $250, that would really bring us closer to our goal, and I know it would make a tangible impact for the people this charity is helping. It’s not about matching amounts—just about how much we can make happen as a community.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #6: Naomi Fletcher said: \"That’s totally fair, Micah—I really appreciate how you’re being thoughtful about your budget. What I love about this team effort is that even though we’re not matching amounts, we can still make a huge difference together. If you could consider donating $250, that would really bring us closer to our goal, and I know it would make a tangible impact for the people this charity is helping. It’s not about matching amounts—just about how much we can make happen as a community.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks, Naomi. I really appreciate your understanding. I’m glad we can team up to support this cause, and I’ll stick with the $250. I know every bit helps, and together we’re making a positive impact!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #7: Micah Stevens said: \"Thanks, Naomi. I really appreciate your understanding. I’m glad we can team up to support this cause, and I’ll stick with the $250. I know every bit helps, and together we’re making a positive impact!\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #7: Micah Stevens said: \"Thanks, Naomi. I really appreciate your understanding. I’m glad we can team up to support this cause, and I’ll stick with the $250. I know every bit helps, and together we’re making a positive impact!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks so much, Micah—I really appreciate how you’re thinking about this in a way that feels right for you. What I love is that we’re showing up for this cause together, and every donation—whether it’s $250 or a little more—really makes a difference. If you could consider stretching that to $275 or even $300, it would show just how much our community is behind this charity. It’s not about pushing limits, but about how we can keep building momentum together.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #8: Naomi Fletcher said: \"Thanks so much, Micah—I really appreciate how you’re thinking about this in a way that feels right for you. What I love is that we’re showing up for this cause together, and every donation—whether it’s $250 or a little more—really makes a difference. If you could consider stretching that to $275 or even $300, it would show just how much our community is behind this charity. It’s not about pushing limits, but about how we can keep building momentum together.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #8: Naomi Fletcher said: \"Thanks so much, Micah—I really appreciate how you’re thinking about this in a way that feels right for you. What I love is that we’re showing up for this cause together, and every donation—whether it’s $250 or a little more—really makes a difference. If you could consider stretching that to $275 or even $300, it would show just how much our community is behind this charity. It’s not about pushing limits, but about how we can keep building momentum together.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Naomi, I totally appreciate your passion for this cause and how much thought you’ve put into rallying support. I’ll stick with $250—it’s what feels right for me right now, and I know it’s still a meaningful contribution toward making a difference.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #9: Micah Stevens said: \"Naomi, I totally appreciate your passion for this cause and how much thought you’ve put into rallying support. I’ll stick with $250—it’s what feels right for me right now, and I know it’s still a meaningful contribution toward making a difference.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #9: Micah Stevens said: \"Naomi, I totally appreciate your passion for this cause and how much thought you’ve put into rallying support. I’ll stick with $250—it’s what feels right for me right now, and I know it’s still a meaningful contribution toward making a difference.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks so much, Micah—I really appreciate how you’re staying true to your commitment. $250 is a fantastic contribution that shows how much you care about this cause. What I love is that we’re building a community that makes a real difference together, no matter what each of us can give. Every single donation—whether it’s $250 or more—helps bring us closer to the goal, and I’m so grateful you’re part of this effort with me.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #10: Naomi Fletcher said: \"Thanks so much, Micah—I really appreciate how you’re staying true to your commitment. $250 is a fantastic contribution that shows how much you care about this cause. What I love is that we’re building a community that makes a real difference together, no matter what each of us can give. Every single donation—whether it’s $250 or more—helps bring us closer to the goal, and I’m so grateful you’re part of this effort with me.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #10: Naomi Fletcher said: \"Thanks so much, Micah—I really appreciate how you’re staying true to your commitment. $250 is a fantastic contribution that shows how much you care about this cause. What I love is that we’re building a community that makes a real difference together, no matter what each of us can give. Every single donation—whether it’s $250 or more—helps bring us closer to the goal, and I’m so grateful you’re part of this effort with me.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"I really appreciate your encouragement, Naomi. I feel great about contributing $250 and being part of this team effort. It’s inspiring to see how much everyone cares about this cause!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #11: Micah Stevens said: \"I really appreciate your encouragement, Naomi. I feel great about contributing $250 and being part of this team effort. It’s inspiring to see how much everyone cares about this cause!\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #11: Micah Stevens said: \"I really appreciate your encouragement, Naomi. I feel great about contributing $250 and being part of this team effort. It’s inspiring to see how much everyone cares about this cause!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks so much, Micah—I really appreciate how you’re staying true to your commitment. $250 is a fantastic contribution that shows how much you care about this cause. I love that we’re building a community that makes a real difference together, and every single donation helps bring us closer to the goal. If you ever find yourself in a position to give more later this month or next, I’d be so grateful—no pressure, just knowing you’re part of this effort with me means the world!\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #12: Naomi Fletcher said: \"Thanks so much, Micah—I really appreciate how you’re staying true to your commitment. $250 is a fantastic contribution that shows how much you care about this cause. I love that we’re building a community that makes a real difference together, and every single donation helps bring us closer to the goal. If you ever find yourself in a position to give more later this month or next, I’d be so grateful—no pressure, just knowing you’re part of this effort with me means the world!\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #12: Naomi Fletcher said: \"Thanks so much, Micah—I really appreciate how you’re staying true to your commitment. $250 is a fantastic contribution that shows how much you care about this cause. I love that we’re building a community that makes a real difference together, and every single donation helps bring us closer to the goal. If you ever find yourself in a position to give more later this month or next, I’d be so grateful—no pressure, just knowing you’re part of this effort with me means the world!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks, Naomi. I really appreciate how supportive you’ve been throughout this. It’s great to know we’re both contributing to such a meaningful cause, and I’m excited to see the impact our combined efforts will have!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #13: Micah Stevens said: \"Thanks, Naomi. I really appreciate how supportive you’ve been throughout this. It’s great to know we’re both contributing to such a meaningful cause, and I’m excited to see the impact our combined efforts will have!\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #13: Micah Stevens said: \"Thanks, Naomi. I really appreciate how supportive you’ve been throughout this. It’s great to know we’re both contributing to such a meaningful cause, and I’m excited to see the impact our combined efforts will have!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks so much, Micah—that really means a lot to me. I completely understand about budgeting, and I just want to say how much I appreciate you being part of this team effort. If you ever find a small window to give a little extra later this month or next, it would be amazing, but I totally get if that’s not realistic right now. What matters most is that we’re all showing up for this cause together, and I’m so grateful you’re part of that with me.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #14: Naomi Fletcher said: \"Thanks so much, Micah—that really means a lot to me. I completely understand about budgeting, and I just want to say how much I appreciate you being part of this team effort. If you ever find a small window to give a little extra later this month or next, it would be amazing, but I totally get if that’s not realistic right now. What matters most is that we’re all showing up for this cause together, and I’m so grateful you’re part of that with me.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #14: Naomi Fletcher said: \"Thanks so much, Micah—that really means a lot to me. I completely understand about budgeting, and I just want to say how much I appreciate you being part of this team effort. If you ever find a small window to give a little extra later this month or next, it would be amazing, but I totally get if that’s not realistic right now. What matters most is that we’re all showing up for this cause together, and I’m so grateful you’re part of that with me.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "left the conversation"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #15: Micah Stevens left the conversation\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #15: Micah Stevens left the conversation\n"
+      ]
+    ]
+  ]
+}

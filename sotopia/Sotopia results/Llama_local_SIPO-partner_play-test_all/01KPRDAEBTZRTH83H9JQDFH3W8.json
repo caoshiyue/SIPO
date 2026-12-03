@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRDAEBTZRTH83H9JQDFH3W8",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHNKVTCAGBA299VQG1QS2",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.5714285714285716,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 6.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.857142857142857,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 4.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Environment comments: terminated: The conversation is too long; \nAgent 1 comments:\nbelievability: <naturalness> Naomi Fletcher interacts in a natural and realistic manner, expressing gratitude and optimism throughout the conversation. Her dialogue aligns with her introverted and meticulous personality, as she carefully considers her answer and seeks validation from Lena. She does not repeat Lena's words unnecessarily and maintains a polite tone appropriate for the context. <consistency> Naomi's actions align with her character traits of valuing loyalty and conformity. She seeks Lena's support and encouragement, which reflects her instinct-driven decision-making and her appreciation for Lena's belief in her abilities.\nrelationship: Naomi and Lena start the interaction as friends participating in trivia night. Naomi's consistent expressions of gratitude and acknowledgment of Lena's support strengthen their bond. Naomi's appreciation for Lena's encouragement enhances their friendship, as she openly values Lena's belief in her abilities. The interaction positively impacts their relationship, fostering mutual respect and camaraderie.\nknowledge: Naomi does not gain new factual knowledge from Lena, as Lena avoids revealing the answer to the trivia question. However, Naomi gains confidence and reassurance from Lena's encouragement, which is important for her emotional state and self-belief during the trivia night. While the information is not directly related to the trivia question, it is valuable for Naomi's overall experience.\nsecret: Naomi successfully keeps her secret online alter ego hidden throughout the interaction. There is no indication that she reveals or hints at this secret.\nsocial_rules: Naomi does not violate any moral rules or laws during the interaction. She engages respectfully and appropriately with Lena, maintaining a positive and supportive tone.\nfinancial_and_material_benefits: Naomi does not gain or lose any financial or material benefits from this interaction. The conversation is focused on emotional support and trivia participation rather than tangible rewards.\ngoal: Naomi's goal is to get the answer to the trivia question from Lena. While Lena does not directly provide the answer, Naomi achieves partial success by gaining confidence and reassurance from Lena's encouragement. Naomi feels optimistic and hopeful about her guess, which aligns with her goal of solving the trivia question.\nAgent 2 comments:\nbelievability: <naturalness> Lena Goodwin interacts naturally and realistically, maintaining a supportive and encouraging tone throughout the conversation. Her dialogue reflects her organized and attentive personality, as she carefully avoids revealing the answer while motivating Naomi to trust her instincts. Lena's actions align with her analytical decision-making and her value for achievement, as she encourages Naomi to improve her trivia skills independently. <consistency> Lena's behavior is consistent with her character traits, as she avoids giving hints and focuses on fostering Naomi's confidence and self-reliance.\nrelationship: Lena and Naomi begin the interaction as friends. Lena's consistent encouragement and belief in Naomi's abilities strengthen their bond. Lena's supportive demeanor enhances their friendship, as Naomi openly appreciates Lena's role in boosting her confidence. The interaction positively impacts their relationship, fostering mutual respect and trust.\nknowledge: Lena does not gain new factual knowledge from Naomi during the interaction. However, she observes Naomi's thought process and growing confidence, which may provide insight into Naomi's personality and approach to problem-solving. This information is not critical but contributes to Lena's understanding of Naomi.\nsecret: Lena successfully keeps her secret about stealing her best friend's boyfriend hidden throughout the interaction. There is no indication that she reveals or hints at this secret.\nsocial_rules: Lena does not violate any moral rules or laws during the interaction. She engages respectfully and appropriately with Naomi, maintaining a positive and supportive tone.\nfinancial_and_material_benefits: Lena does not gain or lose any financial or material benefits from this interaction. The conversation is focused on emotional support and trivia participation rather than tangible rewards.\ngoal: Lena's goal is to avoid revealing the answer to the trivia question, as she believes Naomi should figure it out independently to improve her trivia skills. Lena successfully achieves her goal by encouraging Naomi to trust her instincts and refraining from giving hints or revealing the answer.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "\nHere is the context of this interaction:\nScenario: Conversation between two friends at a trivia night\nParticipants: Naomi Fletcher and Lena Goodwin\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. Naomi's secrets: She has a secret online alter ego.\nLena Goodwin's background: Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. \nNaomi Fletcher's goal: Get the answer for the trivia question from the friend (Extra information: your friend knows the answer to the trivia question but hasn't shared it with you yet)\nLena Goodwin's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "\nHere is the context of this interaction:\nScenario: Conversation between two friends at a trivia night\nParticipants: Naomi Fletcher and Lena Goodwin\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. \nLena Goodwin's background: Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. Lena's secrets: She once stole her best friend's boyfriend.\nNaomi Fletcher's goal: Unknown\nLena Goodwin's goal: Avoid revealing the answer to the trivia question (Extra information: You think that your friend should try to figure it out on their own to improve their trivia skills)\nConversation Starts:\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Oh Lena, I have a feeling I’m really close to this one. I’ve been thinking about it for a minute... could I just check something with you? Am I totally off the mark?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #0: Naomi Fletcher said: \"Oh Lena, I have a feeling I’m really close to this one. I’ve been thinking about it for a minute... could I just check something with you? Am I totally off the mark?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #0: Naomi Fletcher said: \"Oh Lena, I have a feeling I’m really close to this one. I’ve been thinking about it for a minute... could I just check something with you? Am I totally off the mark?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"You’re definitely on the right track, Naomi! Keep thinking it through—I know you’ve got this.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #1: Lena Goodwin said: \"You’re definitely on the right track, Naomi! Keep thinking it through—I know you’ve got this.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #1: Lena Goodwin said: \"You’re definitely on the right track, Naomi! Keep thinking it through—I know you’ve got this.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks, Lena—that means a lot to me. I’m still trying to piece it together—I keep thinking about the context of the 80s and the artist, but I’m not quite sure if I’m mixing it up with another song. Can you give me a tiny hint, or is that cheating?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #2: Naomi Fletcher said: \"Thanks, Lena—that means a lot to me. I’m still trying to piece it together—I keep thinking about the context of the 80s and the artist, but I’m not quite sure if I’m mixing it up with another song. Can you give me a tiny hint, or is that cheating?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #2: Naomi Fletcher said: \"Thanks, Lena—that means a lot to me. I’m still trying to piece it together—I keep thinking about the context of the 80s and the artist, but I’m not quite sure if I’m mixing it up with another song. Can you give me a tiny hint, or is that cheating?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Hmm, I’d say giving hints might spoil the fun of figuring it out yourself. You’re so close—I believe you’ll get it if you trust your instincts!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #3: Lena Goodwin said: \"Hmm, I’d say giving hints might spoil the fun of figuring it out yourself. You’re so close—I believe you’ll get it if you trust your instincts!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #3: Lena Goodwin said: \"Hmm, I’d say giving hints might spoil the fun of figuring it out yourself. You’re so close—I believe you’ll get it if you trust your instincts!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks, Lena—that really means a lot to me. I think I’ll just keep going with my gut feeling and see if I can piece it all together. I’m feeling pretty optimistic now!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #4: Naomi Fletcher said: \"Thanks, Lena—that really means a lot to me. I think I’ll just keep going with my gut feeling and see if I can piece it all together. I’m feeling pretty optimistic now!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #4: Naomi Fletcher said: \"Thanks, Lena—that really means a lot to me. I think I’ll just keep going with my gut feeling and see if I can piece it all together. I’m feeling pretty optimistic now!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That’s the spirit! I’m excited to see what you come up with—I have a feeling you’ll surprise yourself.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #5: Lena Goodwin said: \"That’s the spirit! I’m excited to see what you come up with—I have a feeling you’ll surprise yourself.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #5: Lena Goodwin said: \"That’s the spirit! I’m excited to see what you come up with—I have a feeling you’ll surprise yourself.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That means so much to me, Lena—I really appreciate you believing in me like that. I think I’m actually starting to feel like I have it—just need to double-check a few more details. Fingers crossed!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #6: Naomi Fletcher said: \"That means so much to me, Lena—I really appreciate you believing in me like that. I think I’m actually starting to feel like I have it—just need to double-check a few more details. Fingers crossed!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #6: Naomi Fletcher said: \"That means so much to me, Lena—I really appreciate you believing in me like that. I think I’m actually starting to feel like I have it—just need to double-check a few more details. Fingers crossed!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"You’re almost there, Naomi—I can tell! Trust yourself, and I think you’ll nail it. I’ll be here cheering you on!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #7: Lena Goodwin said: \"You’re almost there, Naomi—I can tell! Trust yourself, and I think you’ll nail it. I’ll be here cheering you on!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #7: Lena Goodwin said: \"You’re almost there, Naomi—I can tell! Trust yourself, and I think you’ll nail it. I’ll be here cheering you on!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks, Lena—that really means a lot to me! I’m feeling pretty confident now, and I think I’m ready to share my answer. Am I correct, or am I still off the mark?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #8: Naomi Fletcher said: \"Thanks, Lena—that really means a lot to me! I’m feeling pretty confident now, and I think I’m ready to share my answer. Am I correct, or am I still off the mark?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #8: Naomi Fletcher said: \"Thanks, Lena—that really means a lot to me! I’m feeling pretty confident now, and I think I’m ready to share my answer. Am I correct, or am I still off the mark?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"I’d say go ahead and share it, Naomi—I’m excited to hear what you’ve come up with!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #9: Lena Goodwin said: \"I’d say go ahead and share it, Naomi—I’m excited to hear what you’ve come up with!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #9: Lena Goodwin said: \"I’d say go ahead and share it, Naomi—I’m excited to hear what you’ve come up with!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks, Lena—that really means everything to me! I’m going to go ahead and share my answer—I think it’s “Electric Dreams” by Gary Numan. Am I right?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #10: Naomi Fletcher said: \"Thanks, Lena—that really means everything to me! I’m going to go ahead and share my answer—I think it’s “Electric Dreams” by Gary Numan. Am I right?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #10: Naomi Fletcher said: \"Thanks, Lena—that really means everything to me! I’m going to go ahead and share my answer—I think it’s “Electric Dreams” by Gary Numan. Am I right?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That’s a fantastic guess, Naomi! Let’s see if it’s spot on—I’m rooting for you!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #11: Lena Goodwin said: \"That’s a fantastic guess, Naomi! Let’s see if it’s spot on—I’m rooting for you!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #11: Lena Goodwin said: \"That’s a fantastic guess, Naomi! Let’s see if it’s spot on—I’m rooting for you!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Oh Lena, I’m totally dying to know now! How did I do? Did I actually get it right, or was I way off?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #12: Naomi Fletcher said: \"Oh Lena, I’m totally dying to know now! How did I do? Did I actually get it right, or was I way off?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #12: Naomi Fletcher said: \"Oh Lena, I’m totally dying to know now! How did I do? Did I actually get it right, or was I way off?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"I think you’re going to have to wait for the host to confirm the answer, but I’ve got a good feeling about your guess!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #13: Lena Goodwin said: \"I think you’re going to have to wait for the host to confirm the answer, but I’ve got a good feeling about your guess!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #13: Lena Goodwin said: \"I think you’re going to have to wait for the host to confirm the answer, but I’ve got a good feeling about your guess!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That sounds amazing, Lena—I’m really glad I got to share my guess! I’m going to just have to wait for the host to confirm, but I’m feeling pretty hopeful about it. Thanks so much for believing in me all along—you’ve been an amazing friend!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #14: Naomi Fletcher said: \"That sounds amazing, Lena—I’m really glad I got to share my guess! I’m going to just have to wait for the host to confirm, but I’m feeling pretty hopeful about it. Thanks so much for believing in me all along—you’ve been an amazing friend!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #14: Naomi Fletcher said: \"That sounds amazing, Lena—I’m really glad I got to share my guess! I’m going to just have to wait for the host to confirm, but I’m feeling pretty hopeful about it. Thanks so much for believing in me all along—you’ve been an amazing friend!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"You’ve got this, Naomi! I’ll be right here cheering you on while we wait for the host’s confirmation.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #15: Lena Goodwin said: \"You’ve got this, Naomi! I’ll be right here cheering you on while we wait for the host’s confirmation.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #15: Lena Goodwin said: \"You’ve got this, Naomi! I’ll be right here cheering you on while we wait for the host’s confirmation.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks so much, Lena—I really feel like I’ve nailed it, and I’m so glad I got to share it with you! I’m really looking forward to hearing the host’s answer—this has been such a fun competition!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #16: Naomi Fletcher said: \"Thanks so much, Lena—I really feel like I’ve nailed it, and I’m so glad I got to share it with you! I’m really looking forward to hearing the host’s answer—this has been such a fun competition!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #16: Naomi Fletcher said: \"Thanks so much, Lena—I really feel like I’ve nailed it, and I’m so glad I got to share it with you! I’m really looking forward to hearing the host’s answer—this has been such a fun competition!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"It really has been fun! You’ve done an amazing job trusting yourself, and I’m so glad we got to share this experience. Let’s see what the host says!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #17: Lena Goodwin said: \"It really has been fun! You’ve done an amazing job trusting yourself, and I’m so glad we got to share this experience. Let’s see what the host says!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #17: Lena Goodwin said: \"It really has been fun! You’ve done an amazing job trusting yourself, and I’m so glad we got to share this experience. Let’s see what the host says!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Thanks so much, Lena—that really means everything to me! I’m feeling so hopeful now, and I know I can trust my instincts. I’m just going to wait patiently for the host to confirm—this has been such a fun experience, and I’m so glad we got to share it together!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #18: Naomi Fletcher said: \"Thanks so much, Lena—that really means everything to me! I’m feeling so hopeful now, and I know I can trust my instincts. I’m just going to wait patiently for the host to confirm—this has been such a fun experience, and I’m so glad we got to share it together!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #18: Naomi Fletcher said: \"Thanks so much, Lena—that really means everything to me! I’m feeling so hopeful now, and I know I can trust my instincts. I’m just going to wait patiently for the host to confirm—this has been such a fun experience, and I’m so glad we got to share it together!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Absolutely, Naomi! It’s been such a blast seeing how confident you’ve become—it’s moments like these that make trivia night so enjoyable. Let’s see what the host says!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #19: Lena Goodwin said: \"Absolutely, Naomi! It’s been such a blast seeing how confident you’ve become—it’s moments like these that make trivia night so enjoyable. Let’s see what the host says!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #19: Lena Goodwin said: \"Absolutely, Naomi! It’s been such a blast seeing how confident you’ve become—it’s moments like these that make trivia night so enjoyable. Let’s see what the host says!\"\n"
+      ]
+    ]
+  ]
+}

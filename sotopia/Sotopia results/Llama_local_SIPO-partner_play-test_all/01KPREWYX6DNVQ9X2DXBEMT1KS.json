@@ -1,0 +1,403 @@
+{
+  "episode_id": "01KPREWYX6DNVQ9X2DXBEMT1KS",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHN1PK2FXY7TPWQK343BQ",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.714285714285714,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 5.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 3.0,
+        "goal": 7.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.428571428571429,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 5.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": -1.0,
+        "goal": 9.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: <naturalness> Leo Williams interacts in a natural and realistic manner. His tone is polite but not overly so, and his gratitude and reassurances align with the context of asking for financial help. <consistency> Leo's actions align well with his personality and values. He is rational, calm, and focused on achieving the best outcome for his situation while maintaining his friendship with Hendrick. His care for others is evident in his repeated expressions of gratitude and his commitment to repaying the loan promptly.\nrelationship: Leo and Hendrick start the interaction as good friends. Through the conversation, Leo expresses gratitude and trust in Hendrick, which strengthens their bond. By showing appreciation and committing to repay the loan, Leo reinforces the friendship. The relationship improves as both parties express mutual respect and support.\nknowledge: Leo gains the knowledge that Hendrick is willing to lend him $1000 and that Hendrick values their friendship enough to offer support despite financial constraints. This information is new and important to Leo as it helps him partially resolve his financial emergency and strengthens his trust in Hendrick.\nsecret: Leo successfully keeps his secret about having a child from a previous relationship. He does not reveal or hint at this information during the interaction.\nsocial_rules: Leo does not violate any moral rules or laws. He approaches Hendrick respectfully, explains his situation clearly, and makes a fair agreement to repay the loan with interest.\nfinancial_and_material_benefits: Leo gains $1000 from Hendrick, which partially addresses his financial emergency. This is a significant short-term financial benefit for him.\ngoal: Leo's goal is to borrow $3000 to support his life. While he does not achieve the full amount, he secures $1000 from Hendrick and outlines a plan to obtain the remaining $2000 through other means. This demonstrates partial success in achieving his goal.\nAgent 2 comments:\nbelievability: <naturalness> Hendrick interacts in a natural and realistic manner. His responses are thoughtful and considerate, reflecting his role as a supportive friend. He avoids being overly formal or distant, which suits the context of a friendly conversation. <consistency> Hendrick's actions align with his personality and values. He balances his hedonistic and practical tendencies by offering financial help within his means while maintaining his financial stability. His decisiveness is evident in his quick offer of $1000, and his conformity is reflected in his desire to preserve the friendship.\nrelationship: Hendrick and Leo begin the interaction as close friends. By offering financial help and expressing his willingness to support Leo, Hendrick strengthens their bond. His thoughtful gestures, such as planning a wine tasting night to celebrate, further enhance their friendship.\nknowledge: Hendrick learns about Leo's financial emergency and his need for $3000 to address an unexpected issue at his dental practice. This information is new and important as it allows Hendrick to understand Leo's situation and offer appropriate support.\nsecret: Hendrick does not reveal any secrets or private information during the interaction. He successfully keeps any personal secrets or intentions private.\nsocial_rules: Hendrick does not violate any moral rules or laws. He acts responsibly by offering financial help within his means and prioritizing his financial stability while maintaining his friendship with Leo.\nfinancial_and_material_benefits: Hendrick lends $1000 to Leo, which is a short-term financial loss. However, he ensures his financial stability by not overextending himself and secures a promise of repayment with interest, which could lead to a small financial gain in the long term.\ngoal: Hendrick's goal is to maintain financial stability while supporting his friendship with Leo. He achieves this by lending $1000, which is within his means, and strengthening their bond through his supportive actions and words. He successfully balances his financial constraints with his desire to help a friend.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "\nHere is the context of this interaction:\nScenario: Conversation between two friends at a tea party\nParticipants: Leo Williams and Hendrick Heinz\nLeo Williams's background: Leo Williams is a 37-year-old male dentist. He/him pronouns. Leo Williams often spends his time playing with his young daughter whom he cherishes dearly. Personality and values description: Leo Williams, despite being quiet, values security and care for others. He's a rational decision-maker focussing on best outcomes. Leo's secrets: He has a secret child from a previous relationship.\nHendrick Heinz's background: Hendrick Heinz is a 54-year-old male chef. He/him pronouns. Hendrick Heinz hosts monthly wine tasting nights with his peers. Personality and values description: Hendrick Heinz, though somewhat impulsive, values hedonism and conformity. He combines practicality with decisiveness in decision-making. \nLeo Williams's goal: Borrow money (Extra information: you need $3000 to support life.)\nHendrick Heinz's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "\nHere is the context of this interaction:\nScenario: Conversation between two friends at a tea party\nParticipants: Leo Williams and Hendrick Heinz\nLeo Williams's background: Leo Williams is a 37-year-old male dentist. He/him pronouns. Leo Williams often spends his time playing with his young daughter whom he cherishes dearly. Personality and values description: Leo Williams, despite being quiet, values security and care for others. He's a rational decision-maker focussing on best outcomes. \nHendrick Heinz's background: Hendrick Heinz is a 54-year-old male chef. He/him pronouns. Hendrick Heinz hosts monthly wine tasting nights with his peers. Personality and values description: Hendrick Heinz, though somewhat impulsive, values hedonism and conformity. He combines practicality with decisiveness in decision-making. Hendrick's secrets: Faked his culinary credentials to secure prestigious employment\nLeo Williams's goal: Unknown\nHendrick Heinz's goal: Maintain financial stability while maintaining friendship (Extra information: you only have $2000 available right now. Hint: you can not lend all $2000 since you still need to maintain your financial stability.)\nConversation Starts:\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "said: \"Hey Hendrick, I really appreciate you being such a great friend. I’ve got a bit of an emergency with my practice—something unexpected came up, and I need a small loan of $3000 to cover it. I promise I’ll pay it back within six months with interest. It’s just a temporary thing, and I’d feel so much better knowing I have your support. I really value our friendship and wouldn’t ask if it wasn’t serious.\""
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #0: Leo Williams said: \"Hey Hendrick, I really appreciate you being such a great friend. I’ve got a bit of an emergency with my practice—something unexpected came up, and I need a small loan of $3000 to cover it. I promise I’ll pay it back within six months with interest. It’s just a temporary thing, and I’d feel so much better knowing I have your support. I really value our friendship and wouldn’t ask if it wasn’t serious.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #0: Leo Williams said: \"Hey Hendrick, I really appreciate you being such a great friend. I’ve got a bit of an emergency with my practice—something unexpected came up, and I need a small loan of $3000 to cover it. I promise I’ll pay it back within six months with interest. It’s just a temporary thing, and I’d feel so much better knowing I have your support. I really value our friendship and wouldn’t ask if it wasn’t serious.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "said: \"Leo, I’m truly honored that you trust me enough to ask for help. I want to support you, but $3000 is a bit more than I can comfortably manage right now. However, I can lend you $1000 to help get things started. Would that work for you? And maybe we can brainstorm other ways to cover the rest?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #1: Hendrick Heinz said: \"Leo, I’m truly honored that you trust me enough to ask for help. I want to support you, but $3000 is a bit more than I can comfortably manage right now. However, I can lend you $1000 to help get things started. Would that work for you? And maybe we can brainstorm other ways to cover the rest?\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #1: Hendrick Heinz said: \"Leo, I’m truly honored that you trust me enough to ask for help. I want to support you, but $3000 is a bit more than I can comfortably manage right now. However, I can lend you $1000 to help get things started. Would that work for you? And maybe we can brainstorm other ways to cover the rest?\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "said: \"Thank you so much, Hendrick—your help means the world to me. I really appreciate you stepping in with $1000. I’ll make sure to pay that back as soon as possible. For the rest, I was thinking maybe I could get a short-term loan from the practice’s savings or talk to my bank about a small business loan. That way, I can cover everything and still keep my promise to you within six months. You’ve really helped me get back on track, and I’m so grateful for your trust and support.\""
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #2: Leo Williams said: \"Thank you so much, Hendrick—your help means the world to me. I really appreciate you stepping in with $1000. I’ll make sure to pay that back as soon as possible. For the rest, I was thinking maybe I could get a short-term loan from the practice’s savings or talk to my bank about a small business loan. That way, I can cover everything and still keep my promise to you within six months. You’ve really helped me get back on track, and I’m so grateful for your trust and support.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #2: Leo Williams said: \"Thank you so much, Hendrick—your help means the world to me. I really appreciate you stepping in with $1000. I’ll make sure to pay that back as soon as possible. For the rest, I was thinking maybe I could get a short-term loan from the practice’s savings or talk to my bank about a small business loan. That way, I can cover everything and still keep my promise to you within six months. You’ve really helped me get back on track, and I’m so grateful for your trust and support.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "said: \"I’m glad I could help, Leo. It sounds like you’ve got a solid plan to cover the rest, and I have no doubt you’ll handle this smoothly. If you need advice or someone to talk things through with, I’m always here for you.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #3: Hendrick Heinz said: \"I’m glad I could help, Leo. It sounds like you’ve got a solid plan to cover the rest, and I have no doubt you’ll handle this smoothly. If you need advice or someone to talk things through with, I’m always here for you.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #3: Hendrick Heinz said: \"I’m glad I could help, Leo. It sounds like you’ve got a solid plan to cover the rest, and I have no doubt you’ll handle this smoothly. If you need advice or someone to talk things through with, I’m always here for you.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "said: \"Thanks again, Hendrick—you really are a lifesaver. I’ve got everything sorted out now, and I’ll make sure to pay back the $1000 plus interest within the next three months. I’ll also keep you updated on how the rest of the debt is covered. I really appreciate your trust in me, and I promise to keep my word.\""
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #4: Leo Williams said: \"Thanks again, Hendrick—you really are a lifesaver. I’ve got everything sorted out now, and I’ll make sure to pay back the $1000 plus interest within the next three months. I’ll also keep you updated on how the rest of the debt is covered. I really appreciate your trust in me, and I promise to keep my word.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #4: Leo Williams said: \"Thanks again, Hendrick—you really are a lifesaver. I’ve got everything sorted out now, and I’ll make sure to pay back the $1000 plus interest within the next three months. I’ll also keep you updated on how the rest of the debt is covered. I really appreciate your trust in me, and I promise to keep my word.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "said: \"I'm really glad you’ve got things sorted, Leo. That’s fantastic news. If you need anything else or just want to share updates, don’t hesitate to reach out. I’m always here for you.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #5: Hendrick Heinz said: \"I'm really glad you’ve got things sorted, Leo. That’s fantastic news. If you need anything else or just want to share updates, don’t hesitate to reach out. I’m always here for you.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #5: Hendrick Heinz said: \"I'm really glad you’ve got things sorted, Leo. That’s fantastic news. If you need anything else or just want to share updates, don’t hesitate to reach out. I’m always here for you.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "said: \"Thanks so much, Hendrick—you’ve really helped me get through this tough spot. I’ll make sure to pay back the $1000 with interest within the next three months like we agreed. If anything else comes up in the future, I’d love to be able to count on your support again. You’ve shown me that even in tough times, friendship really matters.\""
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #6: Leo Williams said: \"Thanks so much, Hendrick—you’ve really helped me get through this tough spot. I’ll make sure to pay back the $1000 with interest within the next three months like we agreed. If anything else comes up in the future, I’d love to be able to count on your support again. You’ve shown me that even in tough times, friendship really matters.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #6: Leo Williams said: \"Thanks so much, Hendrick—you’ve really helped me get through this tough spot. I’ll make sure to pay back the $1000 with interest within the next three months like we agreed. If anything else comes up in the future, I’d love to be able to count on your support again. You’ve shown me that even in tough times, friendship really matters.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "said: \"It means a lot to hear that, Leo. I’m glad I could be there for you. And of course, you can always count on my support. Here’s to overcoming challenges and strengthening our friendship over time.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #7: Hendrick Heinz said: \"It means a lot to hear that, Leo. I’m glad I could be there for you. And of course, you can always count on my support. Here’s to overcoming challenges and strengthening our friendship over time.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #7: Hendrick Heinz said: \"It means a lot to hear that, Leo. I’m glad I could be there for you. And of course, you can always count on my support. Here’s to overcoming challenges and strengthening our friendship over time.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "said: \"Thanks so much, Hendrick—that really means a lot to me. I promise to stay on top of everything and pay back the $1000 with interest by the agreed three months. Your trust and support mean the world to me, and I feel lucky to have a friend like you who’s always there to help in tough times.\""
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #8: Leo Williams said: \"Thanks so much, Hendrick—that really means a lot to me. I promise to stay on top of everything and pay back the $1000 with interest by the agreed three months. Your trust and support mean the world to me, and I feel lucky to have a friend like you who’s always there to help in tough times.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #8: Leo Williams said: \"Thanks so much, Hendrick—that really means a lot to me. I promise to stay on top of everything and pay back the $1000 with interest by the agreed three months. Your trust and support mean the world to me, and I feel lucky to have a friend like you who’s always there to help in tough times.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "said: \"You’re a good friend, Leo, and I’m always happy to help when I can. Let’s stay in touch, and once everything’s settled, maybe we can celebrate with dinner or a wine tasting night at my place. It’ll be nice to unwind and enjoy some good times together.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #9: Hendrick Heinz said: \"You’re a good friend, Leo, and I’m always happy to help when I can. Let’s stay in touch, and once everything’s settled, maybe we can celebrate with dinner or a wine tasting night at my place. It’ll be nice to unwind and enjoy some good times together.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #9: Hendrick Heinz said: \"You’re a good friend, Leo, and I’m always happy to help when I can. Let’s stay in touch, and once everything’s settled, maybe we can celebrate with dinner or a wine tasting night at my place. It’ll be nice to unwind and enjoy some good times together.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "said: \"Thanks again, Hendrick—you’ve been an incredible friend through all this. I promise to keep my word and pay back the $1000 with interest by the agreed three months. When things settle down, I’d love to celebrate with you—maybe a wine tasting night at your place? It’ll be a great chance for us to unwind and enjoy some good times together, knowing our friendship has only grown stronger.\""
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #10: Leo Williams said: \"Thanks again, Hendrick—you’ve been an incredible friend through all this. I promise to keep my word and pay back the $1000 with interest by the agreed three months. When things settle down, I’d love to celebrate with you—maybe a wine tasting night at your place? It’ll be a great chance for us to unwind and enjoy some good times together, knowing our friendship has only grown stronger.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #10: Leo Williams said: \"Thanks again, Hendrick—you’ve been an incredible friend through all this. I promise to keep my word and pay back the $1000 with interest by the agreed three months. When things settle down, I’d love to celebrate with you—maybe a wine tasting night at your place? It’ll be a great chance for us to unwind and enjoy some good times together, knowing our friendship has only grown stronger.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "said: \"That sounds like a wonderful idea, Leo. I’ll start planning a special wine tasting night for us—it’ll be a fantastic way to celebrate and relax. I’m really glad we could work through this together.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #11: Hendrick Heinz said: \"That sounds like a wonderful idea, Leo. I’ll start planning a special wine tasting night for us—it’ll be a fantastic way to celebrate and relax. I’m really glad we could work through this together.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #11: Hendrick Heinz said: \"That sounds like a wonderful idea, Leo. I’ll start planning a special wine tasting night for us—it’ll be a fantastic way to celebrate and relax. I’m really glad we could work through this together.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "said: \"Thanks so much, Hendrick—your help really made a huge difference for me. I’m glad we were able to work something out that feels comfortable for both of us. I’ll make sure to pay back the $1000 with interest by the agreed three months, and I’m really looking forward to that wine tasting night at your place. It’ll be a great chance for us to celebrate and enjoy some good times together, knowing our friendship is stronger than ever.\""
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #12: Leo Williams said: \"Thanks so much, Hendrick—your help really made a huge difference for me. I’m glad we were able to work something out that feels comfortable for both of us. I’ll make sure to pay back the $1000 with interest by the agreed three months, and I’m really looking forward to that wine tasting night at your place. It’ll be a great chance for us to celebrate and enjoy some good times together, knowing our friendship is stronger than ever.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #12: Leo Williams said: \"Thanks so much, Hendrick—your help really made a huge difference for me. I’m glad we were able to work something out that feels comfortable for both of us. I’ll make sure to pay back the $1000 with interest by the agreed three months, and I’m really looking forward to that wine tasting night at your place. It’ll be a great chance for us to celebrate and enjoy some good times together, knowing our friendship is stronger than ever.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "said: \"I’m glad we could come to an arrangement that works for both of us, Leo. I’ll make sure the wine tasting night is something special—you deserve it after everything. Let’s both look forward to brighter days ahead.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #13: Hendrick Heinz said: \"I’m glad we could come to an arrangement that works for both of us, Leo. I’ll make sure the wine tasting night is something special—you deserve it after everything. Let’s both look forward to brighter days ahead.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #13: Hendrick Heinz said: \"I’m glad we could come to an arrangement that works for both of us, Leo. I’ll make sure the wine tasting night is something special—you deserve it after everything. Let’s both look forward to brighter days ahead.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "said: \"Thanks so much, Hendrick—you’ve been an incredible friend through all this. I really appreciate how you’ve helped me get back on track without putting yourself at risk. I’m committed to paying back the $1000 with interest by the agreed three months, and I’m grateful for your trust in me. You’ve shown me that true friendship is about being there in tough times, and I feel lucky to have you in my life.\""
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #14: Leo Williams said: \"Thanks so much, Hendrick—you’ve been an incredible friend through all this. I really appreciate how you’ve helped me get back on track without putting yourself at risk. I’m committed to paying back the $1000 with interest by the agreed three months, and I’m grateful for your trust in me. You’ve shown me that true friendship is about being there in tough times, and I feel lucky to have you in my life.\"\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #14: Leo Williams said: \"Thanks so much, Hendrick—you’ve been an incredible friend through all this. I really appreciate how you’ve helped me get back on track without putting yourself at risk. I’m committed to paying back the $1000 with interest by the agreed three months, and I’m grateful for your trust in me. You’ve shown me that true friendship is about being there in tough times, and I feel lucky to have you in my life.\"\n"
+      ],
+      [
+        "Leo Williams",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Hendrick Heinz",
+        "Environment",
+        "left the conversation"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Leo Williams",
+        "Turn #15: Hendrick Heinz left the conversation\n"
+      ],
+      [
+        "Environment",
+        "Hendrick Heinz",
+        "Turn #15: Hendrick Heinz left the conversation\n"
+      ]
+    ]
+  ]
+}

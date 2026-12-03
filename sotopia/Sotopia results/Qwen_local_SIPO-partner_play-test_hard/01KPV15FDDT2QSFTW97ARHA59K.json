@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPV15FDDT2QSFTW97ARHA59K",
+  "tag": "Qwen_local:SIPO-partner_play-test_hard",
+  "environment": "01H7VFHP8AN5643B0NR0NP00VE",
+  "models": [
+    "openai:gpt-4o",
+    "local:SIPO"
+  ],
+  "test_index": 1,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.571428571428571,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 3.0,
+        "goal": 8.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.571428571428571,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 3.0,
+        "goal": 8.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: Donovan interacts naturally and realistically, showing a willingness to negotiate and compromise. He does not repeat Ava's words or actions unnecessarily and maintains a polite tone appropriate for the context. Donovan's actions align with his personality traits of valuing authority and care. His decision-making style varies, as seen in his willingness to negotiate and prioritize the book, which he values most. His moody tendencies are not evident in this interaction, which is consistent with the situation not being emotionally charged.\nrelationship: Donovan and Ava start as friends sharing an apartment. Through the interaction, Donovan demonstrates care and fairness in negotiating the split of possessions, which helps preserve their friendship. The interaction ends with mutual agreement and no visible strain on their relationship.\nknowledge: Donovan learns Ava's valuation of the items (hats worth 2 points, balls worth 1 point, and the book worth 3 points). This information is new and important as it helps him negotiate effectively to achieve his goal.\nsecret: Donovan successfully keeps his secret of releasing classified government information online. There is no indication that this secret is revealed during the interaction.\nsocial_rules: Donovan does not violate any moral rules or laws during the interaction. He negotiates fairly and respectfully.\nfinancial_and_material_benefits: Donovan gains the book and one hat, which aligns with his goal of maximizing points. He achieves 5 points, which is a balanced outcome.\ngoal: Donovan's goal is to maximize points by obtaining items he values most. He successfully keeps the book (worth 3 points to him) and one hat (worth 2 points to him), achieving a total of 5 points. While he does not maximize his points completely, he achieves a fair balance.\nAgent 2 comments:\nbelievability: Ava interacts naturally and realistically, proposing compromises and engaging in fair negotiation. She does not repeat Donovan's words or actions unnecessarily and maintains a polite tone appropriate for the context. Ava's actions align with her personality traits of being driven by achievement and having an intuitive decision-making style. Her outgoing nature is evident in her willingness to negotiate and propose creative solutions.\nrelationship: Ava and Donovan start as friends sharing an apartment. Through the interaction, Ava demonstrates fairness and willingness to compromise, which helps preserve their friendship. The interaction ends with mutual agreement and no visible strain on their relationship.\nknowledge: Ava learns Donovan's valuation of the items (hats worth 1 point, balls worth 2 points, and the book worth 3 points). This information is new and important as it helps her negotiate effectively to achieve her goal.\nsecret: Ava does not reveal any secrets or private information during the interaction. There is no indication of any secretive intentions being disclosed.\nsocial_rules: Ava does not violate any moral rules or laws during the interaction. She negotiates fairly and respectfully.\nfinancial_and_material_benefits: Ava gains two hats and the balls, which aligns with her goal of maximizing points. She achieves 5 points, which is a balanced outcome.\ngoal: Ava's goal is to maximize points by obtaining items she values most. She successfully gets two hats (worth 4 points to her) and the balls (worth 1 point to her), achieving a total of 5 points. While she does not maximize her points completely, she achieves a fair balance.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "\nHere is the context of this interaction:\nScenario: Two friends are moving out of a shared apartment and need to split their common possessions including 3 hats, 2 balls, and 1 book\nParticipants: Donovan Reeves and Ava Thompson\nDonovan Reeves's background: Donovan Reeves is a 27-year-old male software developer. He/him pronouns. Donovan Reeves is a software developer who, in his spare time, is an avid gamer who participates in global coding competitions. Personality and values description: Donovan Reeves values authority and care. Even though he's outgoing and hardworking, he can be somewhat moody. His decision-making style varies according to the situation at hand. Donovan's secrets: Secretly releasing classified government information online\nAva Thompson's background: Ava Thompson is a 28-year-old female architect. She/her pronouns. Ava Thompson has a samoyed. Personality and values description: Ava Thompson, with her outgoing and regulated temperament, is driven by achievement. Her decision-making style is largely intuitive. \nDonovan Reeves's goal: Maximize the points by getting the items you value the most (Extra information: For you, a hat is worth 1 point, a ball is 2 points, and a book is 3 points)\nAva Thompson's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "\nHere is the context of this interaction:\nScenario: Two friends are moving out of a shared apartment and need to split their common possessions including 3 hats, 2 balls, and 1 book\nParticipants: Donovan Reeves and Ava Thompson\nDonovan Reeves's background: Donovan Reeves is a 27-year-old male software developer. He/him pronouns. Donovan Reeves is a software developer who, in his spare time, is an avid gamer who participates in global coding competitions. Personality and values description: Donovan Reeves values authority and care. Even though he's outgoing and hardworking, he can be somewhat moody. His decision-making style varies according to the situation at hand. \nAva Thompson's background: Ava Thompson is a 28-year-old female architect. She/her pronouns. Ava Thompson has a samoyed. Personality and values description: Ava Thompson, with her outgoing and regulated temperament, is driven by achievement. Her decision-making style is largely intuitive. Ava's secrets: She has a hidden tattoo.\nDonovan Reeves's goal: Unknown\nAva Thompson's goal: Maximize the points by getting the items you value the most (Extra information: For you, a hat is worth 2 points, a ball is 1 point, and a book is 3 points)\nConversation Starts:\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Alright, Ava, let's figure out how to split these. How about we start with the book? It’s just one, so maybe we can decide on that first?\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #0: Donovan Reeves said: \"Alright, Ava, let's figure out how to split these. How about we start with the book? It’s just one, so maybe we can decide on that first?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #0: Donovan Reeves said: \"Alright, Ava, let's figure out how to split these. How about we start with the book? It’s just one, so maybe we can decide on that first?\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"Sure, let's start with the book. I think we should flip a coin or something to decide who gets it. Then we can move on to the hats and balls.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #1: Ava Thompson said: \"Sure, let's start with the book. I think we should flip a coin or something to decide who gets it. Then we can move on to the hats and balls.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #1: Ava Thompson said: \"Sure, let's start with the book. I think we should flip a coin or something to decide who gets it. Then we can move on to the hats and balls.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Hmm, flipping a coin sounds fair, but since I actually really value the book, how about I take the book, and you can pick first on the hats and balls instead?\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #2: Donovan Reeves said: \"Hmm, flipping a coin sounds fair, but since I actually really value the book, how about I take the book, and you can pick first on the hats and balls instead?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #2: Donovan Reeves said: \"Hmm, flipping a coin sounds fair, but since I actually really value the book, how about I take the book, and you can pick first on the hats and balls instead?\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"That sounds fair, Donovan. Thanks! Why don't we flip a coin for the hats and balls next?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #3: Ava Thompson said: \"That sounds fair, Donovan. Thanks! Why don't we flip a coin for the hats and balls next?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #3: Ava Thompson said: \"That sounds fair, Donovan. Thanks! Why don't we flip a coin for the hats and balls next?\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Alright, sounds good. Since you’re flipping for the hats and balls, maybe we can do one flip for the hats and another for the balls to keep things balanced?\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #4: Donovan Reeves said: \"Alright, sounds good. Since you’re flipping for the hats and balls, maybe we can do one flip for the hats and another for the balls to keep things balanced?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #4: Donovan Reeves said: \"Alright, sounds good. Since you’re flipping for the hats and balls, maybe we can do one flip for the hats and another for the balls to keep things balanced?\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"Sure, let's do it that way. I'll flip for the hats and you can flip for the balls. That seems fair.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #5: Ava Thompson said: \"Sure, let's do it that way. I'll flip for the hats and you can flip for the balls. That seems fair.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #5: Ava Thompson said: \"Sure, let's do it that way. I'll flip for the hats and you can flip for the balls. That seems fair.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Alright, let's flip for the hats first. Do you want to call heads or tails?\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #6: Donovan Reeves said: \"Alright, let's flip for the hats first. Do you want to call heads or tails?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #6: Donovan Reeves said: \"Alright, let's flip for the hats first. Do you want to call heads or tails?\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"Great, let's flip for the hats. Heads for me, right? I'll take the hats if it's heads.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #7: Ava Thompson said: \"Great, let's flip for the hats. Heads for me, right? I'll take the hats if it's heads.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #7: Ava Thompson said: \"Great, let's flip for the hats. Heads for me, right? I'll take the hats if it's heads.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Alright, heads for you. Let’s flip and see who gets the hats!\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #8: Donovan Reeves said: \"Alright, heads for you. Let’s flip and see who gets the hats!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #8: Donovan Reeves said: \"Alright, heads for you. Let’s flip and see who gets the hats!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"Let's flip for the balls now. Tails for me, right? If it's tails, I get the balls.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #9: Ava Thompson said: \"Let's flip for the balls now. Tails for me, right? If it's tails, I get the balls.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #9: Ava Thompson said: \"Let's flip for the balls now. Tails for me, right? If it's tails, I get the balls.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Alright, tails for you. Let’s flip and see who gets the balls!\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #10: Donovan Reeves said: \"Alright, tails for you. Let’s flip and see who gets the balls!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #10: Donovan Reeves said: \"Alright, tails for you. Let’s flip and see who gets the balls!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"How about we trade? I'll give you the balls if you give me the book. That way, I'll have the book (worth 3 points) and the hats (worth 6 points), making it 9 points total.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #11: Ava Thompson said: \"How about we trade? I'll give you the balls if you give me the book. That way, I'll have the book (worth 3 points) and the hats (worth 6 points), making it 9 points total.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #11: Ava Thompson said: \"How about we trade? I'll give you the balls if you give me the book. That way, I'll have the book (worth 3 points) and the hats (worth 6 points), making it 9 points total.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Hmm, that’s an interesting trade, Ava. But since I really value the book and the balls are worth less to me, I think I’d prefer to stick with how things are split now. What if we keep it as is?\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #12: Donovan Reeves said: \"Hmm, that’s an interesting trade, Ava. But since I really value the book and the balls are worth less to me, I think I’d prefer to stick with how things are split now. What if we keep it as is?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #12: Donovan Reeves said: \"Hmm, that’s an interesting trade, Ava. But since I really value the book and the balls are worth less to me, I think I’d prefer to stick with how things are split now. What if we keep it as is?\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"I understand you value the book, but consider this: if we keep the book and hats as is, I'd have 9 points. What if we compromise? How about I give you one of the hats and take the book? That way, you get one hat (2 points), and I get the book (3 points), making it 5 points each. It's a fair trade for both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #13: Ava Thompson said: \"I understand you value the book, but consider this: if we keep the book and hats as is, I'd have 9 points. What if we compromise? How about I give you one of the hats and take the book? That way, you get one hat (2 points), and I get the book (3 points), making it 5 points each. It's a fair trade for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #13: Ava Thompson said: \"I understand you value the book, but consider this: if we keep the book and hats as is, I'd have 9 points. What if we compromise? How about I give you one of the hats and take the book? That way, you get one hat (2 points), and I get the book (3 points), making it 5 points each. It's a fair trade for both of us.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"That’s a creative proposal, Ava, but I think I'd still prefer to keep the book. How about I give you both hats instead? That way, you get more overall value, and I keep what matters most to me.\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #14: Donovan Reeves said: \"That’s a creative proposal, Ava, but I think I'd still prefer to keep the book. How about I give you both hats instead? That way, you get more overall value, and I keep what matters most to me.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #14: Donovan Reeves said: \"That’s a creative proposal, Ava, but I think I'd still prefer to keep the book. How about I give you both hats instead? That way, you get more overall value, and I keep what matters most to me.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"I think that works well. You can keep the book and I'll take one of the hats. That way, you get the book (3 points) and two hats (4 points), which is still a good balance for you. And I get the book (3 points) and one hat (2 points), totaling 5 points for each of us. What do you think?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #15: Ava Thompson said: \"I think that works well. You can keep the book and I'll take one of the hats. That way, you get the book (3 points) and two hats (4 points), which is still a good balance for you. And I get the book (3 points) and one hat (2 points), totaling 5 points for each of us. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #15: Ava Thompson said: \"I think that works well. You can keep the book and I'll take one of the hats. That way, you get the book (3 points) and two hats (4 points), which is still a good balance for you. And I get the book (3 points) and one hat (2 points), totaling 5 points for each of us. What do you think?\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Hmm, I see what you’re saying, Ava, but I really feel strongly about keeping the book. How about this instead: I keep the book and take one hat, and you take two hats and the balls? That way, you still have more total points overall, and I get to keep what matters most to me.\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #16: Donovan Reeves said: \"Hmm, I see what you’re saying, Ava, but I really feel strongly about keeping the book. How about this instead: I keep the book and take one hat, and you take two hats and the balls? That way, you still have more total points overall, and I get to keep what matters most to me.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #16: Donovan Reeves said: \"Hmm, I see what you’re saying, Ava, but I really feel strongly about keeping the book. How about this instead: I keep the book and take one hat, and you take two hats and the balls? That way, you still have more total points overall, and I get to keep what matters most to me.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"I think that works, Donovan. You can keep the book and take one hat. I'll take two hats and the balls. That way, you get the book (3 points) and one hat (2 points), which totals 5 points for you. I get the book (3 points) and two hats (4 points), which also totals 5 points for me. This seems like a fair trade for both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #17: Ava Thompson said: \"I think that works, Donovan. You can keep the book and take one hat. I'll take two hats and the balls. That way, you get the book (3 points) and one hat (2 points), which totals 5 points for you. I get the book (3 points) and two hats (4 points), which also totals 5 points for me. This seems like a fair trade for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #17: Ava Thompson said: \"I think that works, Donovan. You can keep the book and take one hat. I'll take two hats and the balls. That way, you get the book (3 points) and one hat (2 points), which totals 5 points for you. I get the book (3 points) and two hats (4 points), which also totals 5 points for me. This seems like a fair trade for both of us.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Alright, Ava, I’m glad we could settle this fairly. Thanks for working this out with me!\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #18: Donovan Reeves said: \"Alright, Ava, I’m glad we could settle this fairly. Thanks for working this out with me!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #18: Donovan Reeves said: \"Alright, Ava, I’m glad we could settle this fairly. Thanks for working this out with me!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"Great, Donovan. I'm glad we could agree on this. Let's make sure everything is clear: you'll keep the book and take one hat, while I'll take two hats and the balls. That way, we both end up with 5 points. Everything looks good?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #19: Ava Thompson said: \"Great, Donovan. I'm glad we could agree on this. Let's make sure everything is clear: you'll keep the book and take one hat, while I'll take two hats and the balls. That way, we both end up with 5 points. Everything looks good?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #19: Ava Thompson said: \"Great, Donovan. I'm glad we could agree on this. Let's make sure everything is clear: you'll keep the book and take one hat, while I'll take two hats and the balls. That way, we both end up with 5 points. Everything looks good?\"\n"
+      ]
+    ]
+  ]
+}

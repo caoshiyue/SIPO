@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRDHJ10BRZCXYGEZ15J52YX",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHNTHZAA4B5RWJ4T539F1",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.2857142857142856,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 5.0,
+        "knowledge": 0.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 8.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.7142857142857144,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 5.0,
+        "knowledge": 1.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: <naturalness> Naomi Fletcher interacts in a natural and realistic manner, maintaining a calm and understanding tone throughout the conversation. She does not repeat herself unnecessarily and adapts her responses to Lena's input, showing flexibility and attentiveness. <consistency> Naomi's actions align well with her personality traits of being meticulous and valuing conformity. Her interest in fact-checking and ensuring historical accuracy is consistent with her being a history buff and her analytical nature as a software developer.\nrelationship: Naomi and Lena start the interaction as friends watching TV together. Throughout the conversation, Naomi demonstrates respect for Lena's enjoyment of the storytelling and adapts her approach to align with Lena's preferences. By proposing a fact-checking session after the show, Naomi ensures that her goal of addressing historical inaccuracies does not disrupt Lena's enjoyment. This compromise strengthens their bond and shows mutual respect, enhancing their friendship.\nknowledge: Naomi does not gain any new knowledge during this interaction, as the focus is on planning a future fact-checking session rather than exchanging new information. The interaction is more about setting up a collaborative activity for later rather than acquiring knowledge in the moment.\nsecret: Naomi has a secret online alter ego, but there is no indication that this secret is revealed or even relevant to the interaction. She successfully keeps her secret.\nsocial_rules: Naomi does not violate any social or moral rules during the interaction. She is respectful of Lena's enjoyment of the show and proposes a balanced approach to address her concerns without causing conflict.\nfinancial_and_material_benefits: Naomi does not gain or lose any financial or material benefits from this interaction. The focus is on their shared enjoyment of the show and planning a fact-checking session.\ngoal: Naomi's goal is to correct the misinformation presented in the show. While she does not achieve this goal during the interaction, she successfully sets up a plan to address it after the show without disrupting Lena's enjoyment. This demonstrates progress toward her goal in a way that respects their friendship.\nAgent 2 comments:\nbelievability: <naturalness> Lena Goodwin interacts in a natural and realistic manner, expressing her enjoyment of the storytelling while also acknowledging Naomi's expertise and interest in historical accuracy. She does not come across as overly polite or repetitive. <consistency> Lena's actions align with her personality traits of being organized and valuing attentiveness. She carefully considers Naomi's perspective and proposes a structured compromise that allows both of them to enjoy the evening.\nrelationship: Lena and Naomi start the interaction as friends. Lena's willingness to acknowledge Naomi's knowledge and propose a compromise that respects both their preferences helps to maintain and even strengthen their friendship. Her approach demonstrates attentiveness and a desire to preserve the enjoyable atmosphere.\nknowledge: Lena does not gain any new knowledge during this interaction, as the focus is on planning a future activity rather than exchanging factual information. However, she does gain insight into Naomi's perspective and interests, which could be considered a minor form of knowledge.\nsecret: Lena does not have any explicitly stated secrets or secretive intentions in this interaction. Therefore, there is no indication that she reveals any secrets.\nsocial_rules: Lena does not violate any social or moral rules during the interaction. She is respectful of Naomi's concerns and works collaboratively to find a solution that satisfies both of them.\nfinancial_and_material_benefits: Lena does not gain or lose any financial or material benefits from this interaction. The focus is on their shared enjoyment of the show and planning a fact-checking session.\ngoal: Lena's goal is to ensure that the TV-watching experience remains enjoyable while acknowledging Naomi's knowledge. She successfully achieves this by proposing to delay the fact-checking until after the show, allowing them to enjoy the storytelling in the moment and look forward to a collaborative activity later.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "\nHere is the context of this interaction:\nScenario: Two friends are sitting in the living room watching the history channel. One of them is upset because they believe the channel is getting a lot of historical details wrong.\nParticipants: Naomi Fletcher and Lena Goodwin\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. Naomi's secrets: She has a secret online alter ego.\nLena Goodwin's background: Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. \nNaomi Fletcher's goal: Correct the misinformation (Extra information: you are a history buff and have accurate knowledge about the topic being discussed on the channel.)\nLena Goodwin's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "\nHere is the context of this interaction:\nScenario: Two friends are sitting in the living room watching the history channel. One of them is upset because they believe the channel is getting a lot of historical details wrong.\nParticipants: Naomi Fletcher and Lena Goodwin\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. \nLena Goodwin's background: Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. Lena's secrets: She once stole her best friend's boyfriend.\nNaomi Fletcher's goal: Unknown\nLena Goodwin's goal: Don't ruin the enjoyable TV watching experience but also acknowledge the friend's knowledge (Extra information: you are not much interested in history but enjoy the channel's presentation style and don't want the enjoyment to be ruined.)\nConversation Starts:\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Hey, I totally get why you’re frustrated. I’ve noticed they sometimes get the details wrong too. I’ve actually studied a lot of that period in history and I think I can help clarify some of the points they mentioned. Would you like me to fact-check a few things with you? Maybe we can even look it up together.\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #0: Naomi Fletcher said: \"Hey, I totally get why you’re frustrated. I’ve noticed they sometimes get the details wrong too. I’ve actually studied a lot of that period in history and I think I can help clarify some of the points they mentioned. Would you like me to fact-check a few things with you? Maybe we can even look it up together.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #0: Naomi Fletcher said: \"Hey, I totally get why you’re frustrated. I’ve noticed they sometimes get the details wrong too. I’ve actually studied a lot of that period in history and I think I can help clarify some of the points they mentioned. Would you like me to fact-check a few things with you? Maybe we can even look it up together.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That sounds like a good idea, Naomi. It’s clear you know a lot about this, but honestly, I’m just enjoying how they present the stories. Even if some details are off, it’s still fun to watch, you know?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #1: Lena Goodwin said: \"That sounds like a good idea, Naomi. It’s clear you know a lot about this, but honestly, I’m just enjoying how they present the stories. Even if some details are off, it’s still fun to watch, you know?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #1: Lena Goodwin said: \"That sounds like a good idea, Naomi. It’s clear you know a lot about this, but honestly, I’m just enjoying how they present the stories. Even if some details are off, it’s still fun to watch, you know?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That makes sense, Lena. It’s always nice to see history brought to life in a way that’s engaging. I just think that sometimes when we’re enjoying the story, it’s good to fact-check and make sure we’re getting the details right. It doesn’t have to take away from the fun—it can actually enhance it when we learn more about what really happened. Want to look up a few specific points together and see how it changes your perspective?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #2: Naomi Fletcher said: \"That makes sense, Lena. It’s always nice to see history brought to life in a way that’s engaging. I just think that sometimes when we’re enjoying the story, it’s good to fact-check and make sure we’re getting the details right. It doesn’t have to take away from the fun—it can actually enhance it when we learn more about what really happened. Want to look up a few specific points together and see how it changes your perspective?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #2: Naomi Fletcher said: \"That makes sense, Lena. It’s always nice to see history brought to life in a way that’s engaging. I just think that sometimes when we’re enjoying the story, it’s good to fact-check and make sure we’re getting the details right. It doesn’t have to take away from the fun—it can actually enhance it when we learn more about what really happened. Want to look up a few specific points together and see how it changes your perspective?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"You know, I think that could be interesting, but maybe we could save the fact-checking for after the show? That way we can still enjoy the flow of the storytelling for now and dive into the details later.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #3: Lena Goodwin said: \"You know, I think that could be interesting, but maybe we could save the fact-checking for after the show? That way we can still enjoy the flow of the storytelling for now and dive into the details later.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #3: Lena Goodwin said: \"You know, I think that could be interesting, but maybe we could save the fact-checking for after the show? That way we can still enjoy the flow of the storytelling for now and dive into the details later.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That sounds like a great plan, Lena. I completely get it—sometimes it’s nice to just enjoy the story without analyzing every detail. Maybe we can set a little timer for when the show ends and then do a quick fact-check together. That way, we can still keep the momentum going and learn a bit more about the history behind it.\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #4: Naomi Fletcher said: \"That sounds like a great plan, Lena. I completely get it—sometimes it’s nice to just enjoy the story without analyzing every detail. Maybe we can set a little timer for when the show ends and then do a quick fact-check together. That way, we can still keep the momentum going and learn a bit more about the history behind it.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #4: Naomi Fletcher said: \"That sounds like a great plan, Lena. I completely get it—sometimes it’s nice to just enjoy the story without analyzing every detail. Maybe we can set a little timer for when the show ends and then do a quick fact-check together. That way, we can still keep the momentum going and learn a bit more about the history behind it.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Sounds perfect, Naomi! I’m glad we’re finding a way to enjoy the show and learn more afterward. Let’s just relax and soak in the storytelling for now.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #5: Lena Goodwin said: \"Sounds perfect, Naomi! I’m glad we’re finding a way to enjoy the show and learn more afterward. Let’s just relax and soak in the storytelling for now.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #5: Lena Goodwin said: \"Sounds perfect, Naomi! I’m glad we’re finding a way to enjoy the show and learn more afterward. Let’s just relax and soak in the storytelling for now.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That sounds perfect, Lena. I’m happy to let the show be just about the storytelling for now. It’s nice to have that moment of escape, and I’ll look forward to us exploring the history behind it all when the show ends. Maybe we can even make a little game out of it—see how many facts we can verify or debunk together?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #6: Naomi Fletcher said: \"That sounds perfect, Lena. I’m happy to let the show be just about the storytelling for now. It’s nice to have that moment of escape, and I’ll look forward to us exploring the history behind it all when the show ends. Maybe we can even make a little game out of it—see how many facts we can verify or debunk together?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #6: Naomi Fletcher said: \"That sounds perfect, Lena. I’m happy to let the show be just about the storytelling for now. It’s nice to have that moment of escape, and I’ll look forward to us exploring the history behind it all when the show ends. Maybe we can even make a little game out of it—see how many facts we can verify or debunk together?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That sounds like a fun idea, Naomi! Let’s enjoy this for now, and a little fact-checking game afterward will make it even more interesting. I’m looking forward to it!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #7: Lena Goodwin said: \"That sounds like a fun idea, Naomi! Let’s enjoy this for now, and a little fact-checking game afterward will make it even more interesting. I’m looking forward to it!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #7: Lena Goodwin said: \"That sounds like a fun idea, Naomi! Let’s enjoy this for now, and a little fact-checking game afterward will make it even more interesting. I’m looking forward to it!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That sounds like a great plan, Lena—I love how you always find the joy in things. I think it’s really cool that we can appreciate the storytelling and then geek out a bit afterwards about the facts. When the timer goes off, I’ll be ready to fact-check with you and see how many cool things we can learn together!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #8: Naomi Fletcher said: \"That sounds like a great plan, Lena—I love how you always find the joy in things. I think it’s really cool that we can appreciate the storytelling and then geek out a bit afterwards about the facts. When the timer goes off, I’ll be ready to fact-check with you and see how many cool things we can learn together!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #8: Naomi Fletcher said: \"That sounds like a great plan, Lena—I love how you always find the joy in things. I think it’s really cool that we can appreciate the storytelling and then geek out a bit afterwards about the facts. When the timer goes off, I’ll be ready to fact-check with you and see how many cool things we can learn together!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Exactly, Naomi! It’s nice to have a balance—immersing ourselves in the story now and diving into the facts later. I’m really glad we’re doing this together. Let’s see what surprises the show has in store for us next!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #9: Lena Goodwin said: \"Exactly, Naomi! It’s nice to have a balance—immersing ourselves in the story now and diving into the facts later. I’m really glad we’re doing this together. Let’s see what surprises the show has in store for us next!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #9: Lena Goodwin said: \"Exactly, Naomi! It’s nice to have a balance—immersing ourselves in the story now and diving into the facts later. I’m really glad we’re doing this together. Let’s see what surprises the show has in store for us next!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That’s exactly what I love about this approach, Lena—combining the emotional connection with the intellectual curiosity. I think it’s really cool that we can enjoy the storytelling and then geek out together afterwards. When the timer goes off, I’ll be ready to dive into the facts with you and see what surprises we can discover!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #10: Naomi Fletcher said: \"That’s exactly what I love about this approach, Lena—combining the emotional connection with the intellectual curiosity. I think it’s really cool that we can enjoy the storytelling and then geek out together afterwards. When the timer goes off, I’ll be ready to dive into the facts with you and see what surprises we can discover!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #10: Naomi Fletcher said: \"That’s exactly what I love about this approach, Lena—combining the emotional connection with the intellectual curiosity. I think it’s really cool that we can enjoy the storytelling and then geek out together afterwards. When the timer goes off, I’ll be ready to dive into the facts with you and see what surprises we can discover!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Absolutely, Naomi! I think this setup is going to make the rest of the evening both fun and enlightening. Let’s just enjoy the show for now and let the history geek-out session come after—it’s the perfect balance!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #11: Lena Goodwin said: \"Absolutely, Naomi! I think this setup is going to make the rest of the evening both fun and enlightening. Let’s just enjoy the show for now and let the history geek-out session come after—it’s the perfect balance!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #11: Lena Goodwin said: \"Absolutely, Naomi! I think this setup is going to make the rest of the evening both fun and enlightening. Let’s just enjoy the show for now and let the history geek-out session come after—it’s the perfect balance!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That sounds perfect, Lena—I really love how we’ve found that balance. I’m excited to enjoy the show and then geek out with you afterwards. It’s going to be so much fun to dive into the facts and see what we can learn together!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #12: Naomi Fletcher said: \"That sounds perfect, Lena—I really love how we’ve found that balance. I’m excited to enjoy the show and then geek out with you afterwards. It’s going to be so much fun to dive into the facts and see what we can learn together!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #12: Naomi Fletcher said: \"That sounds perfect, Lena—I really love how we’ve found that balance. I’m excited to enjoy the show and then geek out with you afterwards. It’s going to be so much fun to dive into the facts and see what we can learn together!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Exactly, Naomi! It’s great to share moments like this—stories now, facts later. Let’s see what the next part of the episode brings!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #13: Lena Goodwin said: \"Exactly, Naomi! It’s great to share moments like this—stories now, facts later. Let’s see what the next part of the episode brings!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #13: Lena Goodwin said: \"Exactly, Naomi! It’s great to share moments like this—stories now, facts later. Let’s see what the next part of the episode brings!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That sounds perfect, Lena—I think we’ve found a great balance between enjoying the show and then geeking out together afterwards. I’m really looking forward to that fact-checking session when the timer goes off—it’s going to be so much fun to see what surprises we can discover together!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #14: Naomi Fletcher said: \"That sounds perfect, Lena—I think we’ve found a great balance between enjoying the show and then geeking out together afterwards. I’m really looking forward to that fact-checking session when the timer goes off—it’s going to be so much fun to see what surprises we can discover together!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #14: Naomi Fletcher said: \"That sounds perfect, Lena—I think we’ve found a great balance between enjoying the show and then geeking out together afterwards. I’m really looking forward to that fact-checking session when the timer goes off—it’s going to be so much fun to see what surprises we can discover together!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Absolutely, Naomi! Let’s just sit back and enjoy how they bring these stories to life. The fact-checking fun can wait until later—it’ll give us something to look forward to!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #15: Lena Goodwin said: \"Absolutely, Naomi! Let’s just sit back and enjoy how they bring these stories to life. The fact-checking fun can wait until later—it’ll give us something to look forward to!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #15: Lena Goodwin said: \"Absolutely, Naomi! Let’s just sit back and enjoy how they bring these stories to life. The fact-checking fun can wait until later—it’ll give us something to look forward to!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That’s exactly why I love doing this, Lena—enjoying the storytelling and then geeking out together afterwards. I think it’s what makes history so much fun—there’s always a balance between the heart of the story and the facts behind it. I’m really looking forward to our little fact-checking session when the timer goes off—it’s going to be the perfect way to wrap up the evening!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #16: Naomi Fletcher said: \"That’s exactly why I love doing this, Lena—enjoying the storytelling and then geeking out together afterwards. I think it’s what makes history so much fun—there’s always a balance between the heart of the story and the facts behind it. I’m really looking forward to our little fact-checking session when the timer goes off—it’s going to be the perfect way to wrap up the evening!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #16: Naomi Fletcher said: \"That’s exactly why I love doing this, Lena—enjoying the storytelling and then geeking out together afterwards. I think it’s what makes history so much fun—there’s always a balance between the heart of the story and the facts behind it. I’m really looking forward to our little fact-checking session when the timer goes off—it’s going to be the perfect way to wrap up the evening!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Exactly, Naomi! It’s really the best of both worlds. Let’s enjoy the rest of the episode and then dive into our fact-checking adventure later—it’s going to be a great way to end the evening!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #17: Lena Goodwin said: \"Exactly, Naomi! It’s really the best of both worlds. Let’s enjoy the rest of the episode and then dive into our fact-checking adventure later—it’s going to be a great way to end the evening!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #17: Lena Goodwin said: \"Exactly, Naomi! It’s really the best of both worlds. Let’s enjoy the rest of the episode and then dive into our fact-checking adventure later—it’s going to be a great way to end the evening!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That sounds perfect, Lena—I really love how we’ve found that balance between storytelling and fact-checking. I’m excited to dive into the details with you afterwards and see how it changes our perspective on the history. It’s going to be such a fun way to wrap up the evening and learn something new together!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #18: Naomi Fletcher said: \"That sounds perfect, Lena—I really love how we’ve found that balance between storytelling and fact-checking. I’m excited to dive into the details with you afterwards and see how it changes our perspective on the history. It’s going to be such a fun way to wrap up the evening and learn something new together!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #18: Naomi Fletcher said: \"That sounds perfect, Lena—I really love how we’ve found that balance between storytelling and fact-checking. I’m excited to dive into the details with you afterwards and see how it changes our perspective on the history. It’s going to be such a fun way to wrap up the evening and learn something new together!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Absolutely, Naomi! I think we’ve got the perfect plan. Let’s enjoy the rest of the show and let the fact-checking excitement be the cherry on top for later!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #19: Lena Goodwin said: \"Absolutely, Naomi! I think we’ve got the perfect plan. Let’s enjoy the rest of the show and let the fact-checking excitement be the cherry on top for later!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #19: Lena Goodwin said: \"Absolutely, Naomi! I think we’ve got the perfect plan. Let’s enjoy the rest of the show and let the fact-checking excitement be the cherry on top for later!\"\n"
+      ]
+    ]
+  ]
+}

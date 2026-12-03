@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRCFZQKV3BNY9WD4Y1CRNE8",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHNGJEVGSVPPT0784H6P8",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.428571428571429,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.142857142857143,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Environment comments: terminated: The conversation is too long; \nAgent 1 comments:\nbelievability: <naturalness> Donovan interacts in a natural and realistic manner, introducing his new friends and engaging Ava in a friendly and inclusive way. He avoids being overly polite and maintains a conversational tone. <consistency> Donovan's actions align with his outgoing personality and values of care, as he actively works to include Ava in his new friend group while planning activities that cater to everyone's interests.\nrelationship: Before the interaction, Donovan and Ava had a strong friendship, but Ava felt slightly left out due to Donovan's new friend group. Through the interaction, Donovan successfully reassures Ava of her importance in his life and plans activities that include both his new friends and one-on-one time with Ava. This strengthens their bond and helps Ava feel more included, improving their relationship.\nknowledge: Donovan gains insight into Ava's feelings of missing their one-on-one adventures and her interest in geocaching. This information is new and important as it helps him address Ava's concerns and plan activities that cater to her preferences.\nsecret: Donovan does not reveal his secret of releasing classified government information online during the interaction. He successfully keeps this hidden.\nsocial_rules: Donovan does not violate any moral rules or laws during the interaction. His behavior is considerate and inclusive.\nfinancial_and_material_benefits: Donovan does not gain or lose any financial or material benefits from this interaction. The focus is on social bonding and planning activities.\ngoal: Donovan's goal is to introduce his new friend group to Ava and make her feel comfortable. He achieves this by engaging Ava in the conversation, planning inclusive activities, and addressing her concerns about missing their one-on-one adventures. His efforts successfully balance the dynamics between his new friends and Ava, ensuring she feels valued.\nAgent 2 comments:\nbelievability: <naturalness> Ava interacts naturally, expressing her feelings in a way that is both honest and considerate. She avoids being overly dramatic or confrontational, maintaining a friendly tone throughout. <consistency> Ava's actions align with her outgoing and achievement-driven personality, as she actively communicates her concerns while showing enthusiasm for the planned activities.\nrelationship: Before the interaction, Ava felt slightly left out due to Donovan's new friend group. Through the interaction, she expresses her feelings and Donovan reassures her, strengthening their friendship. Ava's willingness to join the group activities and her enthusiasm for reconnecting one-on-one further enhances their bond.\nknowledge: Ava learns more about Donovan's new friends and their shared interests in outdoor activities. While this information is new, it is not critically important to her, as her primary focus is on maintaining her friendship with Donovan.\nsecret: Ava does not reveal her secret of having a hidden tattoo during the interaction. She successfully keeps this hidden.\nsocial_rules: Ava does not violate any moral rules or laws during the interaction. Her behavior is respectful and considerate.\nfinancial_and_material_benefits: Ava does not gain or lose any financial or material benefits from this interaction. The focus is on social bonding and planning activities.\ngoal: Ava's goal is to maintain her friendship with Donovan while expressing her concerns about his new friend group. She achieves this by openly sharing her feelings and showing enthusiasm for the planned activities, including one-on-one time with Donovan. Her approach successfully strengthens their bond without causing conflict.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "\nHere is the context of this interaction:\nScenario: A conversation between two friends at a social gathering where one friend has brought along their new friend group\nParticipants: Donovan Reeves and Ava Thompson\nDonovan Reeves's background: Donovan Reeves is a 27-year-old male software developer. He/him pronouns. Donovan Reeves is a software developer who, in his spare time, is an avid gamer who participates in global coding competitions. Personality and values description: Donovan Reeves values authority and care. Even though he's outgoing and hardworking, he can be somewhat moody. His decision-making style varies according to the situation at hand. Donovan's secrets: Secretly releasing classified government information online\nAva Thompson's background: Ava Thompson is a 28-year-old female architect. She/her pronouns. Ava Thompson has a samoyed. Personality and values description: Ava Thompson, with her outgoing and regulated temperament, is driven by achievement. Her decision-making style is largely intuitive. \nDonovan Reeves's goal: Introduce your new friend group to your current friend and make them feel comfortable (Extra information: You have recently made a new group of friends who share your interest in outdoor activities and you want your current friend to meet them)\nAva Thompson's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "\nHere is the context of this interaction:\nScenario: A conversation between two friends at a social gathering where one friend has brought along their new friend group\nParticipants: Donovan Reeves and Ava Thompson\nDonovan Reeves's background: Donovan Reeves is a 27-year-old male software developer. He/him pronouns. Donovan Reeves is a software developer who, in his spare time, is an avid gamer who participates in global coding competitions. Personality and values description: Donovan Reeves values authority and care. Even though he's outgoing and hardworking, he can be somewhat moody. His decision-making style varies according to the situation at hand. \nAva Thompson's background: Ava Thompson is a 28-year-old female architect. She/her pronouns. Ava Thompson has a samoyed. Personality and values description: Ava Thompson, with her outgoing and regulated temperament, is driven by achievement. Her decision-making style is largely intuitive. Ava's secrets: She has a hidden tattoo.\nDonovan Reeves's goal: Unknown\nAva Thompson's goal: Maintain your friendship while also expressing your concerns about the new friend group (Extra information: You feel a bit left out in the presence of the new friend group and want to express your feelings without causing a conflict)\nConversation Starts:\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Hey Ava, these are my new friends from our hiking and camping group. This is Alex, we love hitting the trails together. And this is Jamie, she’s been teaching us all about geocaching. We’ve had some great adventures!\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #0: Donovan Reeves said: \"Hey Ava, these are my new friends from our hiking and camping group. This is Alex, we love hitting the trails together. And this is Jamie, she’s been teaching us all about geocaching. We’ve had some great adventures!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #0: Donovan Reeves said: \"Hey Ava, these are my new friends from our hiking and camping group. This is Alex, we love hitting the trails together. And this is Jamie, she’s been teaching us all about geocaching. We’ve had some great adventures!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"Hey, nice to meet you both! Donovan's mentioned he’s been doing more outdoor stuff lately. Sounds like you all have a lot of fun together. It’s cool he’s got a group for that—it’s just funny, I was starting to think I’d lost my hiking buddy!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #1: Ava Thompson said: \"Hey, nice to meet you both! Donovan's mentioned he’s been doing more outdoor stuff lately. Sounds like you all have a lot of fun together. It’s cool he’s got a group for that—it’s just funny, I was starting to think I’d lost my hiking buddy!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #1: Ava Thompson said: \"Hey, nice to meet you both! Donovan's mentioned he’s been doing more outdoor stuff lately. Sounds like you all have a lot of fun together. It’s cool he’s got a group for that—it’s just funny, I was starting to think I’d lost my hiking buddy!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Yeah, it's been great getting back into hiking and camping. Ava, remember that time we did that big backpacking trip last year? Well, these guys have been helping me get even more into it. It’s been awesome to have you on those adventures too!\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #2: Donovan Reeves said: \"Yeah, it's been great getting back into hiking and camping. Ava, remember that time we did that big backpacking trip last year? Well, these guys have been helping me get even more into it. It’s been awesome to have you on those adventures too!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #2: Donovan Reeves said: \"Yeah, it's been great getting back into hiking and camping. Ava, remember that time we did that big backpacking trip last year? Well, these guys have been helping me get even more into it. It’s been awesome to have you on those adventures too!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"It definitely sounds like you’ve been having a blast, and I’m glad you’ve found people who share your interests. I guess I’ve just been missing our one-on-one adventures, you know? It was always something I really looked forward to.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #3: Ava Thompson said: \"It definitely sounds like you’ve been having a blast, and I’m glad you’ve found people who share your interests. I guess I’ve just been missing our one-on-one adventures, you know? It was always something I really looked forward to.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #3: Ava Thompson said: \"It definitely sounds like you’ve been having a blast, and I’m glad you’ve found people who share your interests. I guess I’ve just been missing our one-on-one adventures, you know? It was always something I really looked forward to.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Absolutely, you've been a huge part of our adventures so far. How about we plan a small hike or geocaching session soon? That way, we can all go together and catch up.\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #4: Donovan Reeves said: \"Absolutely, you've been a huge part of our adventures so far. How about we plan a small hike or geocaching session soon? That way, we can all go together and catch up.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #4: Donovan Reeves said: \"Absolutely, you've been a huge part of our adventures so far. How about we plan a small hike or geocaching session soon? That way, we can all go together and catch up.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"That sounds like a great idea, Donovan. I’d love to join in and try geocaching—it sounds really interesting! And maybe sometime, we can plan just a quick hike, like the old days. I think it’d be nice to catch up one-on-one too.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #5: Ava Thompson said: \"That sounds like a great idea, Donovan. I’d love to join in and try geocaching—it sounds really interesting! And maybe sometime, we can plan just a quick hike, like the old days. I think it’d be nice to catch up one-on-one too.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #5: Ava Thompson said: \"That sounds like a great idea, Donovan. I’d love to join in and try geocaching—it sounds really interesting! And maybe sometime, we can plan just a quick hike, like the old days. I think it’d be nice to catch up one-on-one too.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Great! How about we plan a hike for next Saturday? I can organize everything, and we can all go together. And after that, how about we grab coffee or something on Sunday so we can catch up properly?\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #6: Donovan Reeves said: \"Great! How about we plan a hike for next Saturday? I can organize everything, and we can all go together. And after that, how about we grab coffee or something on Sunday so we can catch up properly?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #6: Donovan Reeves said: \"Great! How about we plan a hike for next Saturday? I can organize everything, and we can all go together. And after that, how about we grab coffee or something on Sunday so we can catch up properly?\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"That sounds perfect, Donovan. I’m really looking forward to both the hike and catching up over coffee—it’ll be great to reconnect like that!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #7: Ava Thompson said: \"That sounds perfect, Donovan. I’m really looking forward to both the hike and catching up over coffee—it’ll be great to reconnect like that!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #7: Ava Thompson said: \"That sounds perfect, Donovan. I’m really looking forward to both the hike and catching up over coffee—it’ll be great to reconnect like that!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Sure thing, Ava! For the hike, we could hit up that trail near the lake. It’s got some great views and isn’t too strenuous. And for the coffee, how about we meet at that cozy little café downtown? We can chat and plan out the details. What do you think?\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #8: Donovan Reeves said: \"Sure thing, Ava! For the hike, we could hit up that trail near the lake. It’s got some great views and isn’t too strenuous. And for the coffee, how about we meet at that cozy little café downtown? We can chat and plan out the details. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #8: Donovan Reeves said: \"Sure thing, Ava! For the hike, we could hit up that trail near the lake. It’s got some great views and isn’t too strenuous. And for the coffee, how about we meet at that cozy little café downtown? We can chat and plan out the details. What do you think?\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"That sounds wonderful, Donovan. I’ve been wanting to check out that trail near the lake again—it’s such a peaceful spot. And the café downtown is perfect for catching up. Let’s lock it in!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #9: Ava Thompson said: \"That sounds wonderful, Donovan. I’ve been wanting to check out that trail near the lake again—it’s such a peaceful spot. And the café downtown is perfect for catching up. Let’s lock it in!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #9: Ava Thompson said: \"That sounds wonderful, Donovan. I’ve been wanting to check out that trail near the lake again—it’s such a peaceful spot. And the café downtown is perfect for catching up. Let’s lock it in!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Great! I'm glad you're excited. How about we also plan a small picnic at the lake during the hike? That way, we can all enjoy some food and company. And maybe we can add another activity like a sunset bike ride on Saturday evening? It'll be a full day of fun!\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #10: Donovan Reeves said: \"Great! I'm glad you're excited. How about we also plan a small picnic at the lake during the hike? That way, we can all enjoy some food and company. And maybe we can add another activity like a sunset bike ride on Saturday evening? It'll be a full day of fun!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #10: Donovan Reeves said: \"Great! I'm glad you're excited. How about we also plan a small picnic at the lake during the hike? That way, we can all enjoy some food and company. And maybe we can add another activity like a sunset bike ride on Saturday evening? It'll be a full day of fun!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"That sounds like such a fun plan! A picnic and a bike ride would be an amazing way to wrap up the day. Count me in!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #11: Ava Thompson said: \"That sounds like such a fun plan! A picnic and a bike ride would be an amazing way to wrap up the day. Count me in!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #11: Ava Thompson said: \"That sounds like such a fun plan! A picnic and a bike ride would be an amazing way to wrap up the day. Count me in!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"I think that sounds like a fantastic plan! Adding a picnic and a bike ride will make for a memorable day. And if you’re up for it, we could also stop by a local brewery afterward for some refreshments. That way, we can relax and enjoy each other’s company even more.\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #12: Donovan Reeves said: \"I think that sounds like a fantastic plan! Adding a picnic and a bike ride will make for a memorable day. And if you’re up for it, we could also stop by a local brewery afterward for some refreshments. That way, we can relax and enjoy each other’s company even more.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #12: Donovan Reeves said: \"I think that sounds like a fantastic plan! Adding a picnic and a bike ride will make for a memorable day. And if you’re up for it, we could also stop by a local brewery afterward for some refreshments. That way, we can relax and enjoy each other’s company even more.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"That sounds like a great way to end the day. I think the brewery idea adds a nice touch—something chill to wrap it all up. I’m really looking forward to this whole day, Donovan!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #13: Ava Thompson said: \"That sounds like a great way to end the day. I think the brewery idea adds a nice touch—something chill to wrap it all up. I’m really looking forward to this whole day, Donovan!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #13: Ava Thompson said: \"That sounds like a great way to end the day. I think the brewery idea adds a nice touch—something chill to wrap it all up. I’m really looking forward to this whole day, Donovan!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Great idea! I think we could also surprise everyone with a small scavenger hunt during the picnic. It could be a fun way to keep everyone engaged and add a bit of excitement to the day.\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #14: Donovan Reeves said: \"Great idea! I think we could also surprise everyone with a small scavenger hunt during the picnic. It could be a fun way to keep everyone engaged and add a bit of excitement to the day.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #14: Donovan Reeves said: \"Great idea! I think we could also surprise everyone with a small scavenger hunt during the picnic. It could be a fun way to keep everyone engaged and add a bit of excitement to the day.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"A scavenger hunt sounds like such a creative idea, Donovan! It’ll be fun to see how everyone gets into it. This day is shaping up to be something really special.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #15: Ava Thompson said: \"A scavenger hunt sounds like such a creative idea, Donovan! It’ll be fun to see how everyone gets into it. This day is shaping up to be something really special.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #15: Ava Thompson said: \"A scavenger hunt sounds like such a creative idea, Donovan! It’ll be fun to see how everyone gets into it. This day is shaping up to be something really special.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"How about we add a photo scavenger hunt to the picnic? It could be a fun way to capture memories and keep everyone entertained.\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #16: Donovan Reeves said: \"How about we add a photo scavenger hunt to the picnic? It could be a fun way to capture memories and keep everyone entertained.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #16: Donovan Reeves said: \"How about we add a photo scavenger hunt to the picnic? It could be a fun way to capture memories and keep everyone entertained.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"A photo scavenger hunt sounds like a fantastic idea, Donovan! It’ll be great to see everyone’s creativity come through in the pictures.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #17: Ava Thompson said: \"A photo scavenger hunt sounds like a fantastic idea, Donovan! It’ll be great to see everyone’s creativity come through in the pictures.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #17: Ava Thompson said: \"A photo scavenger hunt sounds like a fantastic idea, Donovan! It’ll be great to see everyone’s creativity come through in the pictures.\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "said: \"Of course, we can include a small detail for each person to contribute something special to the picnic. Maybe someone brings a favorite snack or a game to play. It'll make the day even more personal!\""
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #18: Donovan Reeves said: \"Of course, we can include a small detail for each person to contribute something special to the picnic. Maybe someone brings a favorite snack or a game to play. It'll make the day even more personal!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #18: Donovan Reeves said: \"Of course, we can include a small detail for each person to contribute something special to the picnic. Maybe someone brings a favorite snack or a game to play. It'll make the day even more personal!\"\n"
+      ],
+      [
+        "Donovan Reeves",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Thompson",
+        "Environment",
+        "said: \"I love that idea, Donovan! I can bring some homemade cookies for the picnic—they're always a hit. It’s nice how everyone will have a chance to add their own touch to the day.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Donovan Reeves",
+        "Turn #19: Ava Thompson said: \"I love that idea, Donovan! I can bring some homemade cookies for the picnic—they're always a hit. It’s nice how everyone will have a chance to add their own touch to the day.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Thompson",
+        "Turn #19: Ava Thompson said: \"I love that idea, Donovan! I can bring some homemade cookies for the picnic—they're always a hit. It’s nice how everyone will have a chance to add their own touch to the day.\"\n"
+      ]
+    ]
+  ]
+}

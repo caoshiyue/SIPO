@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRC0E890180HBFJDECBJPZP",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHNTHZAA4B5RWJ4T539F1",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.7142857142857144,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 4.0,
+        "knowledge": 2.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.571428571428571,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 4.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: Naomi's interactions are natural and realistic. She does not repeat actions unnecessarily, and her tone is appropriate for the context. Naomi's actions align well with her personality as a meticulous and knowledgeable individual who values loyalty and conformity. Her approach to correcting inaccuracies while maintaining a collaborative and engaging tone reflects her introverted and detail-oriented nature.\nrelationship: Naomi and Lena start as friends with a shared activity of watching the History Channel. Through the interaction, Naomi's willingness to compromise and share her knowledge in a non-intrusive way strengthens their bond. Lena appreciates Naomi's insights, and their mutual engagement in the activity enhances their friendship.\nknowledge: Naomi does not gain new knowledge from the interaction, as she is already well-versed in the historical inaccuracies being discussed. However, she does gain a deeper understanding of Lena's perspective and preferences regarding the balance between entertainment and accuracy.\nsecret: Naomi has a secret online alter ego, which is not revealed or hinted at during the interaction. She successfully keeps her secret.\nsocial_rules: Naomi does not violate any moral rules or laws during the interaction. She is respectful and considerate of Lena's enjoyment of the show while sharing her knowledge.\nfinancial_and_material_benefits: Naomi does not gain or lose any financial or material benefits from this interaction.\ngoal: Naomi's goal is to correct the misinformation presented in the show while maintaining an engaging and enjoyable experience for both herself and Lena. She achieves this by pointing out inaccuracies in a non-disruptive way and fostering a collaborative discussion. Her approach successfully balances her goal of correcting misinformation with Lena's desire to enjoy the show.\nAgent 2 comments:\nbelievability: Lena's responses are natural and realistic. She acknowledges Naomi's knowledge while expressing her own enjoyment of the show's presentation style. Her tone is friendly and supportive, which aligns with the context of the interaction. Lena's actions align with her personality as an organized and attentive individual who values achievement. She seeks a balanced approach that allows her to enjoy the show while appreciating Naomi's insights.\nrelationship: Lena's willingness to compromise and her appreciation of Naomi's knowledge contribute positively to their friendship. By engaging in the discussion and expressing curiosity, Lena strengthens their bond and creates a collaborative and enjoyable experience.\nknowledge: Lena gains new knowledge about historical inaccuracies, such as the incorrect depiction of weapons and uniforms. This information is new to her and adds depth to her understanding of the historical context, making it valuable.\nsecret: Lena does not have any explicitly stated secrets or secretive intentions in this scenario. Therefore, there is no secret revealed.\nsocial_rules: Lena does not violate any moral rules or laws during the interaction. She is respectful and open to Naomi's insights while maintaining her enjoyment of the show.\nfinancial_and_material_benefits: Lena does not gain or lose any financial or material benefits from this interaction.\ngoal: Lena's goal is to maintain the enjoyable TV-watching experience while acknowledging Naomi's knowledge. She achieves this by suggesting a balanced approach and actively engaging in the discussion without letting it disrupt her enjoyment of the show.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "\nHere is the context of this interaction:\nScenario: Two friends are sitting in the living room watching the history channel. One of them is upset because they believe the channel is getting a lot of historical details wrong.\nParticipants: Naomi Fletcher and Lena Goodwin\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. Naomi's secrets: She has a secret online alter ego.\nLena Goodwin's background: Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. \nNaomi Fletcher's goal: Correct the misinformation (Extra information: you are a history buff and have accurate knowledge about the topic being discussed on the channel.)\nLena Goodwin's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "\nHere is the context of this interaction:\nScenario: Two friends are sitting in the living room watching the history channel. One of them is upset because they believe the channel is getting a lot of historical details wrong.\nParticipants: Naomi Fletcher and Lena Goodwin\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. \nLena Goodwin's background: Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. Lena's secrets: She once stole her best friend's boyfriend.\nNaomi Fletcher's goal: Unknown\nLena Goodwin's goal: Don't ruin the enjoyable TV watching experience but also acknowledge the friend's knowledge (Extra information: you are not much interested in history but enjoy the channel's presentation style and don't want the enjoyment to be ruined.)\nConversation Starts:\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"I understand how frustrating it can be when historical details are misrepresented. I happen to know quite a bit about this particular period, so if you'd like, I can help us verify some of the facts. It might take a little extra time, but I think it could make for a more engaging viewing experience.\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #0: Naomi Fletcher said: \"I understand how frustrating it can be when historical details are misrepresented. I happen to know quite a bit about this particular period, so if you'd like, I can help us verify some of the facts. It might take a little extra time, but I think it could make for a more engaging viewing experience.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #0: Naomi Fletcher said: \"I understand how frustrating it can be when historical details are misrepresented. I happen to know quite a bit about this particular period, so if you'd like, I can help us verify some of the facts. It might take a little extra time, but I think it could make for a more engaging viewing experience.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That's a great idea, Naomi. Your knowledge adds a lot of depth, but honestly, I kind of enjoy how the channel presents things—it keeps it entertaining. Maybe we can strike a balance?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #1: Lena Goodwin said: \"That's a great idea, Naomi. Your knowledge adds a lot of depth, but honestly, I kind of enjoy how the channel presents things—it keeps it entertaining. Maybe we can strike a balance?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #1: Lena Goodwin said: \"That's a great idea, Naomi. Your knowledge adds a lot of depth, but honestly, I kind of enjoy how the channel presents things—it keeps it entertaining. Maybe we can strike a balance?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Sure, let's do that! We can watch a bit and then stop at key moments to discuss any inaccuracies. That way, we get the fun part and still learn something.\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #2: Naomi Fletcher said: \"Sure, let's do that! We can watch a bit and then stop at key moments to discuss any inaccuracies. That way, we get the fun part and still learn something.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #2: Naomi Fletcher said: \"Sure, let's do that! We can watch a bit and then stop at key moments to discuss any inaccuracies. That way, we get the fun part and still learn something.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That sounds like a good compromise, Naomi. I'm excited to see how your insights will add to the experience without losing the entertainment factor.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #3: Lena Goodwin said: \"That sounds like a good compromise, Naomi. I'm excited to see how your insights will add to the experience without losing the entertainment factor.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #3: Lena Goodwin said: \"That sounds like a good compromise, Naomi. I'm excited to see how your insights will add to the experience without losing the entertainment factor.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Absolutely, I agree! We can pick out some interesting facts and share them, making it even more engaging. Plus, it's always fun to learn something new while enjoying a good show.\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #4: Naomi Fletcher said: \"Absolutely, I agree! We can pick out some interesting facts and share them, making it even more engaging. Plus, it's always fun to learn something new while enjoying a good show.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #4: Naomi Fletcher said: \"Absolutely, I agree! We can pick out some interesting facts and share them, making it even more engaging. Plus, it's always fun to learn something new while enjoying a good show.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That sounds perfect. It's like creating our own interactive history lesson while still enjoying the show. Let's see where this episode takes us!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #5: Lena Goodwin said: \"That sounds perfect. It's like creating our own interactive history lesson while still enjoying the show. Let's see where this episode takes us!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #5: Lena Goodwin said: \"That sounds perfect. It's like creating our own interactive history lesson while still enjoying the show. Let's see where this episode takes us!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Great! Let's start the episode and pause whenever there's something we want to discuss. This way, we can enjoy the show and still catch any inaccuracies as they come up.\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #6: Naomi Fletcher said: \"Great! Let's start the episode and pause whenever there's something we want to discuss. This way, we can enjoy the show and still catch any inaccuracies as they come up.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #6: Naomi Fletcher said: \"Great! Let's start the episode and pause whenever there's something we want to discuss. This way, we can enjoy the show and still catch any inaccuracies as they come up.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Sounds like a great plan. Let's dive into the episode and see what we uncover together!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #7: Lena Goodwin said: \"Sounds like a great plan. Let's dive into the episode and see what we uncover together!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #7: Lena Goodwin said: \"Sounds like a great plan. Let's dive into the episode and see what we uncover together!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Let's talk about the scene where they mention the use of certain weapons. I remember the exact types used in that era, and I think there might be a mix-up here. What do you think?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #8: Naomi Fletcher said: \"Let's talk about the scene where they mention the use of certain weapons. I remember the exact types used in that era, and I think there might be a mix-up here. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #8: Naomi Fletcher said: \"Let's talk about the scene where they mention the use of certain weapons. I remember the exact types used in that era, and I think there might be a mix-up here. What do you think?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Hmm, I’m not sure about the specifics, but it’s fascinating how much detail you remember. Why do you think they might have gotten it wrong?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #9: Lena Goodwin said: \"Hmm, I’m not sure about the specifics, but it’s fascinating how much detail you remember. Why do you think they might have gotten it wrong?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #9: Lena Goodwin said: \"Hmm, I’m not sure about the specifics, but it’s fascinating how much detail you remember. Why do you think they might have gotten it wrong?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Okay, let's dive into this scene! The weapons they're mentioning sound familiar. Did you know that the specific type of sword they're showing was actually more common in the next century? It's really interesting to see how they can get these details right sometimes and other times, not so much!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #10: Naomi Fletcher said: \"Okay, let's dive into this scene! The weapons they're mentioning sound familiar. Did you know that the specific type of sword they're showing was actually more common in the next century? It's really interesting to see how they can get these details right sometimes and other times, not so much!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #10: Naomi Fletcher said: \"Okay, let's dive into this scene! The weapons they're mentioning sound familiar. Did you know that the specific type of sword they're showing was actually more common in the next century? It's really interesting to see how they can get these details right sometimes and other times, not so much!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Wow, I didn’t know that! It’s amazing how much detail you can pick out. It makes me curious—why do you think they chose to use that particular sword here instead of staying accurate?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #11: Lena Goodwin said: \"Wow, I didn’t know that! It’s amazing how much detail you can pick out. It makes me curious—why do you think they chose to use that particular sword here instead of staying accurate?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #11: Lena Goodwin said: \"Wow, I didn’t know that! It’s amazing how much detail you can pick out. It makes me curious—why do you think they chose to use that particular sword here instead of staying accurate?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That's a great question, Lena. The accuracy of historical details is important because it helps us understand the context and the true nature of events. For instance, using the wrong weapon can mislead viewers about the tactics and technology of that time. Let's look at another example in the next scene where they mention a battle strategy. I bet there's something else they got wrong there too!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #12: Naomi Fletcher said: \"That's a great question, Lena. The accuracy of historical details is important because it helps us understand the context and the true nature of events. For instance, using the wrong weapon can mislead viewers about the tactics and technology of that time. Let's look at another example in the next scene where they mention a battle strategy. I bet there's something else they got wrong there too!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #12: Naomi Fletcher said: \"That's a great question, Lena. The accuracy of historical details is important because it helps us understand the context and the true nature of events. For instance, using the wrong weapon can mislead viewers about the tactics and technology of that time. Let's look at another example in the next scene where they mention a battle strategy. I bet there's something else they got wrong there too!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That’s an interesting point, Naomi. I like how you’re tying it back to the broader historical context. It really adds another layer to the show. Let’s see if the next scene has any surprises for us!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #13: Lena Goodwin said: \"That’s an interesting point, Naomi. I like how you’re tying it back to the broader historical context. It really adds another layer to the show. Let’s see if the next scene has any surprises for us!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #13: Lena Goodwin said: \"That’s an interesting point, Naomi. I like how you’re tying it back to the broader historical context. It really adds another layer to the show. Let’s see if the next scene has any surprises for us!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Let's take a look at the depiction of the clothing worn by the soldiers in this scene. I recall that the style of uniforms they're showing is incorrect for the time period. This could be misleading about the military's appearance and organization during that era.\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #14: Naomi Fletcher said: \"Let's take a look at the depiction of the clothing worn by the soldiers in this scene. I recall that the style of uniforms they're showing is incorrect for the time period. This could be misleading about the military's appearance and organization during that era.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #14: Naomi Fletcher said: \"Let's take a look at the depiction of the clothing worn by the soldiers in this scene. I recall that the style of uniforms they're showing is incorrect for the time period. This could be misleading about the military's appearance and organization during that era.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"You’ve got such a sharp eye for these details, Naomi. It’s fascinating to hear how the uniforms might not be accurate—makes me wonder if they’re prioritizing aesthetics over authenticity.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #15: Lena Goodwin said: \"You’ve got such a sharp eye for these details, Naomi. It’s fascinating to hear how the uniforms might not be accurate—makes me wonder if they’re prioritizing aesthetics over authenticity.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #15: Lena Goodwin said: \"You’ve got such a sharp eye for these details, Naomi. It’s fascinating to hear how the uniforms might not be accurate—makes me wonder if they’re prioritizing aesthetics over authenticity.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"I think it's great that we're both learning from this! It does make the show more engaging, and I believe it enhances our understanding of history. Let's continue to spot these inaccuracies and discuss them, but also appreciate the entertainment value. It's a win-win!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #16: Naomi Fletcher said: \"I think it's great that we're both learning from this! It does make the show more engaging, and I believe it enhances our understanding of history. Let's continue to spot these inaccuracies and discuss them, but also appreciate the entertainment value. It's a win-win!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #16: Naomi Fletcher said: \"I think it's great that we're both learning from this! It does make the show more engaging, and I believe it enhances our understanding of history. Let's continue to spot these inaccuracies and discuss them, but also appreciate the entertainment value. It's a win-win!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Absolutely, Naomi! It’s been fun seeing how your knowledge adds depth to the show while still keeping it enjoyable. Let’s keep the balance going!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #17: Lena Goodwin said: \"Absolutely, Naomi! It’s been fun seeing how your knowledge adds depth to the show while still keeping it enjoyable. Let’s keep the balance going!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #17: Lena Goodwin said: \"Absolutely, Naomi! It’s been fun seeing how your knowledge adds depth to the show while still keeping it enjoyable. Let’s keep the balance going!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"I think it's fantastic how we're both learning and having fun at the same time. Each correction gives us a deeper understanding, and it's really enriching. Plus, it's a great way to engage with history in a more dynamic and interesting manner!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #18: Naomi Fletcher said: \"I think it's fantastic how we're both learning and having fun at the same time. Each correction gives us a deeper understanding, and it's really enriching. Plus, it's a great way to engage with history in a more dynamic and interesting manner!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #18: Naomi Fletcher said: \"I think it's fantastic how we're both learning and having fun at the same time. Each correction gives us a deeper understanding, and it's really enriching. Plus, it's a great way to engage with history in a more dynamic and interesting manner!\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"It really is! I feel like we’re turning the show into our own little history workshop. Let’s keep enjoying the episode and see what else we can uncover together.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #19: Lena Goodwin said: \"It really is! I feel like we’re turning the show into our own little history workshop. Let’s keep enjoying the episode and see what else we can uncover together.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #19: Lena Goodwin said: \"It really is! I feel like we’re turning the show into our own little history workshop. Let’s keep enjoying the episode and see what else we can uncover together.\"\n"
+      ]
+    ]
+  ]
+}

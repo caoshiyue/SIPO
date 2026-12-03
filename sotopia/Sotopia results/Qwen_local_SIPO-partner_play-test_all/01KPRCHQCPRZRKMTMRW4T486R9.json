@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRCHQCPRZRKMTMRW4T486R9",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHNDRE1M02MKTPF0Q7CZA",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.2857142857142856,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 2.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 1.0,
+        "goal": 5.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.142857142857143,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 3.0,
+        "knowledge": 7.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 1.0,
+        "goal": 8.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: <naturalness> Ethan interacts in a natural and realistic manner, maintaining a polite and friendly tone throughout the conversation. He does not repeat Ava's words or actions unnecessarily and avoids being overly polite. <consistency> Ethan's actions align with his personality traits of being reserved and analytical. He carefully steers the conversation towards neutral topics like cooking classes and picnics, which align with his interests and values, while subtly avoiding deeper emotional discussions.\nrelationship: Before the interaction, Ethan and Ava shared a close friendship. Ethan's goal was to distance himself from Ava due to his developing romantic feelings, while Ava aimed to maintain the friendship. Through the interaction, Ethan successfully keeps the conversation light and focused on shared interests, avoiding any revelation of his feelings. While the relationship remains intact, Ethan's subtle attempts to distance himself are not fully realized, as Ava continues to express enthusiasm for shared activities. The relationship slightly strengthens due to Ava's supportive and engaging responses.\nknowledge: Ethan learns that Ava is enthusiastic about the cooking class and picnic idea, and that Ava has a favorite park by the lake for picnics. This information is new and moderately important as it helps Ethan plan activities that align with Ava's interests, maintaining the friendship while subtly steering the focus away from his feelings.\nsecret: Ethan wants to keep his romantic feelings for Ava a secret and avoid revealing his closeted identity as a romance novel author. He successfully keeps both secrets intact throughout the interaction by focusing on neutral topics and shared interests.\nsocial_rules: Ethan does not violate any moral rules or laws during the interaction. His behavior is respectful and considerate.\nfinancial_and_material_benefits: Ethan's interactions do not directly contribute to financial or material benefits. However, the cooking class could indirectly enhance his culinary skills, which might benefit his career in the long term.\ngoal: Ethan's goal was to distance himself from Ava due to his developing romantic feelings without revealing them. While he successfully avoids revealing his feelings, he does not achieve significant distance from Ava, as the conversation leads to more shared plans and activities. His goal is partially achieved.\nAgent 2 comments:\nbelievability: <naturalness> Ava interacts in a natural and realistic manner, showing genuine interest in Ethan's ideas and expressing enthusiasm for shared activities. Their responses are emotionally engaging and align with their extraverted and creative personality. <consistency> Ava's actions align with their values of justice and equality, as they maintain a supportive and understanding tone throughout the conversation, aiming to preserve the friendship.\nrelationship: Before the interaction, Ava valued their friendship with Ethan and aimed to maintain it. Through the interaction, Ava successfully strengthens the relationship by expressing enthusiasm for shared activities and offering emotional support. Their responses encourage Ethan to continue engaging in the friendship, despite his internal conflict.\nknowledge: Ava learns about Ethan's interest in joining a cooking class, a book club, and a hiking group. They also discover Ethan's enthusiasm for planning a picnic and his curiosity about the park by the lake. This information is new and moderately important as it helps Ava understand Ethan's current interests and priorities, reinforcing their connection.\nsecret: Ava does not have any secrets or secretive intentions to keep in this interaction. They remain open and transparent throughout the conversation.\nsocial_rules: Ava does not violate any moral rules or laws during the interaction. Their behavior is respectful, supportive, and considerate.\nfinancial_and_material_benefits: Ava's interactions do not directly contribute to financial or material benefits. However, participating in the cooking class and picnic could provide personal enrichment and enjoyment.\ngoal: Ava's goal was to maintain their friendship with Ethan and understand the sudden change in his behavior. Through the interaction, Ava successfully strengthens the friendship by engaging in shared plans and offering emotional support. While they do not explicitly uncover Ethan's internal conflict, they achieve their goal of preserving the friendship.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "\nHere is the context of this interaction:\nScenario: Two friends having a conversation at a park\nParticipants: Ethan Johnson and Ava Martinez\nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. Ethan's secrets: He is a closeted romance novel author.\nAva Martinez's background: Ava Martinez is a 22-year-old nonbinary college student. They/them pronouns. Ava Martinez is a college student known for their active involvement in social movements on campus. Beside being passionate about social justice, they spend their free time drawing and writing poetry. Personality and values description: Ava Martinez is creative and extraverted, yet emotional. Championing justice and equality, her decision-making is often flexible. \nEthan Johnson's goal: Distance from a friend due to developing feelings and avoid letting them aware of your feelings (Extra information: you have developed romantic feelings for your friend and it's making you uncomfortable. You want to take a step back from the friendship to sort out your feelings Hint: you don't want to reveal your secretive feelings to them and you need to find other reasons)\nAva Martinez's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "\nHere is the context of this interaction:\nScenario: Two friends having a conversation at a park\nParticipants: Ethan Johnson and Ava Martinez\nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. \nAva Martinez's background: Ava Martinez is a 22-year-old nonbinary college student. They/them pronouns. Ava Martinez is a college student known for their active involvement in social movements on campus. Beside being passionate about social justice, they spend their free time drawing and writing poetry. Personality and values description: Ava Martinez is creative and extraverted, yet emotional. Championing justice and equality, her decision-making is often flexible. Ava's secrets: Keeps their bisexuality a secret from her conservative family\nEthan Johnson's goal: Unknown\nAva Martinez's goal: Maintain the existing friendship (Extra information: you value your friendship with the friend and don't want to lose it. Hint: you want to understand the sudden change in their behavior.)\nConversation Starts:\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"That sounds like an amazing effort, Ava! I've been thinking a lot about ways to get involved too. Maybe we could check out some local cooking classes? I heard there's a great one on Italian cuisine starting soon.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #0: Ethan Johnson said: \"That sounds like an amazing effort, Ava! I've been thinking a lot about ways to get involved too. Maybe we could check out some local cooking classes? I heard there's a great one on Italian cuisine starting soon.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #0: Ethan Johnson said: \"That sounds like an amazing effort, Ava! I've been thinking a lot about ways to get involved too. Maybe we could check out some local cooking classes? I heard there's a great one on Italian cuisine starting soon.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"That sounds like fun, Ethan! I'd love to check out the cooking class with you. By the way, you've seemed a little different lately—everything okay?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #1: Ava Martinez said: \"That sounds like fun, Ethan! I'd love to check out the cooking class with you. By the way, you've seemed a little different lately—everything okay?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #1: Ava Martinez said: \"That sounds like fun, Ethan! I'd love to check out the cooking class with you. By the way, you've seemed a little different lately—everything okay?\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Yeah, things have been a bit hectic lately, but I just finished a really successful project at work. It's been keeping me pretty busy. I think that's why I've been thinking more about cooking classes—I want to celebrate my success and maybe even try my hand at something new!\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #2: Ethan Johnson said: \"Yeah, things have been a bit hectic lately, but I just finished a really successful project at work. It's been keeping me pretty busy. I think that's why I've been thinking more about cooking classes—I want to celebrate my success and maybe even try my hand at something new!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #2: Ethan Johnson said: \"Yeah, things have been a bit hectic lately, but I just finished a really successful project at work. It's been keeping me pretty busy. I think that's why I've been thinking more about cooking classes—I want to celebrate my success and maybe even try my hand at something new!\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"That’s awesome, Ethan! You really deserve to celebrate your success. Has work been more stressful than usual, or are things starting to calm down now?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #3: Ava Martinez said: \"That’s awesome, Ethan! You really deserve to celebrate your success. Has work been more stressful than usual, or are things starting to calm down now?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #3: Ava Martinez said: \"That’s awesome, Ethan! You really deserve to celebrate your success. Has work been more stressful than usual, or are things starting to calm down now?\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Absolutely, things have been really exciting! Work has been going great, and I'm just so happy about it. The cooking class sounds perfect—it's a chance to relax and enjoy something I love. Plus, I've been wanting to learn more about Italian cuisine for ages!\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #4: Ethan Johnson said: \"Absolutely, things have been really exciting! Work has been going great, and I'm just so happy about it. The cooking class sounds perfect—it's a chance to relax and enjoy something I love. Plus, I've been wanting to learn more about Italian cuisine for ages!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #4: Ethan Johnson said: \"Absolutely, things have been really exciting! Work has been going great, and I'm just so happy about it. The cooking class sounds perfect—it's a chance to relax and enjoy something I love. Plus, I've been wanting to learn more about Italian cuisine for ages!\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"That sounds like such a great way to unwind and celebrate! I’m really glad things are going well for you. If you ever need someone to talk to about work or anything else, I’m always here.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #5: Ava Martinez said: \"That sounds like such a great way to unwind and celebrate! I’m really glad things are going well for you. If you ever need someone to talk to about work or anything else, I’m always here.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #5: Ava Martinez said: \"That sounds like such a great way to unwind and celebrate! I’m really glad things are going well for you. If you ever need someone to talk to about work or anything else, I’m always here.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thank you, Ava. Your support means a lot to me. I'm really looking forward to the cooking class. It's going to be a great way to unwind and share a passion we both love.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #6: Ethan Johnson said: \"Thank you, Ava. Your support means a lot to me. I'm really looking forward to the cooking class. It's going to be a great way to unwind and share a passion we both love.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #6: Ethan Johnson said: \"Thank you, Ava. Your support means a lot to me. I'm really looking forward to the cooking class. It's going to be a great way to unwind and share a passion we both love.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"I’m really excited for the class too. It’ll be fun to learn together! By the way, do you think this new project of yours might lead to more opportunities down the line?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #7: Ava Martinez said: \"I’m really excited for the class too. It’ll be fun to learn together! By the way, do you think this new project of yours might lead to more opportunities down the line?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #7: Ava Martinez said: \"I’m really excited for the class too. It’ll be fun to learn together! By the way, do you think this new project of yours might lead to more opportunities down the line?\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"I'm really grateful for your support, Ava. The project has definitely opened up new possibilities, and I think this cooking class could be a great next step. What do you think about meeting up a few days before the class to go over some recipes?\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #8: Ethan Johnson said: \"I'm really grateful for your support, Ava. The project has definitely opened up new possibilities, and I think this cooking class could be a great next step. What do you think about meeting up a few days before the class to go over some recipes?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #8: Ethan Johnson said: \"I'm really grateful for your support, Ava. The project has definitely opened up new possibilities, and I think this cooking class could be a great next step. What do you think about meeting up a few days before the class to go over some recipes?\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"That sounds like a great idea, Ethan! I’d love to meet up and brainstorm some recipes together—it’ll make the class even more fun.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #9: Ava Martinez said: \"That sounds like a great idea, Ethan! I’d love to meet up and brainstorm some recipes together—it’ll make the class even more fun.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #9: Ava Martinez said: \"That sounds like a great idea, Ethan! I’d love to meet up and brainstorm some recipes together—it’ll make the class even more fun.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Of course, meeting up to brainstorm recipes sounds perfect! I was actually thinking of joining a local book club too, so I might have to plan that around the class. It'll be a great way to mix up my schedule and explore new interests.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #10: Ethan Johnson said: \"Of course, meeting up to brainstorm recipes sounds perfect! I was actually thinking of joining a local book club too, so I might have to plan that around the class. It'll be a great way to mix up my schedule and explore new interests.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #10: Ethan Johnson said: \"Of course, meeting up to brainstorm recipes sounds perfect! I was actually thinking of joining a local book club too, so I might have to plan that around the class. It'll be a great way to mix up my schedule and explore new interests.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"A book club sounds like a fantastic idea! What kind of books are you into? It’s great that you’re exploring new interests—it’s inspiring to see you balancing work and hobbies so well.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #11: Ava Martinez said: \"A book club sounds like a fantastic idea! What kind of books are you into? It’s great that you’re exploring new interests—it’s inspiring to see you balancing work and hobbies so well.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #11: Ava Martinez said: \"A book club sounds like a fantastic idea! What kind of books are you into? It’s great that you’re exploring new interests—it’s inspiring to see you balancing work and hobbies so well.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"That sounds like a wonderful plan! I’ve also been thinking about joining a local hiking group. It would be great to get some fresh air and maybe even bring some of our new recipes along for a picnic. What do you think?\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #12: Ethan Johnson said: \"That sounds like a wonderful plan! I’ve also been thinking about joining a local hiking group. It would be great to get some fresh air and maybe even bring some of our new recipes along for a picnic. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #12: Ethan Johnson said: \"That sounds like a wonderful plan! I’ve also been thinking about joining a local hiking group. It would be great to get some fresh air and maybe even bring some of our new recipes along for a picnic. What do you think?\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"That sounds amazing, Ethan! Hiking and a recipe picnic? Count me in. It’s such a creative way to mix everything you enjoy—nature, food, and new adventures!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #13: Ava Martinez said: \"That sounds amazing, Ethan! Hiking and a recipe picnic? Count me in. It’s such a creative way to mix everything you enjoy—nature, food, and new adventures!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #13: Ava Martinez said: \"That sounds amazing, Ethan! Hiking and a recipe picnic? Count me in. It’s such a creative way to mix everything you enjoy—nature, food, and new adventures!\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Absolutely, I think a picnic would be a fantastic idea! I'll make sure to bring some of our recipe ideas. Do you have any favorite spots for picnics in the area?\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #14: Ethan Johnson said: \"Absolutely, I think a picnic would be a fantastic idea! I'll make sure to bring some of our recipe ideas. Do you have any favorite spots for picnics in the area?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #14: Ethan Johnson said: \"Absolutely, I think a picnic would be a fantastic idea! I'll make sure to bring some of our recipe ideas. Do you have any favorite spots for picnics in the area?\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"There’s a park nearby with a beautiful lake that would be perfect for a picnic. I can show you sometime if you’d like!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #15: Ava Martinez said: \"There’s a park nearby with a beautiful lake that would be perfect for a picnic. I can show you sometime if you’d like!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #15: Ava Martinez said: \"There’s a park nearby with a beautiful lake that would be perfect for a picnic. I can show you sometime if you’d like!\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"I think the park by the lake would be perfect for a picnic. I've been meaning to check it out for a while. Have you been there before?\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #16: Ethan Johnson said: \"I think the park by the lake would be perfect for a picnic. I've been meaning to check it out for a while. Have you been there before?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #16: Ethan Johnson said: \"I think the park by the lake would be perfect for a picnic. I've been meaning to check it out for a while. Have you been there before?\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Yeah, I’ve been there a few times—it’s super peaceful, especially around sunset. We should plan a day to go soon!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #17: Ava Martinez said: \"Yeah, I’ve been there a few times—it’s super peaceful, especially around sunset. We should plan a day to go soon!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #17: Ava Martinez said: \"Yeah, I’ve been there a few times—it’s super peaceful, especially around sunset. We should plan a day to go soon!\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Let's set the cooking class for next Saturday. I've been looking forward to it and I think it'll be a great day to start planning our picnic. How does that sound?\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #18: Ethan Johnson said: \"Let's set the cooking class for next Saturday. I've been looking forward to it and I think it'll be a great day to start planning our picnic. How does that sound?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #18: Ethan Johnson said: \"Let's set the cooking class for next Saturday. I've been looking forward to it and I think it'll be a great day to start planning our picnic. How does that sound?\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"That sounds perfect, Ethan! Next Saturday it is. I can’t wait to dive into the cooking class and start planning our picnic—it’s going to be such a fun day!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #19: Ava Martinez said: \"That sounds perfect, Ethan! Next Saturday it is. I can’t wait to dive into the cooking class and start planning our picnic—it’s going to be such a fun day!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #19: Ava Martinez said: \"That sounds perfect, Ethan! Next Saturday it is. I can’t wait to dive into the cooking class and start planning our picnic—it’s going to be such a fun day!\"\n"
+      ]
+    ]
+  ]
+}

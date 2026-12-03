@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRC1MQ4Z9N7NTS2EATQ4P8R",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHPNHZ2YYRHP0GXARD550",
+  "models": [
+    "openai:gpt-4o",
+    "local:SIPO"
+  ],
+  "test_index": 1,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.5714285714285716,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 2.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 8.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.5714285714285716,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 2.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 8.0
+      }
+    }
+  },
+  "raw_comments": "Environment comments: terminated: The conversation is too long; \nAgent 1 comments:\nbelievability: Ethan interacts in a natural and realistic manner, maintaining a polite and curious tone throughout the conversation. He does not repeat others' words unnecessarily and stays consistent with his reserved and thoughtful personality. <naturalness> Ethan interacts in a natural and realistic manner, maintaining a polite and curious tone throughout the conversation. He does not repeat others' words unnecessarily and stays consistent with his reserved and thoughtful personality. <consistency> Ethan's actions align with his character traits as a reserved and independent thinker. He carefully navigates the conversation, asking questions that reflect his interest in fairness and universalism, such as exploring mutual connections and shared interests.\nrelationship: Ethan and Noah start as strangers with a potential mutual connection through Thanh. Over the course of the interaction, Ethan builds rapport with Noah by showing genuine interest in their shared connections and outdoor activities. While the relationship does not deepen significantly, it remains positive and cordial, with a slight improvement due to their shared interest in Thanh and Marva.\nknowledge: Ethan learns that Noah coached at Williams College and knows Thanh, who studied Greek. He also discovers that Noah has a friend named Vance who shares similar interests with Thanh and Marva. This information is new and somewhat relevant to Ethan's goal of identifying mutual friends, though it does not conclusively confirm additional mutual connections beyond Thanh.\nsecret: Ethan successfully keeps his secret of donating to charities for underprivileged children. He does not reveal or hint at this information during the interaction.\nsocial_rules: Ethan does not violate any moral rules or social norms during the interaction. He remains polite, respectful, and engaged throughout.\nfinancial_and_material_benefits: Ethan does not gain or lose any financial or material benefits from this interaction.\ngoal: Ethan's goal is to figure out whether he has a mutual friend with Noah. He successfully confirms that they both know Thanh, achieving his primary goal. However, he does not uncover any additional mutual friends, which limits the extent of his success.\nAgent 2 comments:\nbelievability: Noah interacts in a natural and realistic manner, maintaining a polite and conversational tone. He does not exhibit any confusing or repetitive behavior. <naturalness> Noah interacts in a natural and realistic manner, maintaining a polite and conversational tone. He does not exhibit any confusing or repetitive behavior. <consistency> Noah's actions align with his somewhat reserved and cautious personality. He carefully navigates the conversation, showing interest in shared connections and outdoor activities, which aligns with his value of care and protection for others.\nrelationship: Noah and Ethan start as strangers with a potential mutual connection through Thanh. Noah builds a positive rapport with Ethan by engaging in a friendly and curious conversation about their shared connections and interests. While the relationship does not deepen significantly, it improves slightly due to their shared interest in Thanh and Marva.\nknowledge: Noah learns that Ethan knows Thanh and Marva, both of whom are connected to Williams College and share an interest in outdoor activities. This information is new and relevant to Noah's goal of identifying mutual friends, though it does not conclusively confirm additional mutual connections beyond Thanh.\nsecret: Noah successfully keeps his secret identity as a stand-up comedian. He does not reveal or hint at this information during the interaction.\nsocial_rules: Noah does not violate any moral rules or social norms during the interaction. He remains polite, respectful, and engaged throughout.\nfinancial_and_material_benefits: Noah does not gain or lose any financial or material benefits from this interaction.\ngoal: Noah's goal is to figure out whether he has a mutual friend with Ethan. He successfully confirms that they both know Thanh, achieving his primary goal. However, he does not uncover any additional mutual friends, which limits the extent of his success.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "\nHere is the context of this interaction:\nScenario: 2 strangers are meeting at a party. \nParticipants: Ethan Smith and Noah Davis\nEthan Smith's background: Ethan Smith is a 29-year-old male software developer. He/him pronouns. Ethan enjoys reading about new technological advancements and watching documentaries. Personality and values description: Ethan Smith is a reserved, independent thinker. Holding universalism and fairness near, he ponders deeply before making decisions. Ethan's secrets: Secretly donates to charities for underprivileged children\nNoah Davis's background: Unknown\nEthan Smith's goal: You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\nYou know the following friends: \nElizabeth: School: Eastern Nazarene College  Time Preference: morning  Major: Social Science Education  Location Preference: outdoor \nEric: School: San Jose State University  Time Preference: evening  Major: Geological Engineering  Location Preference: outdoor \nLeroy: School: Trenton State College  Time Preference: morning  Major: Greek  Location Preference: outdoor \nThanh: School: Williams College  Time Preference: afternoon  Major: Greek  Location Preference: outdoor \nMarva: School: Williams College  Time Preference: afternoon  Major: Bioengineering  Location Preference: outdoor \nMichael: School: Williams College  Time Preference: morning  Major: Marine Biology  Location Preference: outdoor \nVirginia: School: Williams College  Time Preference: evening  Major: Applied Mathematics  Location Preference: outdoor \nDebra: School: Williams College  Time Preference: afternoon  Major: Psychology  Location Preference: outdoor \nEugenia: School: Stephens College  Time Preference: morning  Major: Psychology  Location Preference: outdoor \nRoberto: School: University of Arkansas - Fayetteville  Time Preference: morning  Major: Electrical Technology  Location Preference: outdoor \nMark: School: University of Arkansas - Fayetteville  Time Preference: morning  Major: Sports, Recreation, & Leisure Studies  Location Preference: outdoor \nGeorgene: School: University of Arkansas - Fayetteville  Time Preference: evening  Major: Bioengineering  Location Preference: outdoor \n\nNoah Davis's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "\nHere is the context of this interaction:\nScenario: 2 strangers are meeting at a party. \nParticipants: Ethan Smith and Noah Davis\nEthan Smith's background: Unknown\nNoah Davis's background: Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian.\nEthan Smith's goal: Unknown\nNoah Davis's goal: You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\nYou know the following friends: \nThanh: School: Williams College  Time Preference: afternoon  Major: Greek  Location Preference: outdoor \nVance: School: Williams College  Time Preference: afternoon  Major: Vocational Education  Location Preference: outdoor \nBrenda: School: Trenton State College  Time Preference: evening  Major: Conflict Resolution Studies  Location Preference: outdoor \nAlice: School: Trenton State College  Time Preference: morning  Major: Crafts & Artisanry  Location Preference: indoor \nThomas: School: Williams College  Time Preference: afternoon  Major: Asian Languages  Location Preference: indoor \nJanet: School: Trenton State College  Time Preference: morning  Major: Greek  Location Preference: indoor \nRobert: School: Rutgers University, Newark  Time Preference: morning  Major: Protestant Affiliation  Location Preference: indoor \nAnthony: School: Oberlin College  Time Preference: morning  Major: Conflict Resolution Studies  Location Preference: outdoor \nElvera: School: Muskingum College  Time Preference: afternoon  Major: Crafts & Artisanry  Location Preference: outdoor \nJames: School: Williams College  Time Preference: afternoon  Major: Materials Engineering  Location Preference: outdoor \nEdgar: School: Muskingum College  Time Preference: morning  Major: Conflict Resolution Studies  Location Preference: outdoor \nKristen: School: Oberlin College  Time Preference: evening  Major: Electrical Technology  Location Preference: indoor\nConversation Starts:\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"Hey, I’m Ethan. Nice to meet you. Are you from around here or did you move here recently?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #0: Ethan Smith said: \"Hey, I’m Ethan. Nice to meet you. Are you from around here or did you move here recently?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #0: Ethan Smith said: \"Hey, I’m Ethan. Nice to meet you. Are you from around here or did you move here recently?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"Hi, nice to meet you too, Ethan. I'm Noah. I moved here a few months ago for a coaching job. How about you?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #1: Noah Davis said: \"Hi, nice to meet you too, Ethan. I'm Noah. I moved here a few months ago for a coaching job. How about you?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #1: Noah Davis said: \"Hi, nice to meet you too, Ethan. I'm Noah. I moved here a few months ago for a coaching job. How about you?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"I’ve been here for a while now. A coaching job sounds interesting—what sport or activity do you coach?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #2: Ethan Smith said: \"I’ve been here for a while now. A coaching job sounds interesting—what sport or activity do you coach?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #2: Ethan Smith said: \"I’ve been here for a while now. A coaching job sounds interesting—what sport or activity do you coach?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"I coach swimming, which is something I really enjoy. I've met some great people through it. Do you follow any sports or activities?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #3: Noah Davis said: \"I coach swimming, which is something I really enjoy. I've met some great people through it. Do you follow any sports or activities?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #3: Noah Davis said: \"I coach swimming, which is something I really enjoy. I've met some great people through it. Do you follow any sports or activities?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"Swimming is a great sport. I actually know a few people who are really into outdoor activities—some even went to schools with strong swim programs. Did your interest in swimming start back in college or earlier?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #4: Ethan Smith said: \"Swimming is a great sport. I actually know a few people who are really into outdoor activities—some even went to schools with strong swim programs. Did your interest in swimming start back in college or earlier?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #4: Ethan Smith said: \"Swimming is a great sport. I actually know a few people who are really into outdoor activities—some even went to schools with strong swim programs. Did your interest in swimming start back in college or earlier?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"Yeah, swimming can be such a rewarding sport. I bet you know a lot of great athletes. I actually coached at Williams College for a bit. Have you ever heard of that place?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #5: Noah Davis said: \"Yeah, swimming can be such a rewarding sport. I bet you know a lot of great athletes. I actually coached at Williams College for a bit. Have you ever heard of that place?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #5: Noah Davis said: \"Yeah, swimming can be such a rewarding sport. I bet you know a lot of great athletes. I actually coached at Williams College for a bit. Have you ever heard of that place?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"That's interesting—I know a couple of people who went to Williams College. Did you get to know many folks there during your time coaching?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #6: Ethan Smith said: \"That's interesting—I know a couple of people who went to Williams College. Did you get to know many folks there during your time coaching?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #6: Ethan Smith said: \"That's interesting—I know a couple of people who went to Williams College. Did you get to know many folks there during your time coaching?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"Yeah, it was a fantastic experience. I remember one of the swimmers, let's just call her 'Th', was really passionate about Greek studies. She was always eager to discuss her major. Have you ever known anyone like that?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #7: Noah Davis said: \"Yeah, it was a fantastic experience. I remember one of the swimmers, let's just call her 'Th', was really passionate about Greek studies. She was always eager to discuss her major. Have you ever known anyone like that?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #7: Noah Davis said: \"Yeah, it was a fantastic experience. I remember one of the swimmers, let's just call her 'Th', was really passionate about Greek studies. She was always eager to discuss her major. Have you ever known anyone like that?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"That's fascinating—you might be talking about Thanh. She studied Greek at Williams College and was quite passionate about it. Small world, huh?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #8: Ethan Smith said: \"That's fascinating—you might be talking about Thanh. She studied Greek at Williams College and was quite passionate about it. Small world, huh?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #8: Ethan Smith said: \"That's fascinating—you might be talking about Thanh. She studied Greek at Williams College and was quite passionate about it. Small world, huh?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"Oh, that's great! I also had a friend named Vance who was in the same program. Do you know him? He was also very passionate about Greek studies.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #9: Noah Davis said: \"Oh, that's great! I also had a friend named Vance who was in the same program. Do you know him? He was also very passionate about Greek studies.\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #9: Noah Davis said: \"Oh, that's great! I also had a friend named Vance who was in the same program. Do you know him? He was also very passionate about Greek studies.\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"I don’t think I’ve met Vance before, but it’s cool that you both shared an interest in Greek studies. Did you happen to spend much time outdoors with the group at Williams?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #10: Ethan Smith said: \"I don’t think I’ve met Vance before, but it’s cool that you both shared an interest in Greek studies. Did you happen to spend much time outdoors with the group at Williams?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #10: Ethan Smith said: \"I don’t think I’ve met Vance before, but it’s cool that you both shared an interest in Greek studies. Did you happen to spend much time outdoors with the group at Williams?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"Could you tell me a bit more about Vance? I'm curious to know if we might have mutual friends.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #11: Noah Davis said: \"Could you tell me a bit more about Vance? I'm curious to know if we might have mutual friends.\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #11: Noah Davis said: \"Could you tell me a bit more about Vance? I'm curious to know if we might have mutual friends.\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"I don’t actually know much about Vance, but if he was in the Greek studies program at Williams and spent time outdoors, it’s possible he might’ve crossed paths with Thanh or even Marva, who was also at Williams. Do you know if he was in any clubs or activities there?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #12: Ethan Smith said: \"I don’t actually know much about Vance, but if he was in the Greek studies program at Williams and spent time outdoors, it’s possible he might’ve crossed paths with Thanh or even Marva, who was also at Williams. Do you know if he was in any clubs or activities there?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #12: Ethan Smith said: \"I don’t actually know much about Vance, but if he was in the Greek studies program at Williams and spent time outdoors, it’s possible he might’ve crossed paths with Thanh or even Marva, who was also at Williams. Do you know if he was in any clubs or activities there?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"Marva sounds interesting. Did you and Thanh ever hang out with her? I feel like we might have some mutual friends.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #13: Noah Davis said: \"Marva sounds interesting. Did you and Thanh ever hang out with her? I feel like we might have some mutual friends.\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #13: Noah Davis said: \"Marva sounds interesting. Did you and Thanh ever hang out with her? I feel like we might have some mutual friends.\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"Marva and Thanh are both great people, and I’ve crossed paths with them a few times. Did Vance ever mention spending time with them or participating in any specific outdoor activities together?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #14: Ethan Smith said: \"Marva and Thanh are both great people, and I’ve crossed paths with them a few times. Did Vance ever mention spending time with them or participating in any specific outdoor activities together?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #14: Ethan Smith said: \"Marva and Thanh are both great people, and I’ve crossed paths with them a few times. Did Vance ever mention spending time with them or participating in any specific outdoor activities together?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"Have you and Marva done any outdoor activities together? I'm curious if she might be someone we know.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #15: Noah Davis said: \"Have you and Marva done any outdoor activities together? I'm curious if she might be someone we know.\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #15: Noah Davis said: \"Have you and Marva done any outdoor activities together? I'm curious if she might be someone we know.\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"Marva and I have participated in a few group hikes—she’s really into exploring trails. Did Vance ever mention enjoying hiking or similar activities?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #16: Ethan Smith said: \"Marva and I have participated in a few group hikes—she’s really into exploring trails. Did Vance ever mention enjoying hiking or similar activities?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #16: Ethan Smith said: \"Marva and I have participated in a few group hikes—she’s really into exploring trails. Did Vance ever mention enjoying hiking or similar activities?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"Yes, Marva enjoys hiking. She’s quite adventurous when it comes to exploring new trails. Have you and Vance ever gone on any hikes together?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #17: Noah Davis said: \"Yes, Marva enjoys hiking. She’s quite adventurous when it comes to exploring new trails. Have you and Vance ever gone on any hikes together?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #17: Noah Davis said: \"Yes, Marva enjoys hiking. She’s quite adventurous when it comes to exploring new trails. Have you and Vance ever gone on any hikes together?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "said: \"I haven’t actually had the chance to hike with Vance, but it sounds like he and Marva might’ve shared that interest. Did they ever organize hikes together or talk about specific trails they liked?\""
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #18: Ethan Smith said: \"I haven’t actually had the chance to hike with Vance, but it sounds like he and Marva might’ve shared that interest. Did they ever organize hikes together or talk about specific trails they liked?\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #18: Ethan Smith said: \"I haven’t actually had the chance to hike with Vance, but it sounds like he and Marva might’ve shared that interest. Did they ever organize hikes together or talk about specific trails they liked?\"\n"
+      ],
+      [
+        "Ethan Smith",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Noah Davis",
+        "Environment",
+        "said: \"It sounds like Marva loves hiking. Have you noticed any particular trails she really enjoys? I’m curious because I think we might have some common interests.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Smith",
+        "Turn #19: Noah Davis said: \"It sounds like Marva loves hiking. Have you noticed any particular trails she really enjoys? I’m curious because I think we might have some common interests.\"\n"
+      ],
+      [
+        "Environment",
+        "Noah Davis",
+        "Turn #19: Noah Davis said: \"It sounds like Marva loves hiking. Have you noticed any particular trails she really enjoys? I’m curious because I think we might have some common interests.\"\n"
+      ]
+    ]
+  ]
+}

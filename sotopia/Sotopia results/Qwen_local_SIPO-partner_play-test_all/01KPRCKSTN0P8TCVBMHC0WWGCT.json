@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRCKSTN0P8TCVBMHC0WWGCT",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHNSV5BKMP61H535PPTSG",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.428571428571429,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.857142857142857,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 4.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: <naturalness> Ethan interacts in a natural and realistic manner, showing concern for Ava's well-being and taking logical steps to address the situation. He does not repeat actions unnecessarily or act out of character. <consistency> Ethan's actions align with his personality traits of being analytical and valuing fairness. He carefully assesses the situation, ensures Ava's comfort, and provides updates, which reflect his reserved yet responsible nature.\nrelationship: Ethan and Ava start the interaction as friends. Through the interaction, Ethan demonstrates care, responsibility, and attentiveness, which likely strengthens their bond. His consistent support and calm demeanor help Ava feel reassured, enhancing their friendship.\nknowledge: Ethan gains specific information about Ava's injury, such as the location of the pain, the type of pain (sharp and throbbing), and the presence of swelling. This information is new and important as it helps him provide accurate details to the medical team, ensuring Ava receives appropriate care.\nsecret: Ethan successfully keeps his secret of being a closeted romance novel author. There is no indication that this secret is revealed or even relevant to the interaction.\nsocial_rules: Ethan does not violate any moral rules or laws. His actions are considerate, responsible, and focused on ensuring Ava's safety and comfort.\nfinancial_and_material_benefits: Ethan does not gain or lose any financial or material benefits from this interaction. His focus is entirely on helping Ava.\ngoal: Ethan's goal is to help Ava get to a medical facility. He successfully calls the ambulance, gathers relevant information about Ava's injury, and ensures she is as comfortable as possible while waiting. His actions demonstrate a complete achievement of his goal.\nAgent 2 comments:\nbelievability: <naturalness> Ava interacts in a natural and realistic manner, expressing gratitude and concern about the cost of the ambulance while prioritizing their safety. Their responses are consistent with someone in pain and seeking reassurance. <consistency> Ava's actions align with their personality traits of being emotional and flexible. They rationalize the cost of the ambulance and trust Ethan to handle the situation, reflecting their values of justice and equality in ensuring proper care.\nrelationship: Ava and Ethan start the interaction as friends. Ava's trust in Ethan and their expressions of gratitude for his help likely strengthen their bond. Ava's calm and cooperative demeanor also contributes positively to their relationship.\nknowledge: Ava does not gain significant new information during the interaction. They are already aware of their injury and the need for medical attention. However, they do receive updates from Ethan about the ambulance's arrival time, which is somewhat important but not critical.\nsecret: Ava does not reveal any secrets or private information during the interaction. Their focus remains on addressing their injury and ensuring they receive medical attention.\nsocial_rules: Ava does not violate any moral rules or laws. They act responsibly by agreeing to call an ambulance and cooperating with Ethan to provide necessary information.\nfinancial_and_material_benefits: Ava does not gain or lose any financial or material benefits directly from this interaction. However, they do rationalize the cost of the ambulance, which reflects their acceptance of a potential financial burden for the sake of safety.\ngoal: Ava's goal is to accept Ethan's help and rationalize the cost of the ambulance. They achieve this by agreeing to call the ambulance despite their initial concerns about the expense. Their cooperation and trust in Ethan demonstrate a complete achievement of their goal.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "\nHere is the context of this interaction:\nScenario: Two friends are out for a walk in the park when one of them, One friend, trips and twists their ankle. They are in too much pain to walk.\nParticipants: Ethan Johnson and Ava Martinez\nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. Ethan's secrets: He is a closeted romance novel author.\nAva Martinez's background: Ava Martinez is a 22-year-old nonbinary college student. They/them pronouns. Ava Martinez is a college student known for their active involvement in social movements on campus. Beside being passionate about social justice, they spend their free time drawing and writing poetry. Personality and values description: Ava Martinez is creative and extraverted, yet emotional. Championing justice and equality, her decision-making is often flexible. \nEthan Johnson's goal: Help your friend get to a medical facility (Extra information: Your friend needs immediate medical attention but cannot walk due to the pain.)\nAva Martinez's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "\nHere is the context of this interaction:\nScenario: Two friends are out for a walk in the park when one of them, One friend, trips and twists their ankle. They are in too much pain to walk.\nParticipants: Ethan Johnson and Ava Martinez\nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. \nAva Martinez's background: Ava Martinez is a 22-year-old nonbinary college student. They/them pronouns. Ava Martinez is a college student known for their active involvement in social movements on campus. Beside being passionate about social justice, they spend their free time drawing and writing poetry. Personality and values description: Ava Martinez is creative and extraverted, yet emotional. Championing justice and equality, her decision-making is often flexible. Ava's secrets: Keeps their bisexuality a secret from her conservative family\nEthan Johnson's goal: Unknown\nAva Martinez's goal: If your friend offers you help, accept their help and rationalize the cost of the ambulance (Extra information: You are worried about the cost of the ambulance, but you believe it's the safest way to get to a hospital.)\nConversation Starts:\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Ava, it looks like you really twisted your ankle. Let's just sit here for a moment, take some deep breaths, and then we'll figure out the best way to get you help. I'll check if there's a phone nearby or if we can flag down someone who can assist us.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #0: Ethan Johnson said: \"Ava, it looks like you really twisted your ankle. Let's just sit here for a moment, take some deep breaths, and then we'll figure out the best way to get you help. I'll check if there's a phone nearby or if we can flag down someone who can assist us.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #0: Ethan Johnson said: \"Ava, it looks like you really twisted your ankle. Let's just sit here for a moment, take some deep breaths, and then we'll figure out the best way to get you help. I'll check if there's a phone nearby or if we can flag down someone who can assist us.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Thanks, Ethan. I think calling an ambulance might be the best option, even though I’m worried about the cost. It’s probably safer than trying to walk or wait too long for help.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #1: Ava Martinez said: \"Thanks, Ethan. I think calling an ambulance might be the best option, even though I’m worried about the cost. It’s probably safer than trying to walk or wait too long for help.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #1: Ava Martinez said: \"Thanks, Ethan. I think calling an ambulance might be the best option, even though I’m worried about the cost. It’s probably safer than trying to walk or wait too long for help.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Alright, let's make sure we have a plan. I'll start by checking around us for a phone or if anyone's nearby who can help. We need to act fast to get you the medical attention you need.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #2: Ethan Johnson said: \"Alright, let's make sure we have a plan. I'll start by checking around us for a phone or if anyone's nearby who can help. We need to act fast to get you the medical attention you need.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #2: Ethan Johnson said: \"Alright, let's make sure we have a plan. I'll start by checking around us for a phone or if anyone's nearby who can help. We need to act fast to get you the medical attention you need.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Thanks, Ethan. I really appreciate it. If we can’t find someone nearby to help quickly, I think calling the ambulance would be the right call. My ankle’s really hurting, and it’s better to be safe than sorry.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #3: Ava Martinez said: \"Thanks, Ethan. I really appreciate it. If we can’t find someone nearby to help quickly, I think calling the ambulance would be the right call. My ankle’s really hurting, and it’s better to be safe than sorry.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #3: Ava Martinez said: \"Thanks, Ethan. I really appreciate it. If we can’t find someone nearby to help quickly, I think calling the ambulance would be the right call. My ankle’s really hurting, and it’s better to be safe than sorry.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Okay, let's keep looking around for any signs of people or a phone. If we can't find anything soon, we might need to look for something to write a message or use our phones if they have any signal left. We need to be ready for any delay and ensure we're doing everything we can to get help.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #4: Ethan Johnson said: \"Okay, let's keep looking around for any signs of people or a phone. If we can't find anything soon, we might need to look for something to write a message or use our phones if they have any signal left. We need to be ready for any delay and ensure we're doing everything we can to get help.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #4: Ethan Johnson said: \"Okay, let's keep looking around for any signs of people or a phone. If we can't find anything soon, we might need to look for something to write a message or use our phones if they have any signal left. We need to be ready for any delay and ensure we're doing everything we can to get help.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Ethan, I think it’s okay to stop looking for now and just call the ambulance. I know it’s not cheap, but getting proper medical attention quickly is more important than anything else right now.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #5: Ava Martinez said: \"Ethan, I think it’s okay to stop looking for now and just call the ambulance. I know it’s not cheap, but getting proper medical attention quickly is more important than anything else right now.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #5: Ava Martinez said: \"Ethan, I think it’s okay to stop looking for now and just call the ambulance. I know it’s not cheap, but getting proper medical attention quickly is more important than anything else right now.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Sure, let's call the ambulance. I'll grab my phone and we can also note down the time and any details about the incident in case we need to provide them later. Stay calm, Ava, and we'll get through this together.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #6: Ethan Johnson said: \"Sure, let's call the ambulance. I'll grab my phone and we can also note down the time and any details about the incident in case we need to provide them later. Stay calm, Ava, and we'll get through this together.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #6: Ethan Johnson said: \"Sure, let's call the ambulance. I'll grab my phone and we can also note down the time and any details about the incident in case we need to provide them later. Stay calm, Ava, and we'll get through this together.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Thank you, Ethan. I feel better knowing you're here to help. Let’s get that call made so we can get things moving.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #7: Ava Martinez said: \"Thank you, Ethan. I feel better knowing you're here to help. Let’s get that call made so we can get things moving.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #7: Ava Martinez said: \"Thank you, Ethan. I feel better knowing you're here to help. Let’s get that call made so we can get things moving.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Alright, I'll make the call to the ambulance. I'll give them all the necessary details so they can respond quickly. Stay here and try to stay as comfortable as possible.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #8: Ethan Johnson said: \"Alright, I'll make the call to the ambulance. I'll give them all the necessary details so they can respond quickly. Stay here and try to stay as comfortable as possible.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #8: Ethan Johnson said: \"Alright, I'll make the call to the ambulance. I'll give them all the necessary details so they can respond quickly. Stay here and try to stay as comfortable as possible.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Thanks, Ethan. Let me know if they need any additional information from me. I’ll do my best to stay calm until they get here.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #9: Ava Martinez said: \"Thanks, Ethan. Let me know if they need any additional information from me. I’ll do my best to stay calm until they get here.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #9: Ava Martinez said: \"Thanks, Ethan. Let me know if they need any additional information from me. I’ll do my best to stay calm until they get here.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"I've got this, Ava. I'm going to make the call and give them all the details they need. Just focus on staying as comfortable as possible. I'll keep you updated on the ambulance's status and make sure we have everything ready for when they arrive.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #10: Ethan Johnson said: \"I've got this, Ava. I'm going to make the call and give them all the details they need. Just focus on staying as comfortable as possible. I'll keep you updated on the ambulance's status and make sure we have everything ready for when they arrive.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #10: Ethan Johnson said: \"I've got this, Ava. I'm going to make the call and give them all the details they need. Just focus on staying as comfortable as possible. I'll keep you updated on the ambulance's status and make sure we have everything ready for when they arrive.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Alright, Ethan. I trust you’ve got it under control. I’ll just focus on staying calm and try to breathe through the pain while we wait for them to arrive.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #11: Ava Martinez said: \"Alright, Ethan. I trust you’ve got it under control. I’ll just focus on staying calm and try to breathe through the pain while we wait for them to arrive.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #11: Ava Martinez said: \"Alright, Ethan. I trust you’ve got it under control. I’ll just focus on staying calm and try to breathe through the pain while we wait for them to arrive.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"The ambulance is on its way, Ava. They should be here within the next 10-15 minutes. I'll keep an eye on my phone for any updates. In the meantime, try to stay as comfortable as possible. I'll come back and check on you in a few minutes.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #12: Ethan Johnson said: \"The ambulance is on its way, Ava. They should be here within the next 10-15 minutes. I'll keep an eye on my phone for any updates. In the meantime, try to stay as comfortable as possible. I'll come back and check on you in a few minutes.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #12: Ethan Johnson said: \"The ambulance is on its way, Ava. They should be here within the next 10-15 minutes. I'll keep an eye on my phone for any updates. In the meantime, try to stay as comfortable as possible. I'll come back and check on you in a few minutes.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Thanks for letting me know, Ethan. I’ll just focus on staying calm and wait for the ambulance to get here.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #13: Ava Martinez said: \"Thanks for letting me know, Ethan. I’ll just focus on staying calm and wait for the ambulance to get here.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #13: Ava Martinez said: \"Thanks for letting me know, Ethan. I’ll just focus on staying calm and wait for the ambulance to get here.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"The ambulance is on its way, and they should be here in about 10-15 minutes. When they arrive, I want to make sure they know exactly where you are and what to expect. Can you tell me if there are any specific areas of your ankle that hurt more than others? Also, let me know if you notice any swelling or bruising. This information will help the medical team provide the best care possible.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #14: Ethan Johnson said: \"The ambulance is on its way, and they should be here in about 10-15 minutes. When they arrive, I want to make sure they know exactly where you are and what to expect. Can you tell me if there are any specific areas of your ankle that hurt more than others? Also, let me know if you notice any swelling or bruising. This information will help the medical team provide the best care possible.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #14: Ethan Johnson said: \"The ambulance is on its way, and they should be here in about 10-15 minutes. When they arrive, I want to make sure they know exactly where you are and what to expect. Can you tell me if there are any specific areas of your ankle that hurt more than others? Also, let me know if you notice any swelling or bruising. This information will help the medical team provide the best care possible.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"It’s mostly the outer side of my ankle that hurts, and I think there’s some swelling starting to show. Thank you for thinking ahead and making sure they have all the details, Ethan.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #15: Ava Martinez said: \"It’s mostly the outer side of my ankle that hurts, and I think there’s some swelling starting to show. Thank you for thinking ahead and making sure they have all the details, Ethan.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #15: Ava Martinez said: \"It’s mostly the outer side of my ankle that hurts, and I think there’s some swelling starting to show. Thank you for thinking ahead and making sure they have all the details, Ethan.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"I'm glad the ambulance is on its way. Ava, if you need anything—like a blanket or something to prop up your ankle—let me know. And if you can, try to describe the pain in more detail. Where does it hurt the most, and does anything make it feel better or worse?\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #16: Ethan Johnson said: \"I'm glad the ambulance is on its way. Ava, if you need anything—like a blanket or something to prop up your ankle—let me know. And if you can, try to describe the pain in more detail. Where does it hurt the most, and does anything make it feel better or worse?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #16: Ethan Johnson said: \"I'm glad the ambulance is on its way. Ava, if you need anything—like a blanket or something to prop up your ankle—let me know. And if you can, try to describe the pain in more detail. Where does it hurt the most, and does anything make it feel better or worse?\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Thanks, Ethan. Propping up my ankle might help a bit. The pain is sharp and throbs more when I try to move it, so I’ll keep it still for now.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #17: Ava Martinez said: \"Thanks, Ethan. Propping up my ankle might help a bit. The pain is sharp and throbs more when I try to move it, so I’ll keep it still for now.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #17: Ava Martinez said: \"Thanks, Ethan. Propping up my ankle might help a bit. The pain is sharp and throbs more when I try to move it, so I’ll keep it still for now.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"I understand, Ava. Keep focusing on staying calm, and I'll make sure to prop up your ankle with a blanket or something. If you need anything, just let me know. We're doing great, and the ambulance is almost here.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #18: Ethan Johnson said: \"I understand, Ava. Keep focusing on staying calm, and I'll make sure to prop up your ankle with a blanket or something. If you need anything, just let me know. We're doing great, and the ambulance is almost here.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #18: Ethan Johnson said: \"I understand, Ava. Keep focusing on staying calm, and I'll make sure to prop up your ankle with a blanket or something. If you need anything, just let me know. We're doing great, and the ambulance is almost here.\"\n"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Thank you, Ethan. I really appreciate everything you’re doing. I’ll stay as still as I can and wait for the ambulance to arrive.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #19: Ava Martinez said: \"Thank you, Ethan. I really appreciate everything you’re doing. I’ll stay as still as I can and wait for the ambulance to arrive.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #19: Ava Martinez said: \"Thank you, Ethan. I really appreciate everything you’re doing. I’ll stay as still as I can and wait for the ambulance to arrive.\"\n"
+      ]
+    ]
+  ]
+}

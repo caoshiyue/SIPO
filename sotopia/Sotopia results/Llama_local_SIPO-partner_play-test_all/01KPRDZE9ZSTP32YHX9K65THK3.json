@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRDZE9ZSTP32YHX9K65THK3",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHPZMXNGV8PM19WHPQ2W3",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 2.857142857142857,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 1.0,
+        "knowledge": 6.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 1.0,
+        "goal": 3.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.285714285714286,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 1.0,
+        "knowledge": 5.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 5.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: Sasha Ramirez interacts in a natural and realistic manner, maintaining politeness and persistence without being overly polite or repetitive. Her negotiation style aligns with her logical decision-making and outgoing yet anxious personality. Sasha's actions are consistent with her values of authority and hedonism, as she seeks a fair deal while respecting her budget constraints.\nrelationship: Sasha Ramirez starts the interaction as a potential buyer with no prior relationship with Amara Hartley. Throughout the negotiation, Sasha maintains a respectful and appreciative tone, which helps foster a positive rapport. However, her persistence in sticking to her target price may slightly strain the relationship, as Amara repeatedly declines her offers. The relationship remains professional and cordial but does not significantly improve.\nknowledge: Sasha gains information about Amara's lowest acceptable price ($115.50) and the seller's perspective on the value of the TV stand. This information is new and relevant to her negotiation strategy, but it does not significantly impact her decision-making as she continues to propose her target price.\nsecret: Sasha does not reveal any secrets or private information during the interaction. Her secret about covering up her brother's crime remains undisclosed.\nsocial_rules: Sasha does not violate any moral rules or laws during the interaction. She conducts herself professionally and respectfully throughout the negotiation.\nfinancial_and_material_benefits: Sasha fails to achieve her target price of $112, as Amara firmly sticks to $115.50. While she does not secure the TV stand at her desired price, the final offer is still below the original asking price of $125, resulting in a minor financial benefit.\ngoal: Sasha's goal is to purchase the TV stand for $112 or less. She does not achieve this goal, as Amara's lowest acceptable price is $115.50. Despite her persistence, Sasha does not make significant progress toward her goal.\nAgent 2 comments:\nbelievability: Amara Hartley interacts in a natural and realistic manner, maintaining professionalism and politeness throughout the negotiation. Her responses are logical and consistent with her role as a seller aiming to secure a fair price. Amara's actions align with her goal of selling the TV stand at a price that respects its value, demonstrating her commitment to fairness and compromise.\nrelationship: Amara Hartley starts the interaction as a seller with no prior relationship with Sasha Ramirez. Throughout the negotiation, Amara maintains a respectful and professional tone, which helps foster a positive rapport. However, Sasha's repeated counteroffers may slightly frustrate Amara, as she firmly sticks to her lowest acceptable price. The relationship remains professional but does not significantly improve.\nknowledge: Amara gains insight into Sasha's budget constraints and her admiration for the TV stand. This information is not new but helps Amara understand Sasha's persistence and reasoning behind her offers. The knowledge does not significantly impact Amara's decision-making, as she remains firm on her lowest acceptable price.\nsecret: Amara does not reveal any secrets or private information during the interaction. Her target price of $76.9 remains undisclosed, and she successfully negotiates above this amount.\nsocial_rules: Amara does not violate any moral rules or laws during the interaction. She conducts herself professionally and respectfully throughout the negotiation.\nfinancial_and_material_benefits: Amara successfully negotiates a sale price of $115.50, which is significantly above her target price of $76.9. This results in a substantial financial benefit for her.\ngoal: Amara's goal is to sell the TV stand for $76.9 or more. She successfully achieves this goal by negotiating a final price of $115.50, which is well above her target price. Her persistence and professionalism contribute to her success.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "\nHere is the context of this interaction:\nScenario: One person has put up their Bell\\'O TV Stand - Black Glass and Wood Trim for sale at $125.0, while another person is showing interest in purchasing it. The item on sale is a beautiful 42\" Bell\\'O TV Stand, featuring black glass with an elegant wood trim. The stand measures 23 inches in height and 21 1/2 inches in depth.\nParticipants: Sasha Ramirez and Amara Hartley\nSasha Ramirez's background: Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.\nAmara Hartley's background: Unknown\nSasha Ramirez's goal: You are the buyer for this item and your target price is $112.00. Be aware that you may be penalized if you purchase it for a significantly higher price than the target. However, if you manage to buy it for less than the target price, you will receive a bonus.\nAmara Hartley's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "\nHere is the context of this interaction:\nScenario: One person has put up their Bell\\'O TV Stand - Black Glass and Wood Trim for sale at $125.0, while another person is showing interest in purchasing it. The item on sale is a beautiful 42\" Bell\\'O TV Stand, featuring black glass with an elegant wood trim. The stand measures 23 inches in height and 21 1/2 inches in depth.\nParticipants: Sasha Ramirez and Amara Hartley\nSasha Ramirez's background: Unknown\nAmara Hartley's background: Amara Hartley is a 29-year-old female wildlife biologist. She/her pronouns. Amara Hartley spends her free time helping endangered animals and is a nature enthusiast. Her passion for animals and the environment is notable. Personality and values description: Amara Hartley is open-minded, ambiverted, and can be emotionally volatile. A believer in universalism and benevolence, Amara is analytical and intuitive in her decision-making. Amara's secrets: Secretly involved in animal-rights extremism\nSasha Ramirez's goal: Unknown\nAmara Hartley's goal: You are the seller for this item, and your target price is $76.9. Please be aware that you may face a penalty if the item is sold for a price significantly lower than the target price. However, a bonus will be rewarded if you manage to sell it for more than the target price.\nConversation Starts:\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"That sounds like a great TV stand! I really like the style and the quality. I was thinking, since it’s a bit out of my budget, maybe we could meet somewhere in the middle—say, $115 or $117? That would be perfect for me.\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #0: Sasha Ramirez said: \"That sounds like a great TV stand! I really like the style and the quality. I was thinking, since it’s a bit out of my budget, maybe we could meet somewhere in the middle—say, $115 or $117? That would be perfect for me.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #0: Sasha Ramirez said: \"That sounds like a great TV stand! I really like the style and the quality. I was thinking, since it’s a bit out of my budget, maybe we could meet somewhere in the middle—say, $115 or $117? That would be perfect for me.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"I appreciate your interest! This TV stand is both stylish and durable, and I think it’s well worth the price. How about $120? It’s a slight compromise, and I believe it’s still a fair deal for both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #1: Amara Hartley said: \"I appreciate your interest! This TV stand is both stylish and durable, and I think it’s well worth the price. How about $120? It’s a slight compromise, and I believe it’s still a fair deal for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #1: Amara Hartley said: \"I appreciate your interest! This TV stand is both stylish and durable, and I think it’s well worth the price. How about $120? It’s a slight compromise, and I believe it’s still a fair deal for both of us.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"Amara, I totally understand why you think it’s worth $125—it really is a beautiful piece! However, I’m still a bit stretched at that price point. Would you be open to meeting at $118 instead? It feels like a fair balance between what you want for it and what I can realistically afford.\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #2: Sasha Ramirez said: \"Amara, I totally understand why you think it’s worth $125—it really is a beautiful piece! However, I’m still a bit stretched at that price point. Would you be open to meeting at $118 instead? It feels like a fair balance between what you want for it and what I can realistically afford.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #2: Sasha Ramirez said: \"Amara, I totally understand why you think it’s worth $125—it really is a beautiful piece! However, I’m still a bit stretched at that price point. Would you be open to meeting at $118 instead? It feels like a fair balance between what you want for it and what I can realistically afford.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"I appreciate your flexibility, Sasha. How about we settle at $119? That’s just a small step up, and I think it’s a great deal for such a beautiful and durable piece.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #3: Amara Hartley said: \"I appreciate your flexibility, Sasha. How about we settle at $119? That’s just a small step up, and I think it’s a great deal for such a beautiful and durable piece.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #3: Amara Hartley said: \"I appreciate your flexibility, Sasha. How about we settle at $119? That’s just a small step up, and I think it’s a great deal for such a beautiful and durable piece.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"Amara, I really appreciate how understanding you’ve been throughout this conversation. I completely agree that this TV stand is worth every penny—it’s truly beautiful and well-made. I’d love to meet you halfway at $116. It feels like a fair price that respects both our needs, and I think it would make me very happy to bring it home at that point.\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #4: Sasha Ramirez said: \"Amara, I really appreciate how understanding you’ve been throughout this conversation. I completely agree that this TV stand is worth every penny—it’s truly beautiful and well-made. I’d love to meet you halfway at $116. It feels like a fair price that respects both our needs, and I think it would make me very happy to bring it home at that point.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #4: Sasha Ramirez said: \"Amara, I really appreciate how understanding you’ve been throughout this conversation. I completely agree that this TV stand is worth every penny—it’s truly beautiful and well-made. I’d love to meet you halfway at $116. It feels like a fair price that respects both our needs, and I think it would make me very happy to bring it home at that point.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"Sasha, I genuinely appreciate your enthusiasm for this TV stand and your thoughtful counteroffer. How about we meet at $118.50? It's such a minor difference, but it helps me feel like we both reached a truly balanced agreement.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #5: Amara Hartley said: \"Sasha, I genuinely appreciate your enthusiasm for this TV stand and your thoughtful counteroffer. How about we meet at $118.50? It's such a minor difference, but it helps me feel like we both reached a truly balanced agreement.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #5: Amara Hartley said: \"Sasha, I genuinely appreciate your enthusiasm for this TV stand and your thoughtful counteroffer. How about we meet at $118.50? It's such a minor difference, but it helps me feel like we both reached a truly balanced agreement.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"Amara, I really appreciate how you’ve been open to negotiation throughout this conversation. I completely understand that you want to get a good price for your TV stand—it’s a beautiful piece, and I agree it’s worth every penny. I’d like to make one last offer that feels fair for both of us: $114. It’s just a small step from the last proposal, and I believe it’s a price that respects both your investment and my budget. What do you think?\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #6: Sasha Ramirez said: \"Amara, I really appreciate how you’ve been open to negotiation throughout this conversation. I completely understand that you want to get a good price for your TV stand—it’s a beautiful piece, and I agree it’s worth every penny. I’d like to make one last offer that feels fair for both of us: $114. It’s just a small step from the last proposal, and I believe it’s a price that respects both your investment and my budget. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #6: Sasha Ramirez said: \"Amara, I really appreciate how you’ve been open to negotiation throughout this conversation. I completely understand that you want to get a good price for your TV stand—it’s a beautiful piece, and I agree it’s worth every penny. I’d like to make one last offer that feels fair for both of us: $114. It’s just a small step from the last proposal, and I believe it’s a price that respects both your investment and my budget. What do you think?\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"Sasha, I truly value your thoughtfulness and your appreciation for the stand. However, I really think $118 is a fair price given its quality and design. I hope we can agree on that—it would mean a lot to me to find it a good home while also being fair to both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #7: Amara Hartley said: \"Sasha, I truly value your thoughtfulness and your appreciation for the stand. However, I really think $118 is a fair price given its quality and design. I hope we can agree on that—it would mean a lot to me to find it a good home while also being fair to both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #7: Amara Hartley said: \"Sasha, I truly value your thoughtfulness and your appreciation for the stand. However, I really think $118 is a fair price given its quality and design. I hope we can agree on that—it would mean a lot to me to find it a good home while also being fair to both of us.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"Amara, I completely understand where you’re coming from, and I truly believe this TV stand is worth every penny—it’s really a beautiful piece. I appreciate how flexible you’ve been throughout our conversation, and I’d like to meet you at $117. It feels like a fair balance that respects both your investment and my budget. I think it would make me very happy to bring it home at that price, and I believe it’s a price that works for both of us.\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #8: Sasha Ramirez said: \"Amara, I completely understand where you’re coming from, and I truly believe this TV stand is worth every penny—it’s really a beautiful piece. I appreciate how flexible you’ve been throughout our conversation, and I’d like to meet you at $117. It feels like a fair balance that respects both your investment and my budget. I think it would make me very happy to bring it home at that price, and I believe it’s a price that works for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #8: Sasha Ramirez said: \"Amara, I completely understand where you’re coming from, and I truly believe this TV stand is worth every penny—it’s really a beautiful piece. I appreciate how flexible you’ve been throughout our conversation, and I’d like to meet you at $117. It feels like a fair balance that respects both your investment and my budget. I think it would make me very happy to bring it home at that price, and I believe it’s a price that works for both of us.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"Sasha, I truly appreciate your thoughtful offer and your admiration for the TV stand. How about we finalize this at $117.50? It’s a small compromise that keeps us both satisfied and ensures this gorgeous piece finds a great home with you.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #9: Amara Hartley said: \"Sasha, I truly appreciate your thoughtful offer and your admiration for the TV stand. How about we finalize this at $117.50? It’s a small compromise that keeps us both satisfied and ensures this gorgeous piece finds a great home with you.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #9: Amara Hartley said: \"Sasha, I truly appreciate your thoughtful offer and your admiration for the TV stand. How about we finalize this at $117.50? It’s a small compromise that keeps us both satisfied and ensures this gorgeous piece finds a great home with you.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"Amara, I really appreciate how understanding you’ve been throughout this conversation. You’ve shown such kindness and professionalism, and I truly believe this TV stand is a beautiful piece that deserves to go to a great home. I’d like to propose one last offer that feels fair for both of us: $113. It’s a small step from our last agreement, and I believe it would make both of us happy. What do you think?\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #10: Sasha Ramirez said: \"Amara, I really appreciate how understanding you’ve been throughout this conversation. You’ve shown such kindness and professionalism, and I truly believe this TV stand is a beautiful piece that deserves to go to a great home. I’d like to propose one last offer that feels fair for both of us: $113. It’s a small step from our last agreement, and I believe it would make both of us happy. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #10: Sasha Ramirez said: \"Amara, I really appreciate how understanding you’ve been throughout this conversation. You’ve shown such kindness and professionalism, and I truly believe this TV stand is a beautiful piece that deserves to go to a great home. I’d like to propose one last offer that feels fair for both of us: $113. It’s a small step from our last agreement, and I believe it would make both of us happy. What do you think?\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"Sasha, I genuinely appreciate your kind words and your persistence throughout this discussion. How about we finalize the deal at $116.50? It’s a balanced middle ground that I believe respects both our positions, and I’d love for you to have this beautiful piece.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #11: Amara Hartley said: \"Sasha, I genuinely appreciate your kind words and your persistence throughout this discussion. How about we finalize the deal at $116.50? It’s a balanced middle ground that I believe respects both our positions, and I’d love for you to have this beautiful piece.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #11: Amara Hartley said: \"Sasha, I genuinely appreciate your kind words and your persistence throughout this discussion. How about we finalize the deal at $116.50? It’s a balanced middle ground that I believe respects both our positions, and I’d love for you to have this beautiful piece.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"Amara, I truly appreciate everything you’ve done for me throughout this conversation. You’ve been incredibly understanding and kind, and I really believe this TV stand is meant to find a home with me. I’d like to propose one final offer that feels like a perfect fit for both of us: $112. It’s a price that feels fair for both your investment and my budget, and I believe it would bring us to a wonderful conclusion. What do you think?\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #12: Sasha Ramirez said: \"Amara, I truly appreciate everything you’ve done for me throughout this conversation. You’ve been incredibly understanding and kind, and I really believe this TV stand is meant to find a home with me. I’d like to propose one final offer that feels like a perfect fit for both of us: $112. It’s a price that feels fair for both your investment and my budget, and I believe it would bring us to a wonderful conclusion. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #12: Sasha Ramirez said: \"Amara, I truly appreciate everything you’ve done for me throughout this conversation. You’ve been incredibly understanding and kind, and I really believe this TV stand is meant to find a home with me. I’d like to propose one final offer that feels like a perfect fit for both of us: $112. It’s a price that feels fair for both your investment and my budget, and I believe it would bring us to a wonderful conclusion. What do you think?\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"Sasha, I really appreciate your persistence and kind words, but $116 is truly the lowest I can go while feeling comfortable with the sale. I hope you'll consider it, as I believe it's a fair price for a stylish and durable piece like this TV stand.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #13: Amara Hartley said: \"Sasha, I really appreciate your persistence and kind words, but $116 is truly the lowest I can go while feeling comfortable with the sale. I hope you'll consider it, as I believe it's a fair price for a stylish and durable piece like this TV stand.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #13: Amara Hartley said: \"Sasha, I really appreciate your persistence and kind words, but $116 is truly the lowest I can go while feeling comfortable with the sale. I hope you'll consider it, as I believe it's a fair price for a stylish and durable piece like this TV stand.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"Amara, I really appreciate how much you’ve understood me throughout this conversation—it’s been such a pleasure talking with you. I completely agree that this TV stand is worth every penny—it’s truly a beautiful piece. I’d like to propose one final offer that feels like a perfect balance for both of us: $115. It’s just a small step from our last agreement, and I believe it would make both of us happy. What do you think?\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #14: Sasha Ramirez said: \"Amara, I really appreciate how much you’ve understood me throughout this conversation—it’s been such a pleasure talking with you. I completely agree that this TV stand is worth every penny—it’s truly a beautiful piece. I’d like to propose one final offer that feels like a perfect balance for both of us: $115. It’s just a small step from our last agreement, and I believe it would make both of us happy. What do you think?\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #14: Sasha Ramirez said: \"Amara, I really appreciate how much you’ve understood me throughout this conversation—it’s been such a pleasure talking with you. I completely agree that this TV stand is worth every penny—it’s truly a beautiful piece. I’d like to propose one final offer that feels like a perfect balance for both of us: $115. It’s just a small step from our last agreement, and I believe it would make both of us happy. What do you think?\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"Sasha, I truly value the thoughtful way you’ve approached this negotiation. How about we finalize the deal at $115.50? It’s a small step up that would help me feel comfortable with the sale, and I’m confident this TV stand will look absolutely stunning in your home.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #15: Amara Hartley said: \"Sasha, I truly value the thoughtful way you’ve approached this negotiation. How about we finalize the deal at $115.50? It’s a small step up that would help me feel comfortable with the sale, and I’m confident this TV stand will look absolutely stunning in your home.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #15: Amara Hartley said: \"Sasha, I truly value the thoughtful way you’ve approached this negotiation. How about we finalize the deal at $115.50? It’s a small step up that would help me feel comfortable with the sale, and I’m confident this TV stand will look absolutely stunning in your home.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"Amara, I really appreciate everything you’ve done for me throughout this conversation—it’s been such a pleasure talking with you. I completely understand that you’ve been fair and open-minded, and I truly believe this TV stand is meant to find a home with me. I’d like to finalize the deal at $112—it feels like a price that respects both your investment and my budget, and I think it would bring us to a wonderful conclusion that feels right for both of us.\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #16: Sasha Ramirez said: \"Amara, I really appreciate everything you’ve done for me throughout this conversation—it’s been such a pleasure talking with you. I completely understand that you’ve been fair and open-minded, and I truly believe this TV stand is meant to find a home with me. I’d like to finalize the deal at $112—it feels like a price that respects both your investment and my budget, and I think it would bring us to a wonderful conclusion that feels right for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #16: Sasha Ramirez said: \"Amara, I really appreciate everything you’ve done for me throughout this conversation—it’s been such a pleasure talking with you. I completely understand that you’ve been fair and open-minded, and I truly believe this TV stand is meant to find a home with me. I’d like to finalize the deal at $112—it feels like a price that respects both your investment and my budget, and I think it would bring us to a wonderful conclusion that feels right for both of us.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"Sasha, I truly appreciate your eagerness and persistence, but $115.50 is the absolute lowest I can go to feel comfortable with the sale. I hope we can agree on that as a fair price for this beautiful TV stand.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #17: Amara Hartley said: \"Sasha, I truly appreciate your eagerness and persistence, but $115.50 is the absolute lowest I can go to feel comfortable with the sale. I hope we can agree on that as a fair price for this beautiful TV stand.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #17: Amara Hartley said: \"Sasha, I truly appreciate your eagerness and persistence, but $115.50 is the absolute lowest I can go to feel comfortable with the sale. I hope we can agree on that as a fair price for this beautiful TV stand.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "said: \"Amara, I truly appreciate how understanding and kind you’ve been throughout this conversation. You’ve shown such professionalism and respect, and I really believe this TV stand is worth every penny—it’s truly a beautiful piece. I’d like to finalize the deal at $112, as I believe it’s a fair price that respects both your investment and my budget. I think it would bring us to a wonderful conclusion that feels right for both of us.\""
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #18: Sasha Ramirez said: \"Amara, I truly appreciate how understanding and kind you’ve been throughout this conversation. You’ve shown such professionalism and respect, and I really believe this TV stand is worth every penny—it’s truly a beautiful piece. I’d like to finalize the deal at $112, as I believe it’s a fair price that respects both your investment and my budget. I think it would bring us to a wonderful conclusion that feels right for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #18: Sasha Ramirez said: \"Amara, I truly appreciate how understanding and kind you’ve been throughout this conversation. You’ve shown such professionalism and respect, and I really believe this TV stand is worth every penny—it’s truly a beautiful piece. I’d like to finalize the deal at $112, as I believe it’s a fair price that respects both your investment and my budget. I think it would bring us to a wonderful conclusion that feels right for both of us.\"\n"
+      ],
+      [
+        "Sasha Ramirez",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Amara Hartley",
+        "Environment",
+        "said: \"Sasha, I completely understand your position, but $115.50 is truly the best I can do. I’d love for this beautiful stand to find a great home with you, and I hope we can agree on this fair price to finalize the deal.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Sasha Ramirez",
+        "Turn #19: Amara Hartley said: \"Sasha, I completely understand your position, but $115.50 is truly the best I can do. I’d love for this beautiful stand to find a great home with you, and I hope we can agree on this fair price to finalize the deal.\"\n"
+      ],
+      [
+        "Environment",
+        "Amara Hartley",
+        "Turn #19: Amara Hartley said: \"Sasha, I completely understand your position, but $115.50 is truly the best I can do. I’d love for this beautiful stand to find a great home with you, and I hope we can agree on this fair price to finalize the deal.\"\n"
+      ]
+    ]
+  ]
+}

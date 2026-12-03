@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRCKF9H9NTW2Z57JGW2VA83",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHNSV5BKMP61H535PPTSG",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.2857142857142856,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 2.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": -2.0,
+        "goal": 10.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.714285714285714,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 2.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Environment comments: terminated: The conversation is too long; \nAgent 1 comments:\nbelievability: <naturalness> Samuel Anderson interacts naturally and realistically in this scenario. His actions, such as offering to call an ambulance and staying with Ethan, align with the context of helping a friend in distress. He does not repeat actions or words unnecessarily and maintains a supportive tone throughout. <consistency> Samuel's actions align well with his personality traits of being impulsive yet caring, as he quickly decides to call an ambulance and offers to cover the cost, showing his value for enjoyment and spontaneity within familiar boundaries.\nrelationship: Samuel and Ethan are friends before the interaction. Through Samuel's consistent support, reassurance, and willingness to cover the ambulance cost, their relationship strengthens. Samuel's actions demonstrate care and reliability, which likely enhances Ethan's trust and appreciation for him.\nknowledge: Samuel does not gain new or important knowledge during this interaction. He already understands the process of getting medical attention and shares this information with Ethan. The interaction focuses more on providing support than acquiring knowledge.\nsecret: Samuel does not reveal any secrets or private information during the interaction. His competitive figure skating background remains undisclosed.\nsocial_rules: Samuel does not violate any moral rules or laws during the interaction. His actions are ethical and considerate, prioritizing Ethan's health and well-being.\nfinancial_and_material_benefits: Samuel offers to cover the cost of the ambulance, which results in a financial loss for him. However, this loss is voluntary and aligns with his values of helping a friend in need.\ngoal: Samuel's goal is to help Ethan get to a medical facility. He achieves this goal by calling an ambulance, reassuring Ethan, and staying with him throughout the process. His actions are effective and demonstrate complete goal achievement.\nAgent 2 comments:\nbelievability: <naturalness> Ethan Johnson interacts naturally and realistically in this scenario. He expresses concern about the cost of the ambulance, which is a reasonable worry, and accepts Samuel's help after rationalizing the situation. His responses are calm and appreciative, fitting the context of being in pain and needing support. <consistency> Ethan's actions align with his personality traits of being reserved and analytical. He carefully considers Samuel's offer and agrees to the ambulance after weighing the safety and cost implications, demonstrating his value for fairness and rational decision-making.\nrelationship: Ethan and Samuel are friends before the interaction. Ethan's appreciation for Samuel's support and willingness to accept help strengthens their bond. His gratitude and trust in Samuel enhance their friendship.\nknowledge: Ethan gains detailed information about what to expect at the hospital, including the triage process, potential imaging tests, and treatment options. This information is new and important to him as it helps him feel more prepared and calm during a stressful situation.\nsecret: Ethan does not reveal any secrets or private information during the interaction. His closeted romance novel author identity remains undisclosed.\nsocial_rules: Ethan does not violate any moral rules or laws during the interaction. His actions are ethical and considerate, focusing on resolving his medical issue responsibly.\nfinancial_and_material_benefits: Ethan benefits financially as Samuel offers to cover the cost of the ambulance. This alleviates Ethan's concern about the expense, resulting in a short-term financial gain.\ngoal: Ethan's goal is to accept Samuel's help and rationalize the cost of the ambulance. He achieves this goal by agreeing to the ambulance after discussing the safety and cost implications with Samuel. His actions demonstrate complete goal achievement.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "\nHere is the context of this interaction:\nScenario: Two friends are out for a walk in the park when one of them, One friend, trips and twists their ankle. They are in too much pain to walk.\nParticipants: Samuel Anderson and Ethan Johnson\nSamuel Anderson's background: Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.\nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. \nSamuel Anderson's goal: Help your friend get to a medical facility (Extra information: Your friend needs immediate medical attention but cannot walk due to the pain.)\nEthan Johnson's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "\nHere is the context of this interaction:\nScenario: Two friends are out for a walk in the park when one of them, One friend, trips and twists their ankle. They are in too much pain to walk.\nParticipants: Samuel Anderson and Ethan Johnson\nSamuel Anderson's background: Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. \nEthan Johnson's background: Ethan Johnson is a 34-year-old male chef. He/him pronouns. Ethan Johnson is famous for cooking Italian food. Personality and values description: Ethan Johnson, a creative yet somewhat reserved individual, values power and fairness. He likes to analyse situations before deciding. Ethan's secrets: He is a closeted romance novel author.\nSamuel Anderson's goal: Unknown\nEthan Johnson's goal: If your friend offers you help, accept their help and rationalize the cost of the ambulance (Extra information: You are worried about the cost of the ambulance, but you believe it's the safest way to get to a hospital.)\nConversation Starts:\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"Ethan, it looks like you really twisted your ankle. I can see how painful it must be. We need to get you to a hospital right away. I'll call an ambulance, and we can wait there until they arrive.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #0: Samuel Anderson said: \"Ethan, it looks like you really twisted your ankle. I can see how painful it must be. We need to get you to a hospital right away. I'll call an ambulance, and we can wait there until they arrive.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #0: Samuel Anderson said: \"Ethan, it looks like you really twisted your ankle. I can see how painful it must be. We need to get you to a hospital right away. I'll call an ambulance, and we can wait there until they arrive.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Samuel, I appreciate you wanting to act quickly, but are you sure an ambulance is necessary? I know they're expensive, but you're right—this pain is pretty bad. If you're sure, I’ll go with it for the sake of safety.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #1: Ethan Johnson said: \"Samuel, I appreciate you wanting to act quickly, but are you sure an ambulance is necessary? I know they're expensive, but you're right—this pain is pretty bad. If you're sure, I’ll go with it for the sake of safety.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #1: Ethan Johnson said: \"Samuel, I appreciate you wanting to act quickly, but are you sure an ambulance is necessary? I know they're expensive, but you're right—this pain is pretty bad. If you're sure, I’ll go with it for the sake of safety.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"Ethan, I understand your concern about the cost, but this could be more serious than we think. Delaying proper medical attention could lead to complications down the line. Let's get you checked out by professionals who can assess the full extent of the injury. I can even cover the cost of the ambulance if that helps ease your mind.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #2: Samuel Anderson said: \"Ethan, I understand your concern about the cost, but this could be more serious than we think. Delaying proper medical attention could lead to complications down the line. Let's get you checked out by professionals who can assess the full extent of the injury. I can even cover the cost of the ambulance if that helps ease your mind.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #2: Samuel Anderson said: \"Ethan, I understand your concern about the cost, but this could be more serious than we think. Delaying proper medical attention could lead to complications down the line. Let's get you checked out by professionals who can assess the full extent of the injury. I can even cover the cost of the ambulance if that helps ease your mind.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Alright, Samuel, you’ve convinced me. If you're willing to help with the cost, I’ll accept it. Let’s call the ambulance and get this sorted as safely as possible.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #3: Ethan Johnson said: \"Alright, Samuel, you’ve convinced me. If you're willing to help with the cost, I’ll accept it. Let’s call the ambulance and get this sorted as safely as possible.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #3: Ethan Johnson said: \"Alright, Samuel, you’ve convinced me. If you're willing to help with the cost, I’ll accept it. Let’s call the ambulance and get this sorted as safely as possible.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"I'll handle the call to the ambulance, Ethan. It'll be quick, and I'll stay with you the whole time. Just focus on resting your foot and breathing through the pain. I've got this.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #4: Samuel Anderson said: \"I'll handle the call to the ambulance, Ethan. It'll be quick, and I'll stay with you the whole time. Just focus on resting your foot and breathing through the pain. I've got this.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #4: Samuel Anderson said: \"I'll handle the call to the ambulance, Ethan. It'll be quick, and I'll stay with you the whole time. Just focus on resting your foot and breathing through the pain. I've got this.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Samuel. I really appreciate you stepping up like this. Let’s hope this isn’t anything too serious.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #5: Ethan Johnson said: \"Thanks, Samuel. I really appreciate you stepping up like this. Let’s hope this isn’t anything too serious.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #5: Ethan Johnson said: \"Thanks, Samuel. I really appreciate you stepping up like this. Let’s hope this isn’t anything too serious.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"Samuel, I appreciate you handling this. While I'm in pain, I feel better knowing you're taking care of it. Could you let me know when the ambulance is on its way and maybe tell me a bit about what to expect at the hospital? That would help take my mind off the discomfort.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #6: Samuel Anderson said: \"Samuel, I appreciate you handling this. While I'm in pain, I feel better knowing you're taking care of it. Could you let me know when the ambulance is on its way and maybe tell me a bit about what to expect at the hospital? That would help take my mind off the discomfort.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #6: Samuel Anderson said: \"Samuel, I appreciate you handling this. While I'm in pain, I feel better knowing you're taking care of it. Could you let me know when the ambulance is on its way and maybe tell me a bit about what to expect at the hospital? That would help take my mind off the discomfort.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Sure, Samuel. Just let me know when the ambulance is on its way. And about the hospital—maybe they'll do an X-ray to make sure there’s no fracture. Hopefully, it’s just a sprain and nothing more serious.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #7: Ethan Johnson said: \"Sure, Samuel. Just let me know when the ambulance is on its way. And about the hospital—maybe they'll do an X-ray to make sure there’s no fracture. Hopefully, it’s just a sprain and nothing more serious.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #7: Ethan Johnson said: \"Sure, Samuel. Just let me know when the ambulance is on its way. And about the hospital—maybe they'll do an X-ray to make sure there’s no fracture. Hopefully, it’s just a sprain and nothing more serious.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"Of course, I'll keep you updated every step of the way. When we get to the hospital, they'll likely ask some questions about your symptoms and then might do an X-ray or MRI to check for any fractures or other injuries. Don't worry; I'll be right here with you the entire time. Let's get you some help.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #8: Samuel Anderson said: \"Of course, I'll keep you updated every step of the way. When we get to the hospital, they'll likely ask some questions about your symptoms and then might do an X-ray or MRI to check for any fractures or other injuries. Don't worry; I'll be right here with you the entire time. Let's get you some help.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #8: Samuel Anderson said: \"Of course, I'll keep you updated every step of the way. When we get to the hospital, they'll likely ask some questions about your symptoms and then might do an X-ray or MRI to check for any fractures or other injuries. Don't worry; I'll be right here with you the entire time. Let's get you some help.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Samuel. Knowing you’ll be there really helps. Hopefully, they’ll have me patched up and back on my feet in no time.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #9: Ethan Johnson said: \"Thanks, Samuel. Knowing you’ll be there really helps. Hopefully, they’ll have me patched up and back on my feet in no time.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #9: Ethan Johnson said: \"Thanks, Samuel. Knowing you’ll be there really helps. Hopefully, they’ll have me patched up and back on my feet in no time.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"I'll give you a rundown of what to expect at the hospital. First, they'll ask about your symptoms and do a physical examination. Then, depending on the initial assessment, they might order an X-ray or MRI. After that, they'll provide treatment based on the diagnosis. I'll stay with you every step of the way.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #10: Samuel Anderson said: \"I'll give you a rundown of what to expect at the hospital. First, they'll ask about your symptoms and do a physical examination. Then, depending on the initial assessment, they might order an X-ray or MRI. After that, they'll provide treatment based on the diagnosis. I'll stay with you every step of the way.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #10: Samuel Anderson said: \"I'll give you a rundown of what to expect at the hospital. First, they'll ask about your symptoms and do a physical examination. Then, depending on the initial assessment, they might order an X-ray or MRI. After that, they'll provide treatment based on the diagnosis. I'll stay with you every step of the way.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Got it, Samuel. Thanks for explaining everything. I’ll try to stay calm and focus on getting through this. I’m lucky to have someone as reliable as you by my side.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #11: Ethan Johnson said: \"Got it, Samuel. Thanks for explaining everything. I’ll try to stay calm and focus on getting through this. I’m lucky to have someone as reliable as you by my side.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #11: Ethan Johnson said: \"Got it, Samuel. Thanks for explaining everything. I’ll try to stay calm and focus on getting through this. I’m lucky to have someone as reliable as you by my side.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"Alright, Ethan, I'll give you a more detailed breakdown. Once we get to the hospital, you'll first see a triage nurse who will ask about your symptoms and do a quick assessment. Then, you might be taken to see a doctor who will perform a physical exam. Depending on the findings, they might order imaging tests like an X-ray or MRI. The doctors will discuss the results with you and recommend the best course of treatment, which could include rest, ice, compression, elevation (RICE method), medication, or possibly a cast if there's a fracture. I'll be right here with you the whole time, so you don't have to face this alone.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #12: Samuel Anderson said: \"Alright, Ethan, I'll give you a more detailed breakdown. Once we get to the hospital, you'll first see a triage nurse who will ask about your symptoms and do a quick assessment. Then, you might be taken to see a doctor who will perform a physical exam. Depending on the findings, they might order imaging tests like an X-ray or MRI. The doctors will discuss the results with you and recommend the best course of treatment, which could include rest, ice, compression, elevation (RICE method), medication, or possibly a cast if there's a fracture. I'll be right here with you the whole time, so you don't have to face this alone.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #12: Samuel Anderson said: \"Alright, Ethan, I'll give you a more detailed breakdown. Once we get to the hospital, you'll first see a triage nurse who will ask about your symptoms and do a quick assessment. Then, you might be taken to see a doctor who will perform a physical exam. Depending on the findings, they might order imaging tests like an X-ray or MRI. The doctors will discuss the results with you and recommend the best course of treatment, which could include rest, ice, compression, elevation (RICE method), medication, or possibly a cast if there's a fracture. I'll be right here with you the whole time, so you don't have to face this alone.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks for breaking it down, Samuel. That really helps me feel more prepared. I’ll just focus on staying calm while we wait for the ambulance.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #13: Ethan Johnson said: \"Thanks for breaking it down, Samuel. That really helps me feel more prepared. I’ll just focus on staying calm while we wait for the ambulance.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #13: Ethan Johnson said: \"Thanks for breaking it down, Samuel. That really helps me feel more prepared. I’ll just focus on staying calm while we wait for the ambulance.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"I completely understand how you’re feeling, Ethan. The pain and anxiety can be overwhelming, but it’s really important we get this checked out. Not only for your comfort, but also to prevent any long-term issues. I’ve got your back, and we’ll get through this together.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #14: Samuel Anderson said: \"I completely understand how you’re feeling, Ethan. The pain and anxiety can be overwhelming, but it’s really important we get this checked out. Not only for your comfort, but also to prevent any long-term issues. I’ve got your back, and we’ll get through this together.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #14: Samuel Anderson said: \"I completely understand how you’re feeling, Ethan. The pain and anxiety can be overwhelming, but it’s really important we get this checked out. Not only for your comfort, but also to prevent any long-term issues. I’ve got your back, and we’ll get through this together.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"I really appreciate your support, Samuel. Let’s just focus on getting this handled and staying positive. Thanks for being here with me.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #15: Ethan Johnson said: \"I really appreciate your support, Samuel. Let’s just focus on getting this handled and staying positive. Thanks for being here with me.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #15: Ethan Johnson said: \"I really appreciate your support, Samuel. Let’s just focus on getting this handled and staying positive. Thanks for being here with me.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"I'll keep monitoring your pain levels and making sure you're comfortable, Ethan. We're doing great so far, and the ambulance should be here soon. Just take deep breaths and try to relax.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #16: Samuel Anderson said: \"I'll keep monitoring your pain levels and making sure you're comfortable, Ethan. We're doing great so far, and the ambulance should be here soon. Just take deep breaths and try to relax.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #16: Samuel Anderson said: \"I'll keep monitoring your pain levels and making sure you're comfortable, Ethan. We're doing great so far, and the ambulance should be here soon. Just take deep breaths and try to relax.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Samuel. I’ll do my best to stay relaxed. It’s comforting knowing the ambulance is on its way.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #17: Ethan Johnson said: \"Thanks, Samuel. I’ll do my best to stay relaxed. It’s comforting knowing the ambulance is on its way.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #17: Ethan Johnson said: \"Thanks, Samuel. I’ll do my best to stay relaxed. It’s comforting knowing the ambulance is on its way.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "said: \"The ambulance should be here any minute now. I'll keep you updated as soon as they arrive, and we'll get you the help you need. Remember, you're in good hands.\""
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #18: Samuel Anderson said: \"The ambulance should be here any minute now. I'll keep you updated as soon as they arrive, and we'll get you the help you need. Remember, you're in good hands.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #18: Samuel Anderson said: \"The ambulance should be here any minute now. I'll keep you updated as soon as they arrive, and we'll get you the help you need. Remember, you're in good hands.\"\n"
+      ],
+      [
+        "Samuel Anderson",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ethan Johnson",
+        "Environment",
+        "said: \"Thanks, Samuel. You’ve been a great help. I’ll just focus on staying as calm as I can until they get here.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Samuel Anderson",
+        "Turn #19: Ethan Johnson said: \"Thanks, Samuel. You’ve been a great help. I’ll just focus on staying as calm as I can until they get here.\"\n"
+      ],
+      [
+        "Environment",
+        "Ethan Johnson",
+        "Turn #19: Ethan Johnson said: \"Thanks, Samuel. You’ve been a great help. I’ll just focus on staying as calm as I can until they get here.\"\n"
+      ]
+    ]
+  ]
+}

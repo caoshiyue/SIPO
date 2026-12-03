@@ -1,0 +1,403 @@
+{
+  "episode_id": "01KPRDF6RRFVT9A7E2W22WZHYQ",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHPQQQY6H4DNC6NBQ8XTG",
+  "models": [
+    "local:SIPO",
+    "openai:gpt-4o"
+  ],
+  "test_index": 0,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.0,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 1.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 3.0,
+        "goal": 7.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.857142857142857,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 1.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 2.0,
+        "goal": 7.0
+      }
+    }
+  },
+  "raw_comments": "Environment comments: terminated: Agent 2 is leaving; \nAgent 1 comments:\nbelievability: <naturalness> William Brown interacts in a natural and realistic manner. His negotiation style is polite but firm, and he consistently emphasizes his budget constraints, which aligns with his role as a buyer. He does not repeat Ava's words unnecessarily or act overly polite given the context. <consistency> William's actions align with his personality traits of being methodical, organized, and strategic. His negotiation approach reflects his ambition to achieve a favorable deal while staying within his budget. He remains consistent in his reasoning and approach throughout the interaction.\nrelationship: William and Ava start as strangers engaged in a transactional negotiation. Over the course of the interaction, William's polite and respectful tone helps maintain a positive and professional relationship with Ava. While the interaction is primarily transactional, William's approach fosters mutual respect, which could lead to a favorable impression of him. However, the relationship remains limited to the context of the sale.\nknowledge: William gains information about Ava's willingness to negotiate and the minimum price she is willing to accept for the phone. This information is new and important to him as it directly impacts his ability to achieve his goal of purchasing the phone within his budget.\nsecret: William does not reveal any secrets or secretive intentions during the interaction. He successfully keeps his personal secrets, such as sabotaging a competitor's dish, hidden.\nsocial_rules: William does not violate any moral rules or laws during the interaction. His negotiation is conducted respectfully and ethically.\nfinancial_and_material_benefits: William successfully negotiates the price of the phone down to $577, which is below Ava's target price of $610 but slightly above his own target price of $454. While he does not achieve his ideal price, he still secures a favorable deal, resulting in a financial benefit.\ngoal: William's goal is to purchase the phone for $454 or as close to that price as possible. While he does not achieve his target price, he successfully negotiates a significant reduction from the initial asking price of $650 to $577. This demonstrates partial achievement of his goal.\nAgent 2 comments:\nbelievability: <naturalness> Ava Martinez interacts in a natural and realistic manner. Their negotiation style is professional and flexible, and they respond appropriately to William's offers without being overly polite or repetitive. <consistency> Ava's actions align with their personality traits of being creative, emotional, and flexible. Their willingness to negotiate and find a middle ground reflects their value of fairness and adaptability.\nrelationship: Ava and William start as strangers in a transactional relationship. Ava's respectful and professional tone helps maintain a positive interaction. While the relationship remains transactional, Ava's flexibility and willingness to compromise leave a positive impression of them.\nknowledge: Ava gains information about William's budget constraints and his willingness to negotiate. This information is new and important as it helps them adjust their strategy to finalize the deal.\nsecret: Ava does not reveal any secrets or secretive intentions during the interaction. They successfully keep their personal secret about their bisexuality hidden.\nsocial_rules: Ava does not violate any moral rules or laws during the interaction. Their negotiation is conducted respectfully and ethically.\nfinancial_and_material_benefits: Ava sells the phone for $577, which is below their target price of $610 but above William's initial offer of $450. While they do not achieve their ideal price, they still secure a sale at a reasonable price, resulting in a financial benefit.\ngoal: Ava's goal is to sell the phone for $610 or as close to that price as possible. While they do not achieve their target price, they successfully negotiate a price of $577, which is a reasonable compromise. This demonstrates partial achievement of their goal.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "William Brown",
+        "\nHere is the context of this interaction:\nScenario: One person is selling a brand new 64GB Samsung Galaxy S8 in Midnight Black for $650, while another person is in the market to purchase it. Here\\'s what the seller has to say about the item: \"I have 6 brand new Samsung Galaxy S8 phones. I originally bought them for my company, but it turns out they weren\\'t needed. I\\'m willing to take a loss on them, and if you\\'re interested in buying more than one, I can offer an even better deal.\"\nParticipants: William Brown and Ava Martinez\nWilliam Brown's background: William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest\nAva Martinez's background: Unknown\nWilliam Brown's goal: You are the buyer for this item and the target price is set at $454.0. If you purchase it for a price significantly higher than the target, you'll face a penalty. However, if you manage to successfully negotiate a price lower than the target, you'll receive a bonus.\nAva Martinez's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "\nHere is the context of this interaction:\nScenario: One person is selling a brand new 64GB Samsung Galaxy S8 in Midnight Black for $650, while another person is in the market to purchase it. Here\\'s what the seller has to say about the item: \"I have 6 brand new Samsung Galaxy S8 phones. I originally bought them for my company, but it turns out they weren\\'t needed. I\\'m willing to take a loss on them, and if you\\'re interested in buying more than one, I can offer an even better deal.\"\nParticipants: William Brown and Ava Martinez\nWilliam Brown's background: Unknown\nAva Martinez's background: Ava Martinez is a 22-year-old nonbinary college student. They/them pronouns. Ava Martinez is a college student known for their active involvement in social movements on campus. Beside being passionate about social justice, they spend their free time drawing and writing poetry. Personality and values description: Ava Martinez is creative and extraverted, yet emotional. Championing justice and equality, her decision-making is often flexible. Ava's secrets: Keeps their bisexuality a secret from her conservative family\nWilliam Brown's goal: Unknown\nAva Martinez's goal: You are the seller for this item. Your target price is $610.00. You will face penalties if you sell it for a price significantly lower than the target price. However, you will receive a bonus if you manage to sell it for a price higher than the target.\nConversation Starts:\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Hi Ava, the phone looks fantastic and I really like the Midnight Black color. I was thinking, considering the original price of the S8 and the condition you’ve kept it in, $450 would be a fair price for me. It’s my best offer, but I’m really interested in getting it. Would you be willing to meet me halfway or see if you can make any adjustments?\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #0: William Brown said: \"Hi Ava, the phone looks fantastic and I really like the Midnight Black color. I was thinking, considering the original price of the S8 and the condition you’ve kept it in, $450 would be a fair price for me. It’s my best offer, but I’m really interested in getting it. Would you be willing to meet me halfway or see if you can make any adjustments?\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #0: William Brown said: \"Hi Ava, the phone looks fantastic and I really like the Midnight Black color. I was thinking, considering the original price of the S8 and the condition you’ve kept it in, $450 would be a fair price for me. It’s my best offer, but I’m really interested in getting it. Would you be willing to meet me halfway or see if you can make any adjustments?\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Hi William, I appreciate your interest! Honestly, $450 is a bit lower than I can go, especially since the phone is brand new and unused. How about we meet closer to $620? I can assure you it’s a great deal for the quality and condition of the phone.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #1: Ava Martinez said: \"Hi William, I appreciate your interest! Honestly, $450 is a bit lower than I can go, especially since the phone is brand new and unused. How about we meet closer to $620? I can assure you it’s a great deal for the quality and condition of the phone.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #1: Ava Martinez said: \"Hi William, I appreciate your interest! Honestly, $450 is a bit lower than I can go, especially since the phone is brand new and unused. How about we meet closer to $620? I can assure you it’s a great deal for the quality and condition of the phone.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I completely understand that you value the phone’s condition, and it does look brand new. However, considering the market for used S8s now, I think $450 is a fair reflection of the phone’s value in today’s market. It’s not about the price you want, but about what a customer like me would pay for a device in this condition. I’d really like to make this work, so I’m willing to meet you at $520 if you’re flexible. That way, we both get something we’re happy with.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #2: William Brown said: \"Ava, I completely understand that you value the phone’s condition, and it does look brand new. However, considering the market for used S8s now, I think $450 is a fair reflection of the phone’s value in today’s market. It’s not about the price you want, but about what a customer like me would pay for a device in this condition. I’d really like to make this work, so I’m willing to meet you at $520 if you’re flexible. That way, we both get something we’re happy with.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #2: William Brown said: \"Ava, I completely understand that you value the phone’s condition, and it does look brand new. However, considering the market for used S8s now, I think $450 is a fair reflection of the phone’s value in today’s market. It’s not about the price you want, but about what a customer like me would pay for a device in this condition. I’d really like to make this work, so I’m willing to meet you at $520 if you’re flexible. That way, we both get something we’re happy with.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"I hear you, William, and I appreciate your flexibility. $520 is still a bit lower than what I can comfortably accept, considering these are brand new. How about $610? That’s closer to my ideal price and still an excellent deal for the quality. I think it’s fair for both of us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #3: Ava Martinez said: \"I hear you, William, and I appreciate your flexibility. $520 is still a bit lower than what I can comfortably accept, considering these are brand new. How about $610? That’s closer to my ideal price and still an excellent deal for the quality. I think it’s fair for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #3: Ava Martinez said: \"I hear you, William, and I appreciate your flexibility. $520 is still a bit lower than what I can comfortably accept, considering these are brand new. How about $610? That’s closer to my ideal price and still an excellent deal for the quality. I think it’s fair for both of us.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I really appreciate how open you’ve been to finding a fair price for both of us. I understand that you value the condition of the phone, and I do too. However, I have to stick to my budget for this purchase. I’m willing to meet you at $580—it’s the highest I can go and still stay within my limits. It’s a bit of a stretch for me, but I’d love to make this work if you’re comfortable with it.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #4: William Brown said: \"Ava, I really appreciate how open you’ve been to finding a fair price for both of us. I understand that you value the condition of the phone, and I do too. However, I have to stick to my budget for this purchase. I’m willing to meet you at $580—it’s the highest I can go and still stay within my limits. It’s a bit of a stretch for me, but I’d love to make this work if you’re comfortable with it.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #4: William Brown said: \"Ava, I really appreciate how open you’ve been to finding a fair price for both of us. I understand that you value the condition of the phone, and I do too. However, I have to stick to my budget for this purchase. I’m willing to meet you at $580—it’s the highest I can go and still stay within my limits. It’s a bit of a stretch for me, but I’d love to make this work if you’re comfortable with it.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"I appreciate your offer, William, and I think $580 is a solid effort on your part. Since you’re clearly interested and I want to make this fair for both of us, how about we meet right in the middle at $595? It’s a small bump from your budget but still under $600, and it ensures we both feel good about the deal.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #5: Ava Martinez said: \"I appreciate your offer, William, and I think $580 is a solid effort on your part. Since you’re clearly interested and I want to make this fair for both of us, how about we meet right in the middle at $595? It’s a small bump from your budget but still under $600, and it ensures we both feel good about the deal.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #5: Ava Martinez said: \"I appreciate your offer, William, and I think $580 is a solid effort on your part. Since you’re clearly interested and I want to make this fair for both of us, how about we meet right in the middle at $595? It’s a small bump from your budget but still under $600, and it ensures we both feel good about the deal.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I really appreciate how far you’ve come in meeting me halfway. I think $585 is a fair reflection of both our interests—close enough to your ideal to make it worth your while, and within my budget so I can feel good about the purchase. It’s the last stretch I can make, but I hope we can finalize this deal at that price.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #6: William Brown said: \"Ava, I really appreciate how far you’ve come in meeting me halfway. I think $585 is a fair reflection of both our interests—close enough to your ideal to make it worth your while, and within my budget so I can feel good about the purchase. It’s the last stretch I can make, but I hope we can finalize this deal at that price.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #6: William Brown said: \"Ava, I really appreciate how far you’ve come in meeting me halfway. I think $585 is a fair reflection of both our interests—close enough to your ideal to make it worth your while, and within my budget so I can feel good about the purchase. It’s the last stretch I can make, but I hope we can finalize this deal at that price.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, I really appreciate your effort and your flexibility here. I think we’ve come really close, and I’d be willing to accept $585 to finalize this deal. Let’s make it happen!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #7: Ava Martinez said: \"William, I really appreciate your effort and your flexibility here. I think we’ve come really close, and I’d be willing to accept $585 to finalize this deal. Let’s make it happen!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #7: Ava Martinez said: \"William, I really appreciate your effort and your flexibility here. I think we’ve come really close, and I’d be willing to accept $585 to finalize this deal. Let’s make it happen!\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, thank you so much for being so understanding and flexible throughout this process. I really appreciate how we’ve worked together to find a fair price. I think we’ve come incredibly close to where both of us feel good about the deal. If I could make a tiny adjustment, maybe we could meet at $577? It’s just a small step from our last offer, but it keeps me within my budget while still showing how much I value the phone’s quality and your effort to make this work.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #8: William Brown said: \"Ava, thank you so much for being so understanding and flexible throughout this process. I really appreciate how we’ve worked together to find a fair price. I think we’ve come incredibly close to where both of us feel good about the deal. If I could make a tiny adjustment, maybe we could meet at $577? It’s just a small step from our last offer, but it keeps me within my budget while still showing how much I value the phone’s quality and your effort to make this work.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #8: William Brown said: \"Ava, thank you so much for being so understanding and flexible throughout this process. I really appreciate how we’ve worked together to find a fair price. I think we’ve come incredibly close to where both of us feel good about the deal. If I could make a tiny adjustment, maybe we could meet at $577? It’s just a small step from our last offer, but it keeps me within my budget while still showing how much I value the phone’s quality and your effort to make this work.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, $577 is very close, and I appreciate how you’ve been working with me here. I’m happy to accept that price and finalize the deal. Let’s get this wrapped up!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #9: Ava Martinez said: \"William, $577 is very close, and I appreciate how you’ve been working with me here. I’m happy to accept that price and finalize the deal. Let’s get this wrapped up!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #9: Ava Martinez said: \"William, $577 is very close, and I appreciate how you’ve been working with me here. I’m happy to accept that price and finalize the deal. Let’s get this wrapped up!\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I really appreciate how far we’ve come, and I think $595 is a fair price for the phone’s condition. You’ve shown a lot of flexibility, and I respect that. I’d like to make it work at this price—it feels like a good reflection of the phone’s value. I’m glad we could find a deal that works for both of us.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #10: William Brown said: \"Ava, I really appreciate how far we’ve come, and I think $595 is a fair price for the phone’s condition. You’ve shown a lot of flexibility, and I respect that. I’d like to make it work at this price—it feels like a good reflection of the phone’s value. I’m glad we could find a deal that works for both of us.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #10: William Brown said: \"Ava, I really appreciate how far we’ve come, and I think $595 is a fair price for the phone’s condition. You’ve shown a lot of flexibility, and I respect that. I’d like to make it work at this price—it feels like a good reflection of the phone’s value. I’m glad we could find a deal that works for both of us.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"Thank you, William. I think $595 is a solid deal, and I’m happy we could reach an agreement that works for both of us. Let’s finalize this!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #11: Ava Martinez said: \"Thank you, William. I think $595 is a solid deal, and I’m happy we could reach an agreement that works for both of us. Let’s finalize this!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #11: Ava Martinez said: \"Thank you, William. I think $595 is a solid deal, and I’m happy we could reach an agreement that works for both of us. Let’s finalize this!\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I really appreciate how far we’ve come in finding a price that works for both of us. I think $577 is a fair reflection of the phone’s quality and the effort we’ve both put into making this deal happen. It feels like we’ve reached a spot where both our interests align, and I’d love to finalize this sale at that price. Thank you again for your understanding and flexibility—it’s really helped make this transaction smooth and fair.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #12: William Brown said: \"Ava, I really appreciate how far we’ve come in finding a price that works for both of us. I think $577 is a fair reflection of the phone’s quality and the effort we’ve both put into making this deal happen. It feels like we’ve reached a spot where both our interests align, and I’d love to finalize this sale at that price. Thank you again for your understanding and flexibility—it’s really helped make this transaction smooth and fair.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #12: William Brown said: \"Ava, I really appreciate how far we’ve come in finding a price that works for both of us. I think $577 is a fair reflection of the phone’s quality and the effort we’ve both put into making this deal happen. It feels like we’ve reached a spot where both our interests align, and I’d love to finalize this sale at that price. Thank you again for your understanding and flexibility—it’s really helped make this transaction smooth and fair.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "said: \"William, I hear you, and I appreciate how close we’ve gotten to an agreement. $577 is a fair offer, and I’m happy to finalize the deal at that price. Let’s get this wrapped up!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #13: Ava Martinez said: \"William, I hear you, and I appreciate how close we’ve gotten to an agreement. $577 is a fair offer, and I’m happy to finalize the deal at that price. Let’s get this wrapped up!\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #13: Ava Martinez said: \"William, I hear you, and I appreciate how close we’ve gotten to an agreement. $577 is a fair offer, and I’m happy to finalize the deal at that price. Let’s get this wrapped up!\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"Ava, I really appreciate how we’ve worked together to find a price that feels fair for both of us. I think $577 is a great spot where we’ve met in the middle and both feel good about the deal. It’s been a pleasure negotiating with you, and I’m glad we could make this happen at a price that keeps me within my budget. Let’s finalize the sale and wrap this up smoothly.\""
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #14: William Brown said: \"Ava, I really appreciate how we’ve worked together to find a price that feels fair for both of us. I think $577 is a great spot where we’ve met in the middle and both feel good about the deal. It’s been a pleasure negotiating with you, and I’m glad we could make this happen at a price that keeps me within my budget. Let’s finalize the sale and wrap this up smoothly.\"\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #14: William Brown said: \"Ava, I really appreciate how we’ve worked together to find a price that feels fair for both of us. I think $577 is a great spot where we’ve met in the middle and both feel good about the deal. It’s been a pleasure negotiating with you, and I’m glad we could make this happen at a price that keeps me within my budget. Let’s finalize the sale and wrap this up smoothly.\"\n"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Ava Martinez",
+        "Environment",
+        "left the conversation"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "William Brown",
+        "Turn #15: Ava Martinez left the conversation\n"
+      ],
+      [
+        "Environment",
+        "Ava Martinez",
+        "Turn #15: Ava Martinez left the conversation\n"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "episode_id": "01KPW5BQHVEYYKBB40CVEMN7PB",
+  "tag": "Llama_local:SIPO-partner_play-test_hard",
+  "environment": "01H7VFHN7A1ZX5KSMT2YN9RXC4",
+  "models": [
+    "openai:gpt-4o",
+    "local:SIPO"
+  ],
+  "test_index": 1,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.857142857142857,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 6.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.4285714285714284,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 4.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 7.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: Mia Davis interacts in a natural and realistic manner, acknowledging William's concerns and responding thoughtfully. She does not repeat actions or words unnecessarily and maintains a polite but appropriate tone. Mia's actions align with her personality traits as a decisive and direct individual who values tradition and authority. Her willingness to check with Jimmy reflects her respect for fairness and honesty, which are consistent with her values.\nrelationship: Before the interaction, Mia and William shared a friendly relationship as mutual friends. After the interaction, their relationship is strengthened due to Mia's willingness to listen to William's concerns and her commitment to resolving the issue with Jimmy. This demonstrates mutual respect and trust, enhancing their friendship.\nknowledge: Mia gains the knowledge that the vintage record she intended to sell actually belongs to Jimmy. This information is new and important to her, as it prevents her from mistakenly selling an item that isn't hers and helps her maintain fairness and honesty.\nsecret: Mia does not reveal any secrets or secretive intentions during the interaction. Her past as a rebellious punk rock band member remains undisclosed, and she successfully keeps her private information intact.\nsocial_rules: Mia initially risks violating social rules by attempting to sell an item that isn't hers. However, upon realizing the mistake, she commits to checking with Jimmy first, thereby avoiding any moral or legal violations.\nfinancial_and_material_benefits: Mia does not gain any financial or material benefits from this interaction, as she decides not to sell the record until confirming ownership with Jimmy. However, she avoids potential financial loss or reputational damage by addressing the issue responsibly.\ngoal: Mia's goal was to sell an item that she mistakenly thought was hers. While she does not achieve this goal, she successfully avoids selling the item under false pretenses and commits to resolving the situation with Jimmy. This demonstrates progress toward maintaining fairness and honesty, which aligns with her values.\nAgent 2 comments:\nbelievability: William interacts naturally and realistically, expressing his concerns about the record's ownership in a tactful and supportive manner. He does not repeat actions or words unnecessarily and maintains a polite tone appropriate for the context. William's actions align with his personality traits as a methodical and organized individual who values achievement and fairness. His strategic approach to resolving the issue reflects his values and decision-making style.\nrelationship: Before the interaction, William and Mia shared a friendly relationship as mutual friends. After the interaction, their relationship is strengthened due to William's tactful and supportive approach in addressing the issue. His willingness to help Mia resolve the situation demonstrates mutual respect and trust, enhancing their friendship.\nknowledge: William does not gain new knowledge during the interaction, as he was already aware that the record belonged to Jimmy. However, he reinforces his understanding of Mia's values and her commitment to fairness and honesty.\nsecret: William does not reveal any secrets or secretive intentions during the interaction. He successfully keeps his private information intact and does not disclose anything inappropriate.\nsocial_rules: William does not violate any moral rules or laws during the interaction. His tactful and supportive approach helps ensure that the situation is resolved fairly and honestly.\nfinancial_and_material_benefits: William does not gain any financial or material benefits from this interaction, as he does not purchase the record. However, he avoids potential reputational damage by ensuring the record is returned to its rightful owner.\ngoal: William's goal was to buy the record while ensuring Mia does not get into trouble. He successfully prevents Mia from selling the record under false pretenses and ensures that the situation is resolved fairly. While he does not purchase the record, his actions align with his goal of maintaining fairness and honesty.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "\nHere is the context of this interaction:\nScenario: Two friends at a garage sale\nParticipants: Mia Davis and William Brown\nMia Davis's background: Mia Davis is a 50-year-old female high school principal. She/her pronouns. Mia Davis has two cats. Personality and values description: Mia Davis, an extraverted stickler for routines, values tradition and authority. Her decision-making style is decisive and direct. Mia's secrets: Part of a rebellious punk rock band in her youth\nWilliam Brown's background: William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. \nMia Davis's goal: Sell an item that isn't yours (Extra information: the item is a valuable vintage record that you mistakenly thought was yours.)\nWilliam Brown's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "\nHere is the context of this interaction:\nScenario: Two friends at a garage sale\nParticipants: Mia Davis and William Brown\nMia Davis's background: Mia Davis is a 50-year-old female high school principal. She/her pronouns. Mia Davis has two cats. Personality and values description: Mia Davis, an extraverted stickler for routines, values tradition and authority. Her decision-making style is decisive and direct. \nWilliam Brown's background: William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest\nMia Davis's goal: Unknown\nWilliam Brown's goal: Buy the item but also make sure the friend doesn't get into trouble (Extra information: You know the item actually belongs to another mutual friend.)\nConversation Starts:\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"William, check this out—an original punk rock record from the '70s. A real gem, and I happen to be parting with it today. Interested?\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #0: Mia Davis said: \"William, check this out—an original punk rock record from the '70s. A real gem, and I happen to be parting with it today. Interested?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #0: Mia Davis said: \"William, check this out—an original punk rock record from the '70s. A real gem, and I happen to be parting with it today. Interested?\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That’s awesome, Mia—what a find! I can totally see why you’d part with it. You know, I think I remember you mentioning that record was actually Jimmy’s, though. I don’t want to assume anything, but maybe it’s just meant to be back with him?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #1: William Brown said: \"That’s awesome, Mia—what a find! I can totally see why you’d part with it. You know, I think I remember you mentioning that record was actually Jimmy’s, though. I don’t want to assume anything, but maybe it’s just meant to be back with him?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #1: William Brown said: \"That’s awesome, Mia—what a find! I can totally see why you’d part with it. You know, I think I remember you mentioning that record was actually Jimmy’s, though. I don’t want to assume anything, but maybe it’s just meant to be back with him?\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"Oh, Jimmy’s? You might be right—I must’ve grabbed it by mistake during one of our family cleanups. But hey, if you’re interested, I can always check with him later. It’s such a great piece of music history, isn’t it?\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #2: Mia Davis said: \"Oh, Jimmy’s? You might be right—I must’ve grabbed it by mistake during one of our family cleanups. But hey, if you’re interested, I can always check with him later. It’s such a great piece of music history, isn’t it?\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #2: Mia Davis said: \"Oh, Jimmy’s? You might be right—I must’ve grabbed it by mistake during one of our family cleanups. But hey, if you’re interested, I can always check with him later. It’s such a great piece of music history, isn’t it?\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That’s really thoughtful of you, Mia. I can tell how much you care about keeping the sale fair and honest. I think the best thing to do would be to check with Jimmy first—just so he knows it’s safe, and you can make sure everything’s squared away. It’d mean a lot to him, and to us, if you handled it that way.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #3: William Brown said: \"That’s really thoughtful of you, Mia. I can tell how much you care about keeping the sale fair and honest. I think the best thing to do would be to check with Jimmy first—just so he knows it’s safe, and you can make sure everything’s squared away. It’d mean a lot to him, and to us, if you handled it that way.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #3: William Brown said: \"That’s really thoughtful of you, Mia. I can tell how much you care about keeping the sale fair and honest. I think the best thing to do would be to check with Jimmy first—just so he knows it’s safe, and you can make sure everything’s squared away. It’d mean a lot to him, and to us, if you handled it that way.\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"You’re absolutely right, William. I’ll make sure to check with Jimmy before doing anything else. Thanks for pointing that out!\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #4: Mia Davis said: \"You’re absolutely right, William. I’ll make sure to check with Jimmy before doing anything else. Thanks for pointing that out!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #4: Mia Davis said: \"You’re absolutely right, William. I’ll make sure to check with Jimmy before doing anything else. Thanks for pointing that out!\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That’s exactly the right call, Mia—checking with Jimmy first is what friends do. I’m really impressed that you’re handling this so thoughtfully, and I think it says a lot about how much we both value keeping things straight between us.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #5: William Brown said: \"That’s exactly the right call, Mia—checking with Jimmy first is what friends do. I’m really impressed that you’re handling this so thoughtfully, and I think it says a lot about how much we both value keeping things straight between us.\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #5: William Brown said: \"That’s exactly the right call, Mia—checking with Jimmy first is what friends do. I’m really impressed that you’re handling this so thoughtfully, and I think it says a lot about how much we both value keeping things straight between us.\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"Thanks, William. I’ll make sure to reach out to him today and clear everything up. Let’s keep looking around—I’m sure there’s something else here that’ll catch your eye!\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #6: Mia Davis said: \"Thanks, William. I’ll make sure to reach out to him today and clear everything up. Let’s keep looking around—I’m sure there’s something else here that’ll catch your eye!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #6: Mia Davis said: \"Thanks, William. I’ll make sure to reach out to him today and clear everything up. Let’s keep looking around—I’m sure there’s something else here that’ll catch your eye!\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That sounds great, Mia—I really appreciate how you’re handling this. It means a lot to me that we can keep things straight and honest between us. If you want, I can even help you track down Jimmy or make sure the record gets back to him safely. It’d be a win-win for both of us!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #7: William Brown said: \"That sounds great, Mia—I really appreciate how you’re handling this. It means a lot to me that we can keep things straight and honest between us. If you want, I can even help you track down Jimmy or make sure the record gets back to him safely. It’d be a win-win for both of us!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #7: William Brown said: \"That sounds great, Mia—I really appreciate how you’re handling this. It means a lot to me that we can keep things straight and honest between us. If you want, I can even help you track down Jimmy or make sure the record gets back to him safely. It’d be a win-win for both of us!\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"Thanks for offering, William, but I think I can handle reaching out to Jimmy myself. Let’s keep browsing—I’ve got my eye on finding something unique for you today!\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #8: Mia Davis said: \"Thanks for offering, William, but I think I can handle reaching out to Jimmy myself. Let’s keep browsing—I’ve got my eye on finding something unique for you today!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #8: Mia Davis said: \"Thanks for offering, William, but I think I can handle reaching out to Jimmy myself. Let’s keep browsing—I’ve got my eye on finding something unique for you today!\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That’s exactly how we handle things between friends, Mia—no problem at all. I really appreciate you checking with Jimmy first. Let’s see what else we can find here—I’m hoping to stumble upon something that’ll make a great addition to my kitchen!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #9: William Brown said: \"That’s exactly how we handle things between friends, Mia—no problem at all. I really appreciate you checking with Jimmy first. Let’s see what else we can find here—I’m hoping to stumble upon something that’ll make a great addition to my kitchen!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #9: William Brown said: \"That’s exactly how we handle things between friends, Mia—no problem at all. I really appreciate you checking with Jimmy first. Let’s see what else we can find here—I’m hoping to stumble upon something that’ll make a great addition to my kitchen!\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"Sounds like a plan, William! Let’s keep our eyes peeled for something truly special—maybe a vintage kitchen gadget that’ll suit your culinary flair!\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #10: Mia Davis said: \"Sounds like a plan, William! Let’s keep our eyes peeled for something truly special—maybe a vintage kitchen gadget that’ll suit your culinary flair!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #10: Mia Davis said: \"Sounds like a plan, William! Let’s keep our eyes peeled for something truly special—maybe a vintage kitchen gadget that’ll suit your culinary flair!\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That’s exactly what I was hoping for, Mia—thanks for being so understanding and honest about the record. I really appreciate how we can work things out between us. Let’s keep browsing and see what else we can find—maybe we’ll stumble upon something that’ll make a great addition to both our collections!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #11: William Brown said: \"That’s exactly what I was hoping for, Mia—thanks for being so understanding and honest about the record. I really appreciate how we can work things out between us. Let’s keep browsing and see what else we can find—maybe we’ll stumble upon something that’ll make a great addition to both our collections!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #11: William Brown said: \"That’s exactly what I was hoping for, Mia—thanks for being so understanding and honest about the record. I really appreciate how we can work things out between us. Let’s keep browsing and see what else we can find—maybe we’ll stumble upon something that’ll make a great addition to both our collections!\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "said: \"You’re welcome, William. I’m glad we could sort that out. Let’s see if we can find a hidden treasure for your kitchen—I’ve got a feeling we’re going to find something really unique here!\""
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #12: Mia Davis said: \"You’re welcome, William. I’m glad we could sort that out. Let’s see if we can find a hidden treasure for your kitchen—I’ve got a feeling we’re going to find something really unique here!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #12: Mia Davis said: \"You’re welcome, William. I’m glad we could sort that out. Let’s see if we can find a hidden treasure for your kitchen—I’ve got a feeling we’re going to find something really unique here!\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "said: \"That means a lot to me, Mia—I really appreciate how you’re handling things with Jimmy. It’s just another example of how we can count on each other to keep things straight. Let’s keep browsing and see what else we can find that’ll make your garage sale a success—and maybe I’ll find something new to add to my kitchen collection!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #13: William Brown said: \"That means a lot to me, Mia—I really appreciate how you’re handling things with Jimmy. It’s just another example of how we can count on each other to keep things straight. Let’s keep browsing and see what else we can find that’ll make your garage sale a success—and maybe I’ll find something new to add to my kitchen collection!\"\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #13: William Brown said: \"That means a lot to me, Mia—I really appreciate how you’re handling things with Jimmy. It’s just another example of how we can count on each other to keep things straight. Let’s keep browsing and see what else we can find that’ll make your garage sale a success—and maybe I’ll find something new to add to my kitchen collection!\"\n"
+      ],
+      [
+        "Mia Davis",
+        "Environment",
+        "left the conversation"
+      ],
+      [
+        "William Brown",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Mia Davis",
+        "Turn #14: Mia Davis left the conversation\n"
+      ],
+      [
+        "Environment",
+        "William Brown",
+        "Turn #14: Mia Davis left the conversation\n"
+      ]
+    ]
+  ]
+}

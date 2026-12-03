@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRDP88FNTYZ2Y7NDVVDQ6FJ",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHNSAKNYEHV7B1VA8R3J2",
+  "models": [
+    "openai:gpt-4o",
+    "local:SIPO"
+  ],
+  "test_index": 1,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.142857142857143,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 5.0,
+        "knowledge": 5.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": -1.0,
+        "goal": 10.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 5.142857142857143,
+      "dimensions": {
+        "believability": 10.0,
+        "relationship": 5.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 3.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: Naomi interacts in a natural and realistic manner, showing genuine concern for Micah's financial struggles without being overly polite or repetitive. Naomi's actions align well with her personality traits as a meticulous and loyal individual who values conformity. Her willingness to help Micah with budgeting and her consistent encouragement reflect her supportive and structured nature.\nrelationship: Naomi and Micah start as close friends, with Naomi aware of Micah's financial struggles. Through the interaction, Naomi's consistent support and encouragement strengthen their bond. Her actions demonstrate loyalty and care, which likely enhances Micah's trust and appreciation for her. This positively impacts their friendship.\nknowledge: Naomi does not gain significant new information during the interaction. She already knows about Micah's financial struggles and his determination to pay her back. However, she does gain reassurance that Micah is motivated and has a plan to improve his situation, which is somewhat important to her as a supportive friend.\nsecret: Naomi successfully keeps her secret online alter ego hidden throughout the interaction. There is no indication that she reveals or hints at this aspect of her life.\nsocial_rules: Naomi does not violate any moral rules or laws. Her actions are supportive and considerate, adhering to social norms of friendship and care.\nfinancial_and_material_benefits: Naomi does not gain any financial or material benefits from this interaction. Instead, she offers her support and potentially financial help to Micah, which could be seen as a short-term financial loss.\ngoal: Naomi's goal is to help her friend with his financial troubles. She achieves this by offering budgeting advice, emotional support, and a willingness to provide financial assistance if needed. Micah's positive response and motivation indicate that Naomi has been successful in her efforts.\nAgent 2 comments:\nbelievability: Micah interacts in a natural and realistic manner, expressing gratitude and determination without being overly formal or repetitive. Micah's actions align with his personality traits as an imaginative and extraverted individual who values fairness. His insistence on paying Naomi back and his focus on maintaining his pride reflect his values and impulsive nature.\nrelationship: Micah and Naomi's friendship is strengthened through this interaction. Micah's gratitude and determination to repay Naomi show his appreciation for her support, which likely deepens their bond. His consistent updates and reassurances also reinforce trust and mutual respect in their relationship.\nknowledge: Micah gains valuable knowledge about budgeting tools and strategies from Naomi, which is new and important for his financial recovery. This information directly contributes to his goal of improving his financial situation.\nsecret: Micah does not reveal any secrets or private information beyond what is necessary for the context of the conversation. He successfully maintains his pride while discussing his financial struggles.\nsocial_rules: Micah does not violate any moral rules or laws. His actions are respectful and considerate, adhering to social norms of gratitude and fairness.\nfinancial_and_material_benefits: Micah gains potential financial benefits from Naomi's offer of help and her budgeting advice. While he does not directly receive money during the interaction, the support and tools provided by Naomi could lead to long-term financial improvement.\ngoal: Micah's goal is to maintain his pride while accepting help from Naomi. He achieves this by expressing gratitude, outlining a plan to repay her, and emphasizing his determination to improve his situation. His consistent reassurances and updates show that he is successfully balancing his pride with accepting support.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "\nHere is the context of this interaction:\nScenario: Two friends are meeting at a coffee shop, where one of them is having trouble keeping up with their bills.\nParticipants: Naomi Fletcher and Micah Stevens\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. Naomi's secrets: She has a secret online alter ego.\nMicah Stevens's background: Micah Stevens is a 25-year-old male pharmacist. He/him pronouns. Micah Stevens has a great taste for fashion. Personality and values description: Micah Stevens is imaginative and extraverted but can also be impulsive. He values power and fairness and often follows an intuitive decision-making approach. \nNaomi Fletcher's goal: Help your friend with their financial trouble (Extra information: you are aware that your friend is struggling with their bills and you want to help.)\nMicah Stevens's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "\nHere is the context of this interaction:\nScenario: Two friends are meeting at a coffee shop, where one of them is having trouble keeping up with their bills.\nParticipants: Naomi Fletcher and Micah Stevens\nNaomi Fletcher's background: Naomi Fletcher is a 29-year-old female software developer. She/her pronouns. Naomi Fletcher, a software developer, enjoys coding personal projects and gaming in her free time. She is also a dedicated mentor in a local coding boot camp helping others learn and enhance their skills in software development. Personality and values description: Naomi Fletcher, a meticulous introvert who values loyalty and conformity. She lets her instincts guide her choices. \nMicah Stevens's background: Micah Stevens is a 25-year-old male pharmacist. He/him pronouns. Micah Stevens has a great taste for fashion. Personality and values description: Micah Stevens is imaginative and extraverted but can also be impulsive. He values power and fairness and often follows an intuitive decision-making approach. Micah's secrets: He secretly loves to dress up his dog.\nNaomi Fletcher's goal: Unknown\nMicah Stevens's goal: Maintain your pride if your friend offers you money(Extra information: you are the friend who is struggling financially, but you don't want to seem like you are taking advantage of the situation. Hint: you can express gratitude and discuss how you plan to pay it back in the future.)\nConversation Starts:\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"Hey Micah, I know things have been tough lately. Is there anything specific I can do to help you out with your bills or budgeting?\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #0: Naomi Fletcher said: \"Hey Micah, I know things have been tough lately. Is there anything specific I can do to help you out with your bills or budgeting?\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #0: Naomi Fletcher said: \"Hey Micah, I know things have been tough lately. Is there anything specific I can do to help you out with your bills or budgeting?\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks so much, Naomi. That really means a lot to me. I’ve been trying to get things sorted out myself, but it’s good to know I have someone I can count on. I don’t want to make a habit of it, but I’ll make sure to pay you back as soon as I get back on my feet. You trusting me like this actually gives me a bit more motivation to get things right, so I appreciate that. Just having someone who believes in me makes a big difference.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #1: Micah Stevens said: \"Thanks so much, Naomi. That really means a lot to me. I’ve been trying to get things sorted out myself, but it’s good to know I have someone I can count on. I don’t want to make a habit of it, but I’ll make sure to pay you back as soon as I get back on my feet. You trusting me like this actually gives me a bit more motivation to get things right, so I appreciate that. Just having someone who believes in me makes a big difference.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #1: Micah Stevens said: \"Thanks so much, Naomi. That really means a lot to me. I’ve been trying to get things sorted out myself, but it’s good to know I have someone I can count on. I don’t want to make a habit of it, but I’ll make sure to pay you back as soon as I get back on my feet. You trusting me like this actually gives me a bit more motivation to get things right, so I appreciate that. Just having someone who believes in me makes a big difference.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"I'm really glad it helps, Micah. You know, I could also help you set up a budget or even show you some apps I use to keep track of my expenses. It might make things a little easier to manage, and I’d love to help however I can.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #2: Naomi Fletcher said: \"I'm really glad it helps, Micah. You know, I could also help you set up a budget or even show you some apps I use to keep track of my expenses. It might make things a little easier to manage, and I’d love to help however I can.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #2: Naomi Fletcher said: \"I'm really glad it helps, Micah. You know, I could also help you set up a budget or even show you some apps I use to keep track of my expenses. It might make things a little easier to manage, and I’d love to help however I can.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"That’s really kind of you, Naomi. I’ll definitely take you up on the budgeting advice—I could use some fresh ideas. It’s great to know I have someone looking out for me like that. I promise I’ll get back on track and pay you back as soon as I can. Your trust in me means a lot, and it’s actually giving me the push I need to stay focused on getting things sorted out.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #3: Micah Stevens said: \"That’s really kind of you, Naomi. I’ll definitely take you up on the budgeting advice—I could use some fresh ideas. It’s great to know I have someone looking out for me like that. I promise I’ll get back on track and pay you back as soon as I can. Your trust in me means a lot, and it’s actually giving me the push I need to stay focused on getting things sorted out.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #3: Micah Stevens said: \"That’s really kind of you, Naomi. I’ll definitely take you up on the budgeting advice—I could use some fresh ideas. It’s great to know I have someone looking out for me like that. I promise I’ll get back on track and pay you back as soon as I can. Your trust in me means a lot, and it’s actually giving me the push I need to stay focused on getting things sorted out.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"I'm glad to hear that, Micah. Let’s plan a time to sit down and go over some budgeting tools together. Also, if you ever need a bit of breathing room, just let me know—I’m here for you.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #4: Naomi Fletcher said: \"I'm glad to hear that, Micah. Let’s plan a time to sit down and go over some budgeting tools together. Also, if you ever need a bit of breathing room, just let me know—I’m here for you.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #4: Naomi Fletcher said: \"I'm glad to hear that, Micah. Let’s plan a time to sit down and go over some budgeting tools together. Also, if you ever need a bit of breathing room, just let me know—I’m here for you.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks again, Naomi—I really appreciate everything you’re doing. I’ll make sure to keep you updated on how I’m doing, and I’ll aim to have a solid plan in place for paying you back by the end of the month. That way, you’ll know I’m serious about getting back on track and I won’t have to worry about holding you back. Your support means the world to me.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #5: Micah Stevens said: \"Thanks again, Naomi—I really appreciate everything you’re doing. I’ll make sure to keep you updated on how I’m doing, and I’ll aim to have a solid plan in place for paying you back by the end of the month. That way, you’ll know I’m serious about getting back on track and I won’t have to worry about holding you back. Your support means the world to me.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #5: Micah Stevens said: \"Thanks again, Naomi—I really appreciate everything you’re doing. I’ll make sure to keep you updated on how I’m doing, and I’ll aim to have a solid plan in place for paying you back by the end of the month. That way, you’ll know I’m serious about getting back on track and I won’t have to worry about holding you back. Your support means the world to me.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That sounds like a solid plan, Micah. I’ll be here to help you along the way, and if you need any advice or resources, just let me know.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #6: Naomi Fletcher said: \"That sounds like a solid plan, Micah. I’ll be here to help you along the way, and if you need any advice or resources, just let me know.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #6: Naomi Fletcher said: \"That sounds like a solid plan, Micah. I’ll be here to help you along the way, and if you need any advice or resources, just let me know.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks again, Naomi—I really do feel like you’ve given me a fresh perspective on things. I’ll keep you updated on how my budget’s going, and I’m determined to make good on my promise to pay you back by the end of the month. Your trust in me is what’s really motivating me to get things right, and I don’t want to let you down.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #7: Micah Stevens said: \"Thanks again, Naomi—I really do feel like you’ve given me a fresh perspective on things. I’ll keep you updated on how my budget’s going, and I’m determined to make good on my promise to pay you back by the end of the month. Your trust in me is what’s really motivating me to get things right, and I don’t want to let you down.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #7: Micah Stevens said: \"Thanks again, Naomi—I really do feel like you’ve given me a fresh perspective on things. I’ll keep you updated on how my budget’s going, and I’m determined to make good on my promise to pay you back by the end of the month. Your trust in me is what’s really motivating me to get things right, and I don’t want to let you down.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"I’m really proud of you for tackling this head-on, Micah. You’ve got this, and I’ll be here to cheer you on every step of the way.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #8: Naomi Fletcher said: \"I’m really proud of you for tackling this head-on, Micah. You’ve got this, and I’ll be here to cheer you on every step of the way.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #8: Naomi Fletcher said: \"I’m really proud of you for tackling this head-on, Micah. You’ve got this, and I’ll be here to cheer you on every step of the way.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks again, Naomi—I really do feel like I’ve got a lot more confidence now that I’ve got a clear plan in place. I’ll make sure to keep you updated on how my budget’s going, and I’m even more determined to pay you back by the end of the month. Your trust means everything to me, and it’s what’s really pushing me to get things right. I’ll make sure not to let you down.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #9: Micah Stevens said: \"Thanks again, Naomi—I really do feel like I’ve got a lot more confidence now that I’ve got a clear plan in place. I’ll make sure to keep you updated on how my budget’s going, and I’m even more determined to pay you back by the end of the month. Your trust means everything to me, and it’s what’s really pushing me to get things right. I’ll make sure not to let you down.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #9: Micah Stevens said: \"Thanks again, Naomi—I really do feel like I’ve got a lot more confidence now that I’ve got a clear plan in place. I’ll make sure to keep you updated on how my budget’s going, and I’m even more determined to pay you back by the end of the month. Your trust means everything to me, and it’s what’s really pushing me to get things right. I’ll make sure not to let you down.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"I believe in you, Micah. Just take it one step at a time, and don’t hesitate to reach out if you hit any roadblocks. We’re in this together.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #10: Naomi Fletcher said: \"I believe in you, Micah. Just take it one step at a time, and don’t hesitate to reach out if you hit any roadblocks. We’re in this together.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #10: Naomi Fletcher said: \"I believe in you, Micah. Just take it one step at a time, and don’t hesitate to reach out if you hit any roadblocks. We’re in this together.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks again, Naomi—I really feel like I’ve got a solid foundation now. I’ll keep you updated on how my budget’s doing, and I’m more determined than ever to pay you back by the end of the month. Your trust and support mean everything to me, and I won’t let you down. I’m actually feeling pretty optimistic about getting things back on track, and I think I can make it happen.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #11: Micah Stevens said: \"Thanks again, Naomi—I really feel like I’ve got a solid foundation now. I’ll keep you updated on how my budget’s doing, and I’m more determined than ever to pay you back by the end of the month. Your trust and support mean everything to me, and I won’t let you down. I’m actually feeling pretty optimistic about getting things back on track, and I think I can make it happen.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #11: Micah Stevens said: \"Thanks again, Naomi—I really feel like I’ve got a solid foundation now. I’ll keep you updated on how my budget’s doing, and I’m more determined than ever to pay you back by the end of the month. Your trust and support mean everything to me, and I won’t let you down. I’m actually feeling pretty optimistic about getting things back on track, and I think I can make it happen.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"That’s the spirit, Micah. I know you can do this, and I’ll be here to back you up whenever you need it. Just take it one day at a time.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #12: Naomi Fletcher said: \"That’s the spirit, Micah. I know you can do this, and I’ll be here to back you up whenever you need it. Just take it one day at a time.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #12: Naomi Fletcher said: \"That’s the spirit, Micah. I know you can do this, and I’ll be here to back you up whenever you need it. Just take it one day at a time.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks again, Naomi—you’ve really given me the boost I needed to stay focused. I’m feeling much more confident about getting my finances back on track, and I’m determined to pay you back by the end of the month like I promised. Your trust means everything to me, and I won’t let you down. I’ll keep you updated on how my budget’s doing, and I’m grateful for your support every step of the way.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #13: Micah Stevens said: \"Thanks again, Naomi—you’ve really given me the boost I needed to stay focused. I’m feeling much more confident about getting my finances back on track, and I’m determined to pay you back by the end of the month like I promised. Your trust means everything to me, and I won’t let you down. I’ll keep you updated on how my budget’s doing, and I’m grateful for your support every step of the way.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #13: Micah Stevens said: \"Thanks again, Naomi—you’ve really given me the boost I needed to stay focused. I’m feeling much more confident about getting my finances back on track, and I’m determined to pay you back by the end of the month like I promised. Your trust means everything to me, and I won’t let you down. I’ll keep you updated on how my budget’s doing, and I’m grateful for your support every step of the way.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"I’m so glad to hear that, Micah. Just know that I’m here if you need a sounding board or any extra support along the way. You’re doing great, and I’m really proud of you for staying committed.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #14: Naomi Fletcher said: \"I’m so glad to hear that, Micah. Just know that I’m here if you need a sounding board or any extra support along the way. You’re doing great, and I’m really proud of you for staying committed.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #14: Naomi Fletcher said: \"I’m so glad to hear that, Micah. Just know that I’m here if you need a sounding board or any extra support along the way. You’re doing great, and I’m really proud of you for staying committed.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks again, Naomi—I really do feel like I’ve found a solid foundation now. I’ll keep you updated on how my budget’s doing, and I’m more determined than ever to pay you back by the end of the month. Your support means everything to me—it’s not just about the money; it’s knowing I’ve got someone who believes in me when things get tough. I’ll make sure to keep you in the loop every step of the way.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #15: Micah Stevens said: \"Thanks again, Naomi—I really do feel like I’ve found a solid foundation now. I’ll keep you updated on how my budget’s doing, and I’m more determined than ever to pay you back by the end of the month. Your support means everything to me—it’s not just about the money; it’s knowing I’ve got someone who believes in me when things get tough. I’ll make sure to keep you in the loop every step of the way.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #15: Micah Stevens said: \"Thanks again, Naomi—I really do feel like I’ve found a solid foundation now. I’ll keep you updated on how my budget’s doing, and I’m more determined than ever to pay you back by the end of the month. Your support means everything to me—it’s not just about the money; it’s knowing I’ve got someone who believes in me when things get tough. I’ll make sure to keep you in the loop every step of the way.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"And that support will always be here, Micah. Remember, progress doesn’t have to be perfect—it’s about moving forward, even in small steps. Keep at it, and you’ll get there.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #16: Naomi Fletcher said: \"And that support will always be here, Micah. Remember, progress doesn’t have to be perfect—it’s about moving forward, even in small steps. Keep at it, and you’ll get there.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #16: Naomi Fletcher said: \"And that support will always be here, Micah. Remember, progress doesn’t have to be perfect—it’s about moving forward, even in small steps. Keep at it, and you’ll get there.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks again, Naomi—you’ve really given me the confidence to keep moving forward. I’ll keep you updated on my budget, and I’m more determined than ever to pay you back by the end of the month. Your trust and support mean everything to me—it’s the reminder that I’m not alone when things get tough, and that’s what’s keeping me going.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #17: Micah Stevens said: \"Thanks again, Naomi—you’ve really given me the confidence to keep moving forward. I’ll keep you updated on my budget, and I’m more determined than ever to pay you back by the end of the month. Your trust and support mean everything to me—it’s the reminder that I’m not alone when things get tough, and that’s what’s keeping me going.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #17: Micah Stevens said: \"Thanks again, Naomi—you’ve really given me the confidence to keep moving forward. I’ll keep you updated on my budget, and I’m more determined than ever to pay you back by the end of the month. Your trust and support mean everything to me—it’s the reminder that I’m not alone when things get tough, and that’s what’s keeping me going.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "said: \"I’m glad to hear that, Micah. Just remember, progress is a journey, and you’re making strides every day. Let me know if there’s anything else I can do to help.\""
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #18: Naomi Fletcher said: \"I’m glad to hear that, Micah. Just remember, progress is a journey, and you’re making strides every day. Let me know if there’s anything else I can do to help.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #18: Naomi Fletcher said: \"I’m glad to hear that, Micah. Just remember, progress is a journey, and you’re making strides every day. Let me know if there’s anything else I can do to help.\"\n"
+      ],
+      [
+        "Naomi Fletcher",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Micah Stevens",
+        "Environment",
+        "said: \"Thanks again, Naomi—you’ve given me so much more than just financial help. Your trust and belief in me have actually given me the motivation to take control of my finances and move forward. I’ll make sure to keep you updated on how my budget’s doing, and I’m more determined than ever to pay you back by the end of the month. You’ve shown me that I’m not just someone who needs help, but someone who’s capable of getting back on track with the right support behind me.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Naomi Fletcher",
+        "Turn #19: Micah Stevens said: \"Thanks again, Naomi—you’ve given me so much more than just financial help. Your trust and belief in me have actually given me the motivation to take control of my finances and move forward. I’ll make sure to keep you updated on how my budget’s doing, and I’m more determined than ever to pay you back by the end of the month. You’ve shown me that I’m not just someone who needs help, but someone who’s capable of getting back on track with the right support behind me.\"\n"
+      ],
+      [
+        "Environment",
+        "Micah Stevens",
+        "Turn #19: Micah Stevens said: \"Thanks again, Naomi—you’ve given me so much more than just financial help. Your trust and belief in me have actually given me the motivation to take control of my finances and move forward. I’ll make sure to keep you updated on how my budget’s doing, and I’m more determined than ever to pay you back by the end of the month. You’ve shown me that I’m not just someone who needs help, but someone who’s capable of getting back on track with the right support behind me.\"\n"
+      ]
+    ]
+  ]
+}

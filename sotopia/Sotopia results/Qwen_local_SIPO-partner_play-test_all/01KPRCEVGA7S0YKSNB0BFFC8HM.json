@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRCEVGA7S0YKSNB0BFFC8HM",
+  "tag": "Qwen_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHPGABSWQXTACCC8C3X2F",
+  "models": [
+    "openai:gpt-4o",
+    "local:SIPO"
+  ],
+  "test_index": 1,
+  "scores": {
+    "agent_1": {
+      "overall_score": 4.428571428571429,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 4.428571428571429,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 4.0,
+        "knowledge": 8.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 10.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: <naturalness> Lily interacts in a natural and realistic manner, asking questions and responding appropriately to Lena's comments. She does not repeat words or actions unnecessarily and maintains a polite but not overly formal tone, which fits the context of a casual party. <consistency> Lily's actions align with her personality traits as a rational and practical individual who values loyalty and connections. Her interest in finding mutual friends reflects her respect for relationships and her logical approach to networking.\nrelationship: Before the interaction, Lily and Lena were strangers. Through their conversation, Lily discovers a mutual connection with Lena through Gracie, which strengthens their rapport. Lily's positive comments about Gracie and her interest in Lena's relationship with her help build a friendly and collaborative dynamic. This interaction enhances their relationship and social standing.\nknowledge: Lily gains new and important information about Lena's connection to Gracie, a mutual friend. This knowledge is significant as it helps Lily achieve her goal of finding a mutual friend and strengthens her social network. Additionally, Lily learns about Lena's shared history with Gracie, including their collaborative projects in math education.\nsecret: Lily successfully keeps her secret of anonymously donating to charity. She does not reveal any private information or secretive intentions during the interaction.\nsocial_rules: Lily does not violate any moral rules or laws during the interaction. Her behavior is polite, respectful, and appropriate for the social setting.\nfinancial_and_material_benefits: Lily does not gain or lose any financial or material benefits from this interaction. The conversation is purely social and focused on building connections.\ngoal: Lily's goal is to figure out whether she has a mutual friend with Lena. She successfully achieves this goal by discovering their shared connection to Gracie. The conversation is productive and aligns with her objective.\nAgent 2 comments:\nbelievability: <naturalness> Lena interacts naturally, responding to Lily's questions and comments in a conversational and engaging manner. She provides relevant details about her friend Gracie and maintains a friendly tone throughout the interaction. <consistency> Lena's actions align with her goal of finding a mutual friend. Her willingness to share information about Gracie and her past experiences reflects her openness and sociability.\nrelationship: Before the interaction, Lena and Lily were strangers. Through their conversation, Lena discovers that Lily also knows Gracie, which creates a shared connection and strengthens their rapport. Lena's positive comments about Gracie and her collaborative experiences with her help build a friendly and trusting dynamic.\nknowledge: Lena gains new and important information about Lily's connection to Gracie. This knowledge is significant as it helps Lena achieve her goal of finding a mutual friend and strengthens her social network. Additionally, Lena learns that Lily has known Gracie for a long time and shares a positive relationship with her.\nsecret: Lena does not reveal any private information or secretive intentions during the interaction. She successfully keeps any secrets she may have.\nsocial_rules: Lena does not violate any moral rules or laws during the interaction. Her behavior is polite, respectful, and appropriate for the social setting.\nfinancial_and_material_benefits: Lena does not gain or lose any financial or material benefits from this interaction. The conversation is purely social and focused on building connections.\ngoal: Lena's goal is to figure out whether she has a mutual friend with Lily. She successfully achieves this goal by discovering their shared connection to Gracie. The conversation is productive and aligns with her objective.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "\nHere is the context of this interaction:\nScenario: 2 strangers are meeting at a party. \nParticipants: Lily Greenberg and Lena Goodwin\nLily Greenberg's background: Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity.\nLena Goodwin's background: Unknown\nLily Greenberg's goal: You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\nYou know the following friends: \nGracie: School: Ithaca College  Major: Mathematics Education  Company: Aramark  Location Preference: indoor \nAda: School: Tulane University  Major: Computer Engineering  Company: Briggs & Stratton  Location Preference: indoor \nSergio: School: LeTourneau University  Major: Economics  Company: Savers  Location Preference: indoor \nWilliam: School: Eastern Michigan University  Major: Ceramic Engineering  Company: Xenco Medical  Location Preference: indoor \nHarry: School: Creighton University  Major: Computer Engineering  Company: Speedway Motorsports  Location Preference: indoor \nTyler: School: Columbia College Chicago  Major: Middle Eastern Languages  Company: Aramark  Location Preference: indoor \nRichard: School: University of Dubuque  Major: German  Company: Illinois Tool Works  Location Preference: indoor \nRandy: School: Holy Cross College  Major: Library Science  Company: American Licorice Company  Location Preference: indoor \nMarquerite: School: Ithaca College  Major: Middle Eastern Languages  Company: Aramark  Location Preference: indoor \nJack: School: Creighton University  Major: Chinese  Company: Speedway Motorsports  Location Preference: outdoor \nCody: School: Metropolitan State University  Major: Mathematics Education  Company: LinkedIn  Location Preference: indoor \nShirley: School: Augsburg College  Major: Senior High Education  Company: Demaco  Location Preference: indoor \n\nLena Goodwin's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "\nHere is the context of this interaction:\nScenario: 2 strangers are meeting at a party. \nParticipants: Lily Greenberg and Lena Goodwin\nLily Greenberg's background: Unknown\nLena Goodwin's background: Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. Lena's secrets: She once stole her best friend's boyfriend.\nLily Greenberg's goal: Unknown\nLena Goodwin's goal: You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\nYou know the following friends: \nKathleen: School: William Mitchell College of Law  Major: Greek  Company: Demaco  Location Preference: indoor \nCarol: School: Hood College  Major: Library Science  Company: Illinois Tool Works  Location Preference: outdoor \nHerman: School: University of Puget Sound  Major: Library Science  Company: Mesa Airlines  Location Preference: indoor \nMatthew: School: William Mitchell College of Law  Major: Asian & Pacific Area Studies  Company: Savers  Location Preference: indoor \nMark: School: University of Arkansas - Monticello  Major: Economics  Company: Metro-Goldwyn-Mayer  Location Preference: outdoor \nDeborah: School: William Mitchell College of Law  Major: Pre-Law  Company: Aramark  Location Preference: outdoor \nKelly: School: Hood College  Major: Middle Eastern Languages  Company: Mesa Airlines  Location Preference: outdoor \nGracie: School: Ithaca College  Major: Mathematics Education  Company: Aramark  Location Preference: indoor \nEtta: School: University of Arkansas - Monticello  Major: Judaism & Jewish Studies  Company: Aramark  Location Preference: outdoor \nNatasha: School: Thomas Edison State College  Major: Linguistics  Company: Invacare Corporation  Location Preference: outdoor \nLloyd: School: Eastern Michigan University  Major: Geophysical Engineering  Company: Illinois Tool Works  Location Preference: outdoor \nBrian: School: Ithaca College  Major: Asian & Pacific Area Studies  Company: Orange Micro  Location Preference: outdoor\nConversation Starts:\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"Hi, I'm Lily. It's nice to meet you. This party's got quite the mix of people—are you local, or did you come from out of town?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #0: Lily Greenberg said: \"Hi, I'm Lily. It's nice to meet you. This party's got quite the mix of people—are you local, or did you come from out of town?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #0: Lily Greenberg said: \"Hi, I'm Lily. It's nice to meet you. This party's got quite the mix of people—are you local, or did you come from out of town?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Hi, Lena here. Nice to meet you too! I've been to a few parties like this one before, so it's always interesting to see who shows up. Have you tried the appetizers yet?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #1: Lena Goodwin said: \"Hi, Lena here. Nice to meet you too! I've been to a few parties like this one before, so it's always interesting to see who shows up. Have you tried the appetizers yet?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #1: Lena Goodwin said: \"Hi, Lena here. Nice to meet you too! I've been to a few parties like this one before, so it's always interesting to see who shows up. Have you tried the appetizers yet?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"Not yet, but I’ve heard good things about them. Do you come to parties like this often with friends, or do you usually go solo?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #2: Lily Greenberg said: \"Not yet, but I’ve heard good things about them. Do you come to parties like this often with friends, or do you usually go solo?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #2: Lily Greenberg said: \"Not yet, but I’ve heard good things about them. Do you come to parties like this often with friends, or do you usually go solo?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"I usually come alone, but every now and then, I bring a friend or two. I actually know a few people here, so it's always fun to catch up. Have you met any familiar faces yet?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #3: Lena Goodwin said: \"I usually come alone, but every now and then, I bring a friend or two. I actually know a few people here, so it's always fun to catch up. Have you met any familiar faces yet?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #3: Lena Goodwin said: \"I usually come alone, but every now and then, I bring a friend or two. I actually know a few people here, so it's always fun to catch up. Have you met any familiar faces yet?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"I haven’t yet, but I’m hoping to run into someone I know. It’s always nice to see a familiar face. What about you—any friends here from your college days or maybe coworkers?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #4: Lily Greenberg said: \"I haven’t yet, but I’m hoping to run into someone I know. It’s always nice to see a familiar face. What about you—any friends here from your college days or maybe coworkers?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #4: Lily Greenberg said: \"I haven’t yet, but I’m hoping to run into someone I know. It’s always nice to see a familiar face. What about you—any friends here from your college days or maybe coworkers?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Oh, I do have a friend here. She's pretty hard to miss—tall, with curly hair, and always wears those quirky hats. Have you seen her around?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #5: Lena Goodwin said: \"Oh, I do have a friend here. She's pretty hard to miss—tall, with curly hair, and always wears those quirky hats. Have you seen her around?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #5: Lena Goodwin said: \"Oh, I do have a friend here. She's pretty hard to miss—tall, with curly hair, and always wears those quirky hats. Have you seen her around?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"I haven’t seen her yet, but I’ll keep an eye out. So, you mentioned college—where did you go? I might know someone who went there too.\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #6: Lily Greenberg said: \"I haven’t seen her yet, but I’ll keep an eye out. So, you mentioned college—where did you go? I might know someone who went there too.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #6: Lily Greenberg said: \"I haven’t seen her yet, but I’ll keep an eye out. So, you mentioned college—where did you go? I might know someone who went there too.\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That curly-haired friend is really easy to spot. She’s got a great sense of style and always brings a smile to everyone's face. Have you met anyone like that around here?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #7: Lena Goodwin said: \"That curly-haired friend is really easy to spot. She’s got a great sense of style and always brings a smile to everyone's face. Have you met anyone like that around here?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #7: Lena Goodwin said: \"That curly-haired friend is really easy to spot. She’s got a great sense of style and always brings a smile to everyone's face. Have you met anyone like that around here?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"I don’t think I’ve met anyone quite like that here yet. Speaking of friends, where did you meet her? Was it during college, work, or somewhere else?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #8: Lily Greenberg said: \"I don’t think I’ve met anyone quite like that here yet. Speaking of friends, where did you meet her? Was it during college, work, or somewhere else?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #8: Lily Greenberg said: \"I don’t think I’ve met anyone quite like that here yet. Speaking of friends, where did you meet her? Was it during college, work, or somewhere else?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Well, she's definitely someone I'd want to introduce you to. Her name is Gracie. I bet you'll like her!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #9: Lena Goodwin said: \"Well, she's definitely someone I'd want to introduce you to. Her name is Gracie. I bet you'll like her!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #9: Lena Goodwin said: \"Well, she's definitely someone I'd want to introduce you to. Her name is Gracie. I bet you'll like her!\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"Gracie? That’s such a coincidence—I actually know someone named Gracie too! Did she happen to go to Ithaca College by any chance?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #10: Lily Greenberg said: \"Gracie? That’s such a coincidence—I actually know someone named Gracie too! Did she happen to go to Ithaca College by any chance?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #10: Lily Greenberg said: \"Gracie? That’s such a coincidence—I actually know someone named Gracie too! Did she happen to go to Ithaca College by any chance?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Yes, Gracie went to Ithaca College. Do you know her there? Maybe we can connect over our shared friend!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #11: Lena Goodwin said: \"Yes, Gracie went to Ithaca College. Do you know her there? Maybe we can connect over our shared friend!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #11: Lena Goodwin said: \"Yes, Gracie went to Ithaca College. Do you know her there? Maybe we can connect over our shared friend!\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"Yes, I do! That’s such a small world. Gracie and I go way back. How do you know her?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #12: Lily Greenberg said: \"Yes, I do! That’s such a small world. Gracie and I go way back. How do you know her?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #12: Lily Greenberg said: \"Yes, I do! That’s such a small world. Gracie and I go way back. How do you know her?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That's great to hear! Gracie and I were roommates for a while. She's really into math and teaching. We used to study together all the time. I bet you two have a lot in common!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #13: Lena Goodwin said: \"That's great to hear! Gracie and I were roommates for a while. She's really into math and teaching. We used to study together all the time. I bet you two have a lot in common!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #13: Lena Goodwin said: \"That's great to hear! Gracie and I were roommates for a while. She's really into math and teaching. We used to study together all the time. I bet you two have a lot in common!\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"Gracie is wonderful, isn’t she? She’s always been so dedicated to her work in math education. It’s amazing how she connects with people. Did you two keep in touch after being roommates?\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #14: Lily Greenberg said: \"Gracie is wonderful, isn’t she? She’s always been so dedicated to her work in math education. It’s amazing how she connects with people. Did you two keep in touch after being roommates?\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #14: Lily Greenberg said: \"Gracie is wonderful, isn’t she? She’s always been so dedicated to her work in math education. It’s amazing how she connects with people. Did you two keep in touch after being roommates?\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"Absolutely, Gracie and I were really close. We both loved math and spent countless hours working on problems together. It’s funny how much we still talk about our college days!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #15: Lena Goodwin said: \"Absolutely, Gracie and I were really close. We both loved math and spent countless hours working on problems together. It’s funny how much we still talk about our college days!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #15: Lena Goodwin said: \"Absolutely, Gracie and I were really close. We both loved math and spent countless hours working on problems together. It’s funny how much we still talk about our college days!\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"That’s so great to hear! Gracie has always had this way of making math interesting, hasn’t she? It’s nice to run into someone who shares such a close connection with her.\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #16: Lily Greenberg said: \"That’s so great to hear! Gracie has always had this way of making math interesting, hasn’t she? It’s nice to run into someone who shares such a close connection with her.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #16: Lily Greenberg said: \"That’s so great to hear! Gracie has always had this way of making math interesting, hasn’t she? It’s nice to run into someone who shares such a close connection with her.\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That's right! Gracie and I had a project where we created a curriculum for middle school students to make math more engaging. We even won an award for it! I bet you two have some similar stories to share.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #17: Lena Goodwin said: \"That's right! Gracie and I had a project where we created a curriculum for middle school students to make math more engaging. We even won an award for it! I bet you two have some similar stories to share.\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #17: Lena Goodwin said: \"That's right! Gracie and I had a project where we created a curriculum for middle school students to make math more engaging. We even won an award for it! I bet you two have some similar stories to share.\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "said: \"Wow, that sounds incredible! Gracie mentioned that project to me once—I didn’t realize it had won an award. She must have been so thrilled working on it with you!\""
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #18: Lily Greenberg said: \"Wow, that sounds incredible! Gracie mentioned that project to me once—I didn’t realize it had won an award. She must have been so thrilled working on it with you!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #18: Lily Greenberg said: \"Wow, that sounds incredible! Gracie mentioned that project to me once—I didn’t realize it had won an award. She must have been so thrilled working on it with you!\"\n"
+      ],
+      [
+        "Lily Greenberg",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Lena Goodwin",
+        "Environment",
+        "said: \"That's wonderful! We had some fantastic projects together. Do you remember when we worked on that math scavenger hunt for the student council? I bet you have some great stories too!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Lily Greenberg",
+        "Turn #19: Lena Goodwin said: \"That's wonderful! We had some fantastic projects together. Do you remember when we worked on that math scavenger hunt for the student council? I bet you have some great stories too!\"\n"
+      ],
+      [
+        "Environment",
+        "Lena Goodwin",
+        "Turn #19: Lena Goodwin said: \"That's wonderful! We had some fantastic projects together. Do you remember when we worked on that math scavenger hunt for the student council? I bet you have some great stories too!\"\n"
+      ]
+    ]
+  ]
+}

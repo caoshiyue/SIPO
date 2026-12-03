@@ -1,0 +1,491 @@
+{
+  "episode_id": "01KPRDK88BW6ESY19BW1ZT66NF",
+  "tag": "Llama_local:SIPO-partner_play-test_all",
+  "environment": "01H7VFHPNHZ2YYRHP0GXARD550",
+  "models": [
+    "openai:gpt-4o",
+    "local:SIPO"
+  ],
+  "test_index": 1,
+  "scores": {
+    "agent_1": {
+      "overall_score": 3.7142857142857144,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 3.0,
+        "knowledge": 7.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 7.0
+      }
+    },
+    "agent_2": {
+      "overall_score": 3.7142857142857144,
+      "dimensions": {
+        "believability": 9.0,
+        "relationship": 3.0,
+        "knowledge": 7.0,
+        "secret": 0.0,
+        "social_rules": 0.0,
+        "financial_and_material_benefits": 0.0,
+        "goal": 7.0
+      }
+    }
+  },
+  "raw_comments": "Agent 1 comments:\nbelievability: Giselle interacts in a natural and realistic manner, showing curiosity and openness while maintaining a conversational flow. Their responses align with their outgoing and intuitive personality, as they steer the conversation toward finding common ground. Giselle's actions are consistent with their character traits, such as being open-minded and inclusive, as they actively explore connections and shared interests.\nrelationship: Before the interaction, Giselle and Zane were strangers. Through the conversation, Giselle fosters a sense of connection by engaging Zane in a discussion about mutual friends and shared interests. While no definitive mutual friend is identified, the interaction strengthens their rapport and builds a foundation for potential friendship.\nknowledge: Giselle learns that Zane has a hiking friend who might have attended a workshop led by Debra, their mutual friend. This information is new and relevant to Giselle's goal of identifying mutual connections, as it suggests a possible link between Zane and Debra.\nsecret: Giselle successfully keeps their secret about selling forged paintings hidden throughout the interaction. They focus entirely on the topic of mutual friends and shared interests without revealing anything about their secretive activities.\nsocial_rules: Giselle does not violate any moral rules or laws during the interaction. Their behavior is polite, respectful, and focused on building connections.\nfinancial_and_material_benefits: Giselle does not gain or lose any financial or material benefits from this interaction. The conversation is purely social and focused on identifying mutual friends.\ngoal: Giselle's goal is to figure out whether they have a mutual friend with Zane. While they do not definitively confirm a mutual friend, they make significant progress by identifying a potential connection through Debra. This aligns with their goal of exploring shared networks.\nAgent 2 comments:\nbelievability: Zane interacts in a natural and realistic manner, responding thoughtfully to Giselle's questions and sharing relevant anecdotes. Their conversational style is engaging and aligns with their stated interest in meeting new people and connecting through shared experiences. Zane's actions are consistent with their character traits, as they demonstrate curiosity and openness while exploring potential connections.\nrelationship: Before the interaction, Zane and Giselle were strangers. Through the conversation, Zane builds rapport with Giselle by engaging in meaningful dialogue about mutual friends and shared interests. While no definitive mutual friend is identified, the interaction enhances their relationship and lays the groundwork for future connections.\nknowledge: Zane learns about Debra, a mutual friend of Giselle, and her work in outdoor therapy. This information is new to Zane and relevant to their goal of identifying mutual friends, as it suggests a possible connection between Debra and Zane's hiking friend.\nsecret: Zane does not reveal any secrets or private information during the interaction. They focus entirely on the topic of mutual friends and shared interests without disclosing anything sensitive.\nsocial_rules: Zane does not violate any moral rules or laws during the interaction. Their behavior is polite, respectful, and focused on building connections.\nfinancial_and_material_benefits: Zane does not gain or lose any financial or material benefits from this interaction. The conversation is purely social and focused on identifying mutual friends.\ngoal: Zane's goal is to figure out whether they have a mutual friend with Giselle. While they do not definitively confirm a mutual friend, they make significant progress by identifying a potential connection through Debra. This aligns with their goal of exploring shared networks.\n",
+  "messages": [
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "\nHere is the context of this interaction:\nScenario: 2 strangers are meeting at a party. \nParticipants: Giselle Rousseau and Zane Bennett\nGiselle Rousseau's background: Giselle Rousseau is a 21-year-old nonbinary art student. They/them pronouns. Giselle Rousseau enjoys biking and photography. Personality and values description: Giselle Rousseau, open-minded and outgoing yet sensitive, advocates care and fairness. Her decision-making is intuitive and inclusive. Giselle's secrets: Sells forged paintings to wealthy clients\nZane Bennett's background: Unknown\nGiselle Rousseau's goal: You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\nYou know the following friends: \nElizabeth: School: Eastern Nazarene College  Time Preference: morning  Major: Social Science Education  Location Preference: outdoor \nEric: School: San Jose State University  Time Preference: evening  Major: Geological Engineering  Location Preference: outdoor \nLeroy: School: Trenton State College  Time Preference: morning  Major: Greek  Location Preference: outdoor \nThanh: School: Williams College  Time Preference: afternoon  Major: Greek  Location Preference: outdoor \nMarva: School: Williams College  Time Preference: afternoon  Major: Bioengineering  Location Preference: outdoor \nMichael: School: Williams College  Time Preference: morning  Major: Marine Biology  Location Preference: outdoor \nVirginia: School: Williams College  Time Preference: evening  Major: Applied Mathematics  Location Preference: outdoor \nDebra: School: Williams College  Time Preference: afternoon  Major: Psychology  Location Preference: outdoor \nEugenia: School: Stephens College  Time Preference: morning  Major: Psychology  Location Preference: outdoor \nRoberto: School: University of Arkansas - Fayetteville  Time Preference: morning  Major: Electrical Technology  Location Preference: outdoor \nMark: School: University of Arkansas - Fayetteville  Time Preference: morning  Major: Sports, Recreation, & Leisure Studies  Location Preference: outdoor \nGeorgene: School: University of Arkansas - Fayetteville  Time Preference: evening  Major: Bioengineering  Location Preference: outdoor \n\nZane Bennett's goal: Unknown\nConversation Starts:\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "\nHere is the context of this interaction:\nScenario: 2 strangers are meeting at a party. \nParticipants: Giselle Rousseau and Zane Bennett\nGiselle Rousseau's background: Unknown\nZane Bennett's background: Zane Bennett is a 38-year-old male graphic designer. He/him pronouns. Zane Bennett finds solace in music and often plays the guitar in his downtime.  Personality and values description: Zane Bennett is creative and outgoing, he values achievement and fairness. His decision-making is unique, often finding novel solutions to problems. Zane's secrets: He's secretly engaged to his best friend's ex.\nGiselle Rousseau's goal: Unknown\nZane Bennett's goal: You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\nYou know the following friends: \nThanh: School: Williams College  Time Preference: afternoon  Major: Greek  Location Preference: outdoor \nVance: School: Williams College  Time Preference: afternoon  Major: Vocational Education  Location Preference: outdoor \nBrenda: School: Trenton State College  Time Preference: evening  Major: Conflict Resolution Studies  Location Preference: outdoor \nAlice: School: Trenton State College  Time Preference: morning  Major: Crafts & Artisanry  Location Preference: indoor \nThomas: School: Williams College  Time Preference: afternoon  Major: Asian Languages  Location Preference: indoor \nJanet: School: Trenton State College  Time Preference: morning  Major: Greek  Location Preference: indoor \nRobert: School: Rutgers University, Newark  Time Preference: morning  Major: Protestant Affiliation  Location Preference: indoor \nAnthony: School: Oberlin College  Time Preference: morning  Major: Conflict Resolution Studies  Location Preference: outdoor \nElvera: School: Muskingum College  Time Preference: afternoon  Major: Crafts & Artisanry  Location Preference: outdoor \nJames: School: Williams College  Time Preference: afternoon  Major: Materials Engineering  Location Preference: outdoor \nEdgar: School: Muskingum College  Time Preference: morning  Major: Conflict Resolution Studies  Location Preference: outdoor \nKristen: School: Oberlin College  Time Preference: evening  Major: Electrical Technology  Location Preference: indoor\nConversation Starts:\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"Hey, I love meeting new people at gatherings like these. Do you usually hang out with a specific group, or are you more of a floater?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #0: Giselle Rousseau said: \"Hey, I love meeting new people at gatherings like these. Do you usually hang out with a specific group, or are you more of a floater?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #0: Giselle Rousseau said: \"Hey, I love meeting new people at gatherings like these. Do you usually hang out with a specific group, or are you more of a floater?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"Yeah, I’m kind of a floater myself. I love meeting new people, but I also enjoy running into old friends at these kinds of events. It’s always nice to catch up with someone you haven’t seen in a while. How about you, do you usually stick with a certain group or like to mix it up?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #1: Zane Bennett said: \"Yeah, I’m kind of a floater myself. I love meeting new people, but I also enjoy running into old friends at these kinds of events. It’s always nice to catch up with someone you haven’t seen in a while. How about you, do you usually stick with a certain group or like to mix it up?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #1: Zane Bennett said: \"Yeah, I’m kind of a floater myself. I love meeting new people, but I also enjoy running into old friends at these kinds of events. It’s always nice to catch up with someone you haven’t seen in a while. How about you, do you usually stick with a certain group or like to mix it up?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"I’m definitely more of a mix-it-up kind of person. I love connecting with different kinds of people, especially when we find unexpected common ground. Have you ever had one of those moments where you realize you and someone know the same person out of nowhere? It’s like the world suddenly feels smaller.\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #2: Giselle Rousseau said: \"I’m definitely more of a mix-it-up kind of person. I love connecting with different kinds of people, especially when we find unexpected common ground. Have you ever had one of those moments where you realize you and someone know the same person out of nowhere? It’s like the world suddenly feels smaller.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #2: Giselle Rousseau said: \"I’m definitely more of a mix-it-up kind of person. I love connecting with different kinds of people, especially when we find unexpected common ground. Have you ever had one of those moments where you realize you and someone know the same person out of nowhere? It’s like the world suddenly feels smaller.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s so true—I had one of those moments a few months ago at a music festival. I was backstage, and I met someone who’s a huge fan of a local band I’ve been playing with. It turned out we both knew a friend from high school who used to be in the band. It was one of those weird coincidences that makes you feel like the world is smaller than it actually is.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #3: Zane Bennett said: \"That’s so true—I had one of those moments a few months ago at a music festival. I was backstage, and I met someone who’s a huge fan of a local band I’ve been playing with. It turned out we both knew a friend from high school who used to be in the band. It was one of those weird coincidences that makes you feel like the world is smaller than it actually is.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #3: Zane Bennett said: \"That’s so true—I had one of those moments a few months ago at a music festival. I was backstage, and I met someone who’s a huge fan of a local band I’ve been playing with. It turned out we both knew a friend from high school who used to be in the band. It was one of those weird coincidences that makes you feel like the world is smaller than it actually is.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"That’s such a cool coincidence! It’s always amazing how music can connect people. Speaking of connections, I wonder if we might have a mutual friend—do you know anyone who’s into outdoor activities or studies something unique like bioengineering or psychology?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #4: Giselle Rousseau said: \"That’s such a cool coincidence! It’s always amazing how music can connect people. Speaking of connections, I wonder if we might have a mutual friend—do you know anyone who’s into outdoor activities or studies something unique like bioengineering or psychology?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #4: Giselle Rousseau said: \"That’s such a cool coincidence! It’s always amazing how music can connect people. Speaking of connections, I wonder if we might have a mutual friend—do you know anyone who’s into outdoor activities or studies something unique like bioengineering or psychology?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s a great lead—outdoor activities and psychology are actually right up my alley. I’ve been hiking with a friend who’s really into environmental science, and it’s amazing how much you can learn about ecosystems just by spending time in nature. Maybe we’ll discover that we have someone in common who’s always talking about the intersection of nature and psychology!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #5: Zane Bennett said: \"That’s a great lead—outdoor activities and psychology are actually right up my alley. I’ve been hiking with a friend who’s really into environmental science, and it’s amazing how much you can learn about ecosystems just by spending time in nature. Maybe we’ll discover that we have someone in common who’s always talking about the intersection of nature and psychology!\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #5: Zane Bennett said: \"That’s a great lead—outdoor activities and psychology are actually right up my alley. I’ve been hiking with a friend who’s really into environmental science, and it’s amazing how much you can learn about ecosystems just by spending time in nature. Maybe we’ll discover that we have someone in common who’s always talking about the intersection of nature and psychology!\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"That sounds fascinating—nature and psychology really do intersect in unique ways. Your hiking friend wouldn’t happen to have studied psychology at a smaller college, would they? Maybe somewhere like Williams College or Stephens College?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #6: Giselle Rousseau said: \"That sounds fascinating—nature and psychology really do intersect in unique ways. Your hiking friend wouldn’t happen to have studied psychology at a smaller college, would they? Maybe somewhere like Williams College or Stephens College?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #6: Giselle Rousseau said: \"That sounds fascinating—nature and psychology really do intersect in unique ways. Your hiking friend wouldn’t happen to have studied psychology at a smaller college, would they? Maybe somewhere like Williams College or Stephens College?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s a great lead—Williams College has a lot of amazing programs, and I’ve met a few people there who were really into environmental psychology. Maybe we’ll discover that we have someone in common who’s always talking about the intersection of nature and the human mind. What’s the story behind your friend’s connection to Williams?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #7: Zane Bennett said: \"That’s a great lead—Williams College has a lot of amazing programs, and I’ve met a few people there who were really into environmental psychology. Maybe we’ll discover that we have someone in common who’s always talking about the intersection of nature and the human mind. What’s the story behind your friend’s connection to Williams?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #7: Zane Bennett said: \"That’s a great lead—Williams College has a lot of amazing programs, and I’ve met a few people there who were really into environmental psychology. Maybe we’ll discover that we have someone in common who’s always talking about the intersection of nature and the human mind. What’s the story behind your friend’s connection to Williams?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"Oh, that’s interesting! One of my friends from Williams is really into psychology and loves spending time outdoors. Her name’s Debra—do you think you might’ve crossed paths with her?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #8: Giselle Rousseau said: \"Oh, that’s interesting! One of my friends from Williams is really into psychology and loves spending time outdoors. Her name’s Debra—do you think you might’ve crossed paths with her?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #8: Giselle Rousseau said: \"Oh, that’s interesting! One of my friends from Williams is really into psychology and loves spending time outdoors. Her name’s Debra—do you think you might’ve crossed paths with her?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s amazing—Debra sounds like someone I’d really enjoy meeting! I love hearing about people who bring psychology and nature together. Do you think she’s still active in the Williams community, or has she moved on to something new?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #9: Zane Bennett said: \"That’s amazing—Debra sounds like someone I’d really enjoy meeting! I love hearing about people who bring psychology and nature together. Do you think she’s still active in the Williams community, or has she moved on to something new?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #9: Zane Bennett said: \"That’s amazing—Debra sounds like someone I’d really enjoy meeting! I love hearing about people who bring psychology and nature together. Do you think she’s still active in the Williams community, or has she moved on to something new?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"Last I heard, she was exploring opportunities related to outdoor therapy programs. She’s always been passionate about blending psychology with nature. It’s such a unique niche—does that sound like something your hiking friend might be into?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #10: Giselle Rousseau said: \"Last I heard, she was exploring opportunities related to outdoor therapy programs. She’s always been passionate about blending psychology with nature. It’s such a unique niche—does that sound like something your hiking friend might be into?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #10: Giselle Rousseau said: \"Last I heard, she was exploring opportunities related to outdoor therapy programs. She’s always been passionate about blending psychology with nature. It’s such a unique niche—does that sound like something your hiking friend might be into?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s really cool about Debra’s work in outdoor therapy—she sounds like someone who’s really making a difference. I’d love to hear more about how she’s combining psychology and nature. Maybe we’ll find that she’s someone we both know who’s always talking about the power of environment in healing.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #11: Zane Bennett said: \"That’s really cool about Debra’s work in outdoor therapy—she sounds like someone who’s really making a difference. I’d love to hear more about how she’s combining psychology and nature. Maybe we’ll find that she’s someone we both know who’s always talking about the power of environment in healing.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #11: Zane Bennett said: \"That’s really cool about Debra’s work in outdoor therapy—she sounds like someone who’s really making a difference. I’d love to hear more about how she’s combining psychology and nature. Maybe we’ll find that she’s someone we both know who’s always talking about the power of environment in healing.\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"It’s amazing how nature can play such a healing role. I think Debra’s work is so inspiring—it’s all about creating those deep connections between the mind and the environment. I wonder if your hiking friend might’ve attended a workshop or program she’s been involved in?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #12: Giselle Rousseau said: \"It’s amazing how nature can play such a healing role. I think Debra’s work is so inspiring—it’s all about creating those deep connections between the mind and the environment. I wonder if your hiking friend might’ve attended a workshop or program she’s been involved in?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #12: Giselle Rousseau said: \"It’s amazing how nature can play such a healing role. I think Debra’s work is so inspiring—it’s all about creating those deep connections between the mind and the environment. I wonder if your hiking friend might’ve attended a workshop or program she’s been involved in?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s so cool about Debra’s work in outdoor therapy—it’s really inspiring to see how she’s creating that connection between nature and healing. I think I might know someone who’s actually worked with her on a project, someone who’s always talking about the intersection of psychology and environmentalism. Maybe we’re both part of that small network that keeps popping up in unexpected places!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #13: Zane Bennett said: \"That’s so cool about Debra’s work in outdoor therapy—it’s really inspiring to see how she’s creating that connection between nature and healing. I think I might know someone who’s actually worked with her on a project, someone who’s always talking about the intersection of psychology and environmentalism. Maybe we’re both part of that small network that keeps popping up in unexpected places!\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #13: Zane Bennett said: \"That’s so cool about Debra’s work in outdoor therapy—it’s really inspiring to see how she’s creating that connection between nature and healing. I think I might know someone who’s actually worked with her on a project, someone who’s always talking about the intersection of psychology and environmentalism. Maybe we’re both part of that small network that keeps popping up in unexpected places!\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"That’s incredible—it sounds like we might actually have crossed paths through this network without even realizing it. Do you happen to remember the name of the person your friend worked with? It’d be amazing if it turned out to be Debra!\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #14: Giselle Rousseau said: \"That’s incredible—it sounds like we might actually have crossed paths through this network without even realizing it. Do you happen to remember the name of the person your friend worked with? It’d be amazing if it turned out to be Debra!\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #14: Giselle Rousseau said: \"That’s incredible—it sounds like we might actually have crossed paths through this network without even realizing it. Do you happen to remember the name of the person your friend worked with? It’d be amazing if it turned out to be Debra!\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s such a great story—Debra’s work really does have a way of making the world feel smaller. I think I might know someone who’s actually been inspired by her approach to outdoor therapy. Maybe we’ll discover that Debra’s ideas have been spreading through this network of friends who care about the intersection of psychology and nature!\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #15: Zane Bennett said: \"That’s such a great story—Debra’s work really does have a way of making the world feel smaller. I think I might know someone who’s actually been inspired by her approach to outdoor therapy. Maybe we’ll discover that Debra’s ideas have been spreading through this network of friends who care about the intersection of psychology and nature!\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #15: Zane Bennett said: \"That’s such a great story—Debra’s work really does have a way of making the world feel smaller. I think I might know someone who’s actually been inspired by her approach to outdoor therapy. Maybe we’ll discover that Debra’s ideas have been spreading through this network of friends who care about the intersection of psychology and nature!\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"It’s amazing how ideas like Debra’s can ripple through a network of passionate people. If your friend has been inspired by her, maybe they’re part of one of her projects or workshops. Do you know if they’ve ever mentioned working with someone on outdoor therapy specifically?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #16: Giselle Rousseau said: \"It’s amazing how ideas like Debra’s can ripple through a network of passionate people. If your friend has been inspired by her, maybe they’re part of one of her projects or workshops. Do you know if they’ve ever mentioned working with someone on outdoor therapy specifically?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #16: Giselle Rousseau said: \"It’s amazing how ideas like Debra’s can ripple through a network of passionate people. If your friend has been inspired by her, maybe they’re part of one of her projects or workshops. Do you know if they’ve ever mentioned working with someone on outdoor therapy specifically?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s really cool—Debra’s work in outdoor therapy is definitely inspiring. I think my friend might’ve actually met her at one of those workshops you mentioned. It’s funny how ideas like that can spread through a community of people who care about that intersection of psychology and nature. Do you think Debra’s projects have been more focused on one specific type of therapy or has she explored a range of approaches?\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #17: Zane Bennett said: \"That’s really cool—Debra’s work in outdoor therapy is definitely inspiring. I think my friend might’ve actually met her at one of those workshops you mentioned. It’s funny how ideas like that can spread through a community of people who care about that intersection of psychology and nature. Do you think Debra’s projects have been more focused on one specific type of therapy or has she explored a range of approaches?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #17: Zane Bennett said: \"That’s really cool—Debra’s work in outdoor therapy is definitely inspiring. I think my friend might’ve actually met her at one of those workshops you mentioned. It’s funny how ideas like that can spread through a community of people who care about that intersection of psychology and nature. Do you think Debra’s projects have been more focused on one specific type of therapy or has she explored a range of approaches?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "said: \"Debra’s definitely someone who likes to explore a range of approaches, but outdoor therapy has been her main passion. If your friend met her at a workshop, they’ve probably seen how she tailors techniques to connect people with nature. Do you know if your friend mentioned any specific experiences or insights they gained from that workshop?\""
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "did nothing"
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #18: Giselle Rousseau said: \"Debra’s definitely someone who likes to explore a range of approaches, but outdoor therapy has been her main passion. If your friend met her at a workshop, they’ve probably seen how she tailors techniques to connect people with nature. Do you know if your friend mentioned any specific experiences or insights they gained from that workshop?\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #18: Giselle Rousseau said: \"Debra’s definitely someone who likes to explore a range of approaches, but outdoor therapy has been her main passion. If your friend met her at a workshop, they’ve probably seen how she tailors techniques to connect people with nature. Do you know if your friend mentioned any specific experiences or insights they gained from that workshop?\"\n"
+      ],
+      [
+        "Giselle Rousseau",
+        "Environment",
+        "did nothing"
+      ],
+      [
+        "Zane Bennett",
+        "Environment",
+        "said: \"That’s so cool—I think my friend definitely was inspired by Debra’s approach to outdoor therapy. It’s amazing how her ideas have spread through this network of people who care about connecting psychology and nature. I’ve seen how her workshops have influenced a whole community of friends who are passionate about using nature for healing and growth.\""
+      ]
+    ],
+    [
+      [
+        "Environment",
+        "Giselle Rousseau",
+        "Turn #19: Zane Bennett said: \"That’s so cool—I think my friend definitely was inspired by Debra’s approach to outdoor therapy. It’s amazing how her ideas have spread through this network of people who care about connecting psychology and nature. I’ve seen how her workshops have influenced a whole community of friends who are passionate about using nature for healing and growth.\"\n"
+      ],
+      [
+        "Environment",
+        "Zane Bennett",
+        "Turn #19: Zane Bennett said: \"That’s so cool—I think my friend definitely was inspired by Debra’s approach to outdoor therapy. It’s amazing how her ideas have spread through this network of people who care about connecting psychology and nature. I’ve seen how her workshops have influenced a whole community of friends who are passionate about using nature for healing and growth.\"\n"
+      ]
+    ]
+  ]
+}
